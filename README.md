@@ -14,6 +14,8 @@ When a locked app crosses its daily threshold, Aevum does not just block it: it 
 > **Try it:** [the web simulator runs in your browser](https://octet2bis.github.io/Aevum/), nothing to install.
 >
 > **Status: prototype.** The web simulator runs and is tested. The Swift app is built and unit-tested in CI on a macOS runner; it has not been run on a physical iPhone yet.
+>
+> **Not a medical device.** Aevum is a wellness prototype. The protocols and the "biological age" estimate are illustrative and are not medical advice.
 
 ## What it does
 
