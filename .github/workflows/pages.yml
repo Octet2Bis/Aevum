@@ -1,0 +1,38 @@
+name: Live demo (GitHub Pages)
+
+# Publishes the web simulator (web_preview/, static files only) at
+# https://octet2bis.github.io/Aevum/ on every push to main.
+on:
+  push:
+    branches: [main]
+    paths: ['web_preview/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Keep only what the browser needs
+        run: |
+          mkdir -p site
+          cp -r web_preview/. site/
+          rm -rf site/tests site/server.js
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
