@@ -1,6 +1,8 @@
 # Aevum
 
 [![CI](https://github.com/Octet2Bis/Aevum/actions/workflows/ci.yml/badge.svg)](https://github.com/Octet2Bis/Aevum/actions/workflows/ci.yml)
+[![Live demo](https://img.shields.io/badge/live%20demo-web%20simulator-1F4E9C)](https://octet2bis.github.io/Aevum/)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-lightgrey)](LICENSE)
 
 **An iOS wellness app that turns screen-time overload into a 45-second active break.**
 When a locked app crosses its daily threshold, Aevum does not just block it: it offers a short physical protocol (breathing, eye mobility, spinal decompression) and unlocks a grace window once it is done.
@@ -9,6 +11,8 @@ When a locked app crosses its daily threshold, Aevum does not just block it: it 
 
 ![Web simulator: dashboard, a mini-game, the posture captcha, the vault of unlocked rewards](docs/screenshots/overview.png)
 
+> **Try it:** [the web simulator runs in your browser](https://octet2bis.github.io/Aevum/), nothing to install.
+>
 > **Status: prototype.** The web simulator runs and is tested. The Swift app is built and unit-tested in CI on a macOS runner; it has not been run on a physical iPhone yet.
 
 ## What it does
