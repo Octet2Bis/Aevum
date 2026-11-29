@@ -2,7 +2,7 @@
 ## *Catalogue Exhaustif : Justification Physiologique, Biomarqueurs & Répit Corporel*
 
 > **PRINCIPE FONDATEUR D'AEVUM** :  
-> Chaque mini-jeu est un **cheval de Troie médical**. Sous couvert d'une interaction ludique, absurde ou d'un mème WarioWare (3s à 15s), **100% des 50 mini-happenings ciblent une anomalie physiologique précise** causée par l'usage compulsif du smartphone (Text-Neck, apnée de l'écran, sécheresse cornéenne, compression du nerf médian, pic de cortisol, stase veineuse).
+> Chaque mini-jeu est un **cheval de Troie médical**. Sous couvert d'une interaction ludique, absurde ou d'un micro-jeu éclair (3s à 15s), **100% des 50 mini-happenings ciblent une anomalie physiologique précise** causée par l'usage compulsif du smartphone (Text-Neck, apnée de l'écran, sécheresse cornéenne, compression du nerf médian, pic de cortisol, stase veineuse).
 
 ---
 
@@ -25,7 +25,7 @@
 
 ---
 
-### #01 • Le Tableau Noir de Bart Simpson
+### #01 • Le Tableau Noir
 * **Mécanique** : Saisie tapotée ultra-rapide (5-8s) pour écrire 10 fois *"Je suis génial et je m'aime"*.
 * **Cible Physiologique** : **Cortex Préfrontal Dorso-Latéral & Coordination Motrice**.
 * **Problème Écran** : Le scroll passif éteint le cortex préfrontal et place le cerveau en état d'hypnose passive (ondes thêta/alpha ralenties).
@@ -97,13 +97,13 @@
 
 ---
 
-# 🖐️ CATÉGORIE B : Ergonomie Manuelle & Doigts WarioWare
+# 🖐️ CATÉGORIE B : Ergonomie Manuelle & Doigts
 *Cible : Nerf médian, canal carpien, éminence thénar, décharge des fléchisseurs.*
 
 ---
 
-### #11 • Le Sculpteur de Phalanges (Doigt d'Honneur Anti-Flemme)
-* **Mécanique** : Abaisser individuellement 4 doigts pour isoler et étendre le majeur (5s).
+### #11 • Le Sculpteur de Phalanges
+* **Mécanique** : Toucher les 5 doigts dans un ordre imposé, chaque doigt se plie puis se tend (5s).
 * **Cible Physiologique** : **Muscle Extenseur Commun des Doigts & Nerf Radial**.
 * **Problème Écran** : Hypertrophie et contracture des fléchisseurs palmaires par préhension prolongée du smartphone.
 * **Bénéfice Réel** : Extension sélective isolée des tendons extenseurs dorsaux, rétablissant l'équilibre agoniste/antagoniste de la main.

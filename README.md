@@ -5,6 +5,8 @@
 **An iOS wellness app that turns screen-time overload into a 45-second active break.**
 When a locked app crosses its daily threshold, Aevum does not just block it: it offers a short physical protocol (breathing, eye mobility, spinal decompression) and unlocks a grace window once it is done.
 
+![Web simulator: dashboard, a mini-game, the posture captcha, the vault of unlocked rewards](docs/screenshots/overview.png)
+
 > **Status: prototype.** The web simulator runs and is tested. The Swift app is built and unit-tested in CI on a macOS runner; it has not been run on a physical iPhone yet.
 
 ## What it does
@@ -44,6 +46,8 @@ Every claim above is backed by a check you can run.
 ```bash
 node web_preview/server.js        # simulator on http://127.0.0.1:3000
 ```
+
+The toolbar above the phone drives the demo: open a mini-game, simulate a blocked app (Screen Time shield), test a protocol, switch light/dark.
 
 iOS, on a Mac with Xcode 15+: `brew install xcodegen && xcodegen generate`, then open `Aevum.xcodeproj`. Signing, Family Controls and TestFlight steps: [`README_XCODE_MAC.md`](README_XCODE_MAC.md).
 

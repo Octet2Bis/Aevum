@@ -23,54 +23,34 @@
     <div class="sim-brand">
       <div class="sim-logo-orb"></div>
       <span class="sim-brand-title">AEVUM</span>
-      <span class="sim-badge">Simulateur iOS 17 Natif</span>
+      <span class="sim-badge">Simulateur web</span>
     </div>
     
     <div class="sim-actions">
-      <button class="sim-tool-btn" id="btn-go-dashboard" style="background: rgba(14, 165, 233, 0.25); color: var(--cyan-accent); font-weight: 800; border-color: rgba(14, 165, 233, 0.4);">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="12 8 8 12 12 16 12 8"></polygon></svg>
-        <span>🗺️ Dashboard</span>
-      </button>
-
-      <button class="sim-tool-btn" id="btn-trigger-happening" style="background: rgba(230, 57, 47, 0.25); color: #E6392F; font-weight: 800; border-color: rgba(230, 57, 47, 0.5);">
-        <span>🎭 Mini-Jeu WarioWare</span>
-      </button>
-
-      <button class="sim-tool-btn" id="btn-open-vault" style="background: rgba(245, 184, 0, 0.2); color: #F5B800; font-weight: 700; border-color: rgba(245, 184, 0, 0.4);">
-        <span>📚 Le Coffre (Vault)</span>
-      </button>
-
-      <button class="sim-tool-btn" id="btn-toggle-theme">
-        <span id="theme-btn-icon">☀️</span>
-        <span id="theme-btn-txt">Mode Lumineux</span>
-      </button>
-
-      <button class="sim-tool-btn" id="btn-toggle-frame">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="4" ry="4"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
-        <span>Vue Smartphone</span>
-      </button>
-      
+      <button class="sim-tool-btn sim-tool-primary" id="btn-go-dashboard"><span>Accueil</span></button>
+      <button class="sim-tool-btn" id="btn-trigger-happening"><span>Mini-jeu</span></button>
+      <button class="sim-tool-btn" id="btn-open-vault"><span>Le Coffre</span></button>
       <button class="sim-tool-btn sim-trigger-shield" id="btn-trigger-shield">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-        <span>⚡ Simuler Shield (Instagram)</span>
+        <span>Simuler un blocage</span>
       </button>
-
-      <select class="sim-tool-btn" id="select-voc-protocol" style="background: rgba(56, 189, 248, 0.18); color: #38BDF8; font-weight: 700; border: 1px solid rgba(56, 189, 248, 0.5); cursor: pointer; padding: 6px 12px; border-radius: 8px; outline: none;">
-        <option value="" disabled selected>🫁 Tester un protocole...</option>
-        <option value="MOB-07">🦴 MOB-07 : Anti Tech-Neck (30s)</option>
-        <option value="VIS-05">👁️ VIS-05 : Reset 20-20-20 (30s)</option>
-        <option value="RESP-06">🌙 RESP-06 : Sas Pré-Sommeil (45s)</option>
-        <option value="RESP-07">🌅 RESP-07 : Sanctuaire Matin (30s)</option>
-        <option value="RESP-08">⚡ RESP-08 : Sas Anti-Flemme (30s)</option>
+      <select class="sim-tool-btn" id="select-voc-protocol">
+        <option value="" disabled selected>Tester un protocole…</option>
+        <option value="MOB-07">MOB-07 · Anti tech-neck (30 s)</option>
+        <option value="VIS-05">VIS-05 · Reset 20-20-20 (30 s)</option>
+        <option value="RESP-06">RESP-06 · Sas pré-sommeil (45 s)</option>
+        <option value="RESP-07">RESP-07 · Sanctuaire du matin (30 s)</option>
+        <option value="RESP-08">RESP-08 · Sas anti-flemme (30 s)</option>
       </select>
-
-      <button class="sim-tool-btn" id="btn-open-system-info" style="background: rgba(255, 255, 255, 0.08); color: var(--text-primary); font-weight: 700;">
-        <span>📊 Système</span>
+      <button class="sim-tool-btn" id="btn-toggle-theme"><span id="theme-btn-txt">Mode clair</span></button>
+      <button class="sim-tool-btn" id="btn-toggle-frame">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="4" ry="4"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+        <span>Cadre iPhone</span>
       </button>
-
+      <button class="sim-tool-btn" id="btn-open-system-info"><span>Système</span></button>
       <button class="sim-tool-btn" id="btn-reset-demo">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>
-        <span>Reset</span>
+        <span>Réinitialiser</span>
       </button>
     </div>
   </header>
@@ -257,7 +237,7 @@
               </div>
             </div>
 
-            <!-- Bento Droite : Gate A 3 & Mini-Jeu WarioWare -->
+            <!-- Bento droite : Gate A, mini-jeu -->
             <div class="bento-action-card bento-game swiss-card-gate" id="card-bento-game">
               <div class="swiss-bento-header-white">
                 <span class="gate-tag">Gate A</span>
@@ -658,11 +638,11 @@
           </div>
         </section>
 
-        <!-- ÉCRAN 5 : PLAYER DE MINI-HAPPENINGS WARIO-WARE & POSTURE ROAST -->
+        <!-- ÉCRAN 5 : PLAYER DES MINI-JEUX -->
         <section class="app-screen hidden" id="screen-happening-player">
           <div class="player-topbar">
             <button class="btn-close-player" id="btn-close-happening">✕</button>
-            <span class="player-proto-title" id="happening-top-title">Mini-Jeu WarioWare</span>
+            <span class="player-proto-title" id="happening-top-title">Mini-jeu</span>
             <span class="happening-countdown-badge" id="happening-timer-badge">5s</span>
           </div>
 
@@ -675,8 +655,10 @@
               <button class="h-mode-btn" data-mode="captcha">4. Captcha Posture</button>
             </div>
 
-            <!-- Mini-Jeu 1 : Tableau de Punition de Bart Simpson -->
-            <div class="happening-game-stage active" id="game-chalkboard-stage">
+            <p class="happening-target" id="happening-target"></p>
+
+            <!-- Mini-jeu 1 : le tableau noir -->
+            <div class="happening-game-stage" id="game-chalkboard-stage">
               <div class="chalkboard-frame">
                 <div class="chalkboard-surface">
                   <div class="chalk-lines-container" id="chalk-lines-list">
@@ -691,13 +673,13 @@
 
               <div class="happening-action-zone">
                 <button class="btn-chalk-tap" id="btn-chalk-tap">
-                  <span>✍️ TAPER LA LIGNE (<span id="chalk-tap-count">1</span>/5)</span>
+                  <span>ÉCRIRE LA LIGNE (<span id="chalk-tap-count">1</span>/5)</span>
                 </button>
               </div>
             </div>
 
             <!-- Mini-Jeu 2 : Les Doigts en Accordéon (Phalanges & Canal Carpien) -->
-            <div class="happening-game-stage" id="game-finger-stage">
+            <div class="happening-game-stage hidden" id="game-finger-stage">
               <div class="finger-hand-container">
                 <div class="hand-canvas-wrap">
                   <svg class="hand-svg" viewBox="0 0 200 240">
@@ -731,13 +713,13 @@
                   </svg>
                 </div>
                 <div class="finger-order-target">
-                  <span>Ordre à taper : <strong>1 ➔ 4 ➔ 2 ➔ 5 ➔ 3</strong></span>
+                  <span>Ordre à taper : <strong>1 → 4 → 2 → 5 → 3</strong> · <span id="finger-progress">0</span>/5</span>
                 </div>
               </div>
             </div>
 
             <!-- Mini-Jeu 3 : Le Miroir Crevette (Roast Posture Instantané) -->
-            <div class="happening-game-stage" id="game-shrimp-stage">
+            <div class="happening-game-stage hidden" id="game-shrimp-stage">
               <div class="shrimp-mirror-box">
                 <div class="shrimp-avatar-card">
                   <div class="shrimp-curved-spine" id="shrimp-spine-graphic">
@@ -747,13 +729,13 @@
                   <p class="shrimp-angle-readout" id="shrimp-angle-val">Angle tête/épaules : <strong>-42°</strong> (Pression : +22kg sur C7)</p>
                 </div>
                 <button class="btn-fix-posture" id="btn-fix-shrimp-posture">
-                  <span>📐 REDRESSER LA COLONNE</span>
+                  <span>REDRESSER LA COLONNE</span>
                 </button>
               </div>
             </div>
 
             <!-- Mini-Jeu 4 : Captcha de Posture Émotionnelle -->
-            <div class="happening-game-stage" id="game-captcha-stage">
+            <div class="happening-game-stage hidden" id="game-captcha-stage">
               <div class="captcha-grid-box">
                 <div class="captcha-header-bar">
                   <span class="captcha-instruction">Sélectionnez toutes les images où la colonne vertébrale est en train de pleurer</span>
@@ -766,6 +748,7 @@
                   <div class="captcha-cell" data-correct="true"><span>🛌 5</span></div>
                   <div class="captcha-cell" data-correct="false"><span>🏃 6</span></div>
                 </div>
+                <p class="captcha-feedback hidden" id="captcha-feedback">Pas tout à fait : choisissez les 3 postures avachies.</p>
                 <button class="btn-verify-captcha" id="btn-verify-captcha">
                   <span>VÉRIFIER LE CAPTCHA</span>
                 </button>
@@ -774,7 +757,7 @@
 
             <!-- Footer d'accomplissement -->
             <div class="happening-finish-banner hidden" id="happening-finish-banner">
-              <span class="finish-pill">⚡ DOPAMINE POSITIVE REÇUE</span>
+              <span class="finish-pill" id="happening-finish-txt">Pause réussie</span>
               <button class="btn-happening-done" id="btn-happening-done">
                 <span>DÉBLOQUER 15 MIN DE GRÂCE ›</span>
               </button>
@@ -876,7 +859,7 @@
             <!-- Main Content & Huge Typography -->
             <div class="shield-red-content">
               <h2 class="shield-huge-title">Stop Screen Time.</h2>
-              <p class="shield-artist-sub">Aevum Friction Shield • Instagram Bloqué</p>
+              <p class="shield-artist-sub">Aevum Friction Shield • App bloquée</p>
 
               <!-- Progress Bar with Crosshair Slider -->
               <div class="shield-crosshair-slider">

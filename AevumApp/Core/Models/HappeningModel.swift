@@ -2,7 +2,7 @@
 //  HappeningModel.swift
 //  AevumApp
 //
-//  Modèle de données pour les 50 Mini-Happenings, Micro-Jeux WarioWare & Récompenses d'Esprit.
+//  Modèle de données pour les 50 Mini-Happenings, Micro-Jeux éclair & Récompenses d'Esprit.
 //
 
 import Foundation

@@ -105,7 +105,7 @@ function renderVault(filter = 'all') {
     card.className = 'vault-card';
     card.innerHTML = `
       <div class="vault-card-top">
-        <span class="vault-card-cat">${item.category.toUpperCase()}</span>
+        <span class="vault-card-cat">${({ mantras: "MANTRAS", fingers: "DOIGTS", posture: "POSTURE", neuro: "NEURO", anatomy: "ANATOMIE" })[item.category] || String(item.category).toUpperCase()}</span>
         <span class="vault-card-date">${item.date}</span>
       </div>
       <p class="vault-card-quote">« ${item.punchline} »</p>

@@ -64,7 +64,7 @@ public struct BentoActionsRowWidget: View {
             }
             .buttonStyle(.plain)
             
-            // Carte 2 : Mini-Jeu WarioWare
+            // Carte 2 : Mini-jeu
             Button(action: onSelectMiniGame) {
                 VStack(alignment: .leading, spacing: 10) {
                     ZStack {

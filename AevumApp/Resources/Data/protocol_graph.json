@@ -21,7 +21,7 @@
     { "id": "VIS-01", "type": "protocol", "label": "Règle 20-20-20 & Focalisation Lointaine", "durationSeconds": 20, "targetAnatomy": "Muscle Ciliaire & Cristallin" },
     { "id": "CIRC-01", "type": "protocol", "label": "Synchronisation Circadienne & Filtre Rouge", "durationSeconds": 60, "targetAnatomy": "Cellules Ganglionnaires à Mélanopsine" },
 
-    { "id": "HAP-01", "type": "happening", "label": "Le Tableau Noir de Bart Simpson", "category": "mantras" },
+    { "id": "HAP-01", "type": "happening", "label": "Le Tableau Noir", "category": "mantras" },
     { "id": "HAP-02", "type": "happening", "label": "Le Mea Culpa du Doomscroller", "category": "mantras" },
     { "id": "HAP-03", "type": "happening", "label": "Le Serment d'Allégeance au Rachis", "category": "posture" },
     { "id": "HAP-08", "type": "happening", "label": "Le Détecteur de Souffle Vagal", "category": "breathing" }
