@@ -1,10 +1,10 @@
-# 🍏 Guide de Déploiement & Build Xcode sur Mac : Application "Aevum"
+# Guide de Déploiement & Build Xcode sur Mac : Application "Aevum"
 
 Ce guide pas à pas est destiné à compiler et installer l'application **Aevum** sur iPhone ou à la publier sur **TestFlight** depuis un Mac équipé de Xcode 15+.
 
 ---
 
-## ⚡ 1. Pré-requis & Outils
+## 1. Pré-requis & Outils
 * **macOS :** Sonoma ou version ultérieure.
 * **Xcode :** Version 15.0 ou supérieure avec le SDK iOS 16+.
 * **Compte Apple Developer :** Actif (Apple Developer Program à 99$/an).
@@ -12,7 +12,7 @@ Ce guide pas à pas est destiné à compiler et installer l'application **Aevum*
 
 ---
 
-## 🚀 2. Génération du Projet Xcode (.xcodeproj)
+## 2. Génération du Projet Xcode (.xcodeproj)
 
 Dans le terminal de votre Mac, rendez-vous dans le dossier du repo :
 ```bash
@@ -25,7 +25,7 @@ xcodegen generate
 
 ---
 
-## 🔑 3. Configuration de la Signature & des Identifiants (Signing & Capabilities)
+## 3. Configuration de la Signature & des Identifiants (Signing & Capabilities)
 
 Dans Xcode, ouvrez `Aevum.xcodeproj` :
 
@@ -44,7 +44,7 @@ Dans Xcode, ouvrez `Aevum.xcodeproj` :
 
 ---
 
-## 📲 4. Test Local sur iPhone (Installation Directe)
+## 4. Test Local sur iPhone (Installation Directe)
 
 1. Branchez votre iPhone au Mac avec un câble Lightning/USB-C.
 2. Déverrouillez votre iPhone et acceptez **Faire confiance à cet ordinateur**.
@@ -54,7 +54,7 @@ Dans Xcode, ouvrez `Aevum.xcodeproj` :
 
 ---
 
-## ☁️ 5. Déploiement sur TestFlight (Distribution sans fil)
+## 5. Déploiement sur TestFlight (Distribution sans fil)
 
 1. Dans la barre supérieure de Xcode, sélectionnez **Any iOS Device (arm64)** comme cible.
 2. Cliquez sur **Product > Archive**.

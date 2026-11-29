@@ -1,10 +1,10 @@
-# 🍏 Apple App Store Metadata : Aevum (ASO Edition 2026)
+# Apple App Store Metadata : Aevum (ASO Edition 2026)
 
 Ce document fournit l'ensemble des métadonnées prêtes à être copiées-collées dans **App Store Connect** pour la publication de l'application **Aevum**.
 
 ---
 
-## 📋 1. Fiche Principale App Store Connect
+## 1. Fiche Principale App Store Connect
 
 | Champ | Contrainte Apple | Contenu Optimisé ASO | Nombre de Caractères |
 | :--- | :--- | :--- | :---: |
@@ -16,7 +16,7 @@ Ce document fournit l'ensemble des métadonnées prêtes à être copiées-coll�
 
 ---
 
-## 🔑 2. Champ Mots-Clés (Keyword Field - 100 caractères max)
+## 2. Champ Mots-Clés (Keyword Field - 100 caractères max)
 
 > **Règle Apple :** Séparés par des virgules SANS ESPACES. Zéro répétition des mots déjà dans le titre ou sous-titre.
 
@@ -32,7 +32,7 @@ blocage,respiration,focus,detox,habitudes,sommeil,productivite,posture,yeux,tech
 
 ---
 
-## 📣 3. Texte Promotionnel (Promotional Text - 170 caractères max)
+## 3. Texte Promotionnel (Promotional Text - 170 caractères max)
 
 > Modifiable à tout moment dans App Store Connect sans nouvelle soumission de binaire.
 
@@ -43,16 +43,16 @@ Transformez chaque impulsion d'écran en 30 secondes de régénération somatiqu
 
 ---
 
-## 📝 4. Description Complète de l'App (App Description)
+## 4. Description Complète de l'App (App Description)
 
 ```text
 Il y a 100 ans, l'alcool et le tabac étaient consommés sans connaître leurs ravages. Aujourd'hui, l'hypnose des écrans et la sédentarité créent les poisons invisibles du XXIe siècle : apnée respiratoire de l'écran, affaissement cervical (Tech-Neck) et spasmes ciliaires.
 
 Aevum réinvente votre relation aux écrans grâce à la Friction Positive : un filtre de longévité qui transforme chaque impulsion numérique en 30 secondes de régénération corporelle.
 
-POURQUOI AEVUM EST RÉVOLUTIONNAIRE :
+CE QU'AEVUM CHANGE :
 • La Friction Positive : Pas de privation punitive, mais un sas somatique instantané pour mériter son temps d'écran (« Earn your screen time »).
-• 24 Micro-Défis Scientifiques : Conçus à partir des protocoles de Stanford Medicine, du Dr. Andrew Huberman, de l'American Academy of Ophthalmology et de la biomécanique cervicale du Dr. Hansraj.
+• 24 Micro-Défis : inspirés de recommandations publiques sur la respiration, la règle 20-20-20 pour les yeux et la posture cervicale.
 • Moteur Circadien Intelligent : Des recommandations adaptées en temps réel à votre biologie (Matin = Ancrage sans écran & Éveil ; Après-midi = Décompression Tech-Neck & Reset 20-20-20 ; Soir = Parasympathique 4-7-8 & Sommeil).
 • Score de Vitalité & Âge Biologique : Mesurez l'impact tangible de vos micro-habitudes sur votre variabilité cardiaque (VRC) et votre santé globale.
 • 100% Respectueux de la Vie Privée : Zéro tracking tiers, zéro analyse sur serveur externe. Fonctionnement 100% On-Device sous iOS avec SwiftUI, ShieldConfiguration et retours haptiques immersifs.
@@ -68,7 +68,7 @@ Rejoignez la nouvelle génération d'utilisateurs qui optimisent leur Healthspan
 
 ---
 
-## 🖼️ 5. Textes d'Accroche pour les Captures d'Écran (Screenshots)
+## 5. Textes d'Accroche pour les Captures d'Écran (Screenshots)
 
 * **Capture 1 (Hero / Shield) :** *« Reprenez le contrôle sans punition. »*
 * **Capture 2 (Micro-Défi Respiratoire) :** *« 30 secondes de respiration pour 15 min d'écran. »*

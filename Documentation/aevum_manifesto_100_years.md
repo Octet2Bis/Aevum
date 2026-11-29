@@ -1,11 +1,11 @@
-# 🏛️ LE MANIFESTE DES 100 ANS — AEVUM
+# LE MANIFESTE DES 100 ANS — AEVUM
 ### *De l'Apnée Numérique à la Longévité Consciente (Édition Évolutive v2.0)*
 
 > *« Il y a 100 ans, les gens buvaient deux litres de vin par jour, fumaient sans connaître les ravages sur leurs poumons et absorbaient des produits toxiques en toute innocence. Aujourd'hui, les outils numériques créent un poison silencieux d'un genre nouveau : l'hypnose passive, l'apnée de l'écran et l'effondrement postural. L'optimisation de la santé de demain passera par ces micro-éléments réappris au quotidien dès le plus jeune âge. »*
 
 ---
 
-## ⏳ I. La Frise des 4 Âges de la Santé Publique
+## I. La Frise des 4 Âges de la Santé Publique
 
 Chaque siècle a mené sa bataille pour normaliser une évidence physiologique. L'humanité est aujourd'hui au seuil du 4ᵉ Âge :
 
@@ -20,7 +20,7 @@ timeline
 
 ---
 
-## 🔬 II. Les 4 Pandémies Silencieuses de l'Écran (Données Cliniques)
+## II. Les 4 Pandémies Silencieuses de l'Écran (sources citées)
 
 Notre époque traite l'épuisement numérique comme une simple "perte de volonté". La science démontre pourtant des dégradations biomécaniques directes et mesurables :
 
@@ -33,7 +33,7 @@ Notre époque traite l'épuisement numérique comme une simple "perte de volont�
 
 ---
 
-## ⚖️ III. Les 3 Lois de la Friction Positive Aevum
+## III. Les 3 Lois de la Friction Positive Aevum
 
 Face aux bloqueurs d'écran punitifs qui provoquent frustration et contournement, Aevum applique une doctrine inspirée de la neuro-économie et du conditionnement opérant :
 
@@ -50,7 +50,7 @@ flowchart LR
 
 ---
 
-## 📜 IV. Le Décalogue du Bipède Conscient
+## IV. Le Décalogue du Bipède Conscient
 
 Dix axiomes fondateurs à destination de la communauté Aevum, du produit et de la culture :
 
@@ -67,7 +67,7 @@ Dix axiomes fondateurs à destination de la communauté Aevum, du produit et de 
 
 ---
 
-## 🧬 V. Healthspan vs Lifespan : L'Objectif Ultime
+## V. Healthspan vs Lifespan : L'Objectif Ultime
 
 La médecine du XXe siècle s'est concentrée sur la durée de vie brute (*Lifespan*), créant des années de vieillesse diminuée. 
 
@@ -78,4 +78,4 @@ Aevum se consacre exclusivement à la **durée de vie en pleine possession de se
 
 ---
 
-*Document vivant — Enrichi au fil des découvertes cliniques et de l'évolution du projet.*
+*Document vivant — Enrichi au fil des lectures et de l'évolution du projet.*

@@ -1,10 +1,10 @@
-# 🍏 Spécification Technique : Intégration Apple Screen Time API dans "Aevum"
+# Spécification Technique : Intégration Apple Screen Time API dans "Aevum"
 
 Ce document détaille l'architecture des extensions natives iOS et le cycle de vie du verrouillage / déverrouillage de l'application Aevum.
 
 ---
 
-## 🏗️ 1. Architecture des Composants Apple
+## 1. Architecture des Composants Apple
 
 ```
 ┌────────────────────────────────────────────────────────────────────────┐
@@ -31,7 +31,7 @@ Ce document détaille l'architecture des extensions natives iOS et le cycle de v
 
 ---
 
-## 🔄 2. Cycle de Vie du "Bouclier de Friction Positive"
+## 2. Cycle de Vie du "Bouclier de Friction Positive"
 
 1. **Phase de Configuration (Onboarding / Réglages) :**
    * L'utilisateur accorde la permission `FamilyControls.AuthorizationCenter.shared.requestAuthorization(for: .individual)`.
@@ -54,7 +54,7 @@ Ce document détaille l'architecture des extensions natives iOS et le cycle de v
 
 ---
 
-## 🛡️ 3. Gestion des Entitlements & App Review
+## 3. Gestion des Entitlements & App Review
 
 * **Entitlement requis :** `com.apple.developer.family-controls`
 * **Catégorie déclarée :** Health & Fitness / Productivity

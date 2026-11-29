@@ -1,4 +1,4 @@
-# 🎨 CONTRAT DE DESIGN (Porte 2) : Aevum iOS
+# CONTRAT DE DESIGN (Porte 2) : Aevum iOS
 
 ## 1. Identité Visuelle : Swiss Transit & Civil Signalétique
 Inspiré de l'affiche de référence "Civil / Platform 08", l'interface rejette tout flou décoratif et tout dégradé mou au profit d'une signalétique ferroviaire suisse de haute précision.
