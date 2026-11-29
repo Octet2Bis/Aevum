@@ -27,7 +27,7 @@ Four gates, each a file in this repo, before any line of UI:
 3. [`DESIGN_CONTRACT.md`](DESIGN_CONTRACT.md): "Swiss transit" visual identity, palette, 8 px grid, radii.
 4. Build: SwiftUI app + vanilla JS simulator sharing the **same JSON catalogues**. No catalogue is inlined in code.
 
-Research behind the content lives in [`Documentation/`](Documentation/): protocol compendium, Screen Time API notes, and voice-of-customer from r/nosurf (public posts, authors removed).
+Research behind the content lives in [`Documentation/`](Documentation/): protocol compendium, Screen Time API notes, and voice of customer from r/nosurf (titles and links only). Notes are in French; [`Documentation/README.md`](Documentation/README.md) is the English index.
 
 ## Tests & quality
 

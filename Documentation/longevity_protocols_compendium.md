@@ -1,10 +1,10 @@
-# 🧬 Compendium Scientifique des Protocoles de Longévité & Micro-Défis "Aevum"
+# Compendium des Protocoles de Longévité & Micro-Défis "Aevum"
 
-Ce document constitue la **base de vérité biomécanique et physiologique** pour l'application Aevum. Tous les micro-défis intégrés dans l'application doivent être strictement conformes à ce catalogue.
+Ce document constitue la **référence de contenu** pour l'application Aevum. Tous les micro-défis intégrés dans l'application doivent être strictement conformes à ce catalogue.
 
 ---
 
-## 🏛️ Les 4 Piliers Fondateurs (Pour le Profil 30 ans)
+## Les 4 Piliers Fondateurs (Pour le Profil 30 ans)
 
 ```
                             ┌──────────────────────────────────┐
@@ -21,7 +21,7 @@ Ce document constitue la **base de vérité biomécanique et physiologique** pou
 
 ---
 
-## 📋 Catalogue Exhaustif des Micro-Défis V1
+## Catalogue Exhaustif des Micro-Défis V1
 
 ### PÔLE 1 : Respiration & Régulation Vague (Nervous System)
 
@@ -61,7 +61,7 @@ Ce document constitue la **base de vérité biomécanique et physiologique** pou
 
 ---
 
-## 🎯 Règles de Déclenchement Dynamique (Horloge Circadienne)
+## Règles de Déclenchement Dynamique (Horloge Circadienne)
 
 * **Matin (07h00 - 11h30) :** Priorité à l'hydratation électrolytique (`HYD-01`), à la décompression rachidienne (`MOB-01`) et au Box Breathing (`RESP-02`).
 * **Après-midi (12h00 - 17h30) :** Priorité au lissage glycémique (`MET-01`), au repos oculaire (`VIS-01`) et au Couch Stretch (`MOB-02`).
