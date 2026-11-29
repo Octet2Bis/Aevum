@@ -11,6 +11,10 @@ function switchScreen(screenId) {
     target.scrollTop = 0;
   }
 
+  // Écrans d'onglet : barre d'onglets visible. Lecteurs, mini-jeux, récompense : plein écran.
+  const screen = document.getElementById('iphone-screen');
+  if (screen) screen.classList.toggle('is-immersive', !(target && target.classList.contains('tab-screen')) && screenId !== 'screen-dashboard');
+
   // Synchronisation de la Tab Bar iOS native
   document.querySelectorAll('.ios-tab-item').forEach(tab => {
     const tabScreen = tab.getAttribute('data-screen');
@@ -73,13 +77,13 @@ function updateUI() {
   if (window.state.screenTime.gracePeriodSeconds > 0) {
     const mins = Math.ceil(window.state.screenTime.gracePeriodSeconds / 60);
     if (shieldStatusTitle) shieldStatusTitle.textContent = `Débloqué (${mins}m)`;
-    if (shieldBtnTxt) shieldBtnTxt.textContent = 'Verrouiller';
-    if (shieldGraceSub) shieldGraceSub.textContent = `Accès libre pendant ${mins} min`;
+    if (shieldBtnTxt) shieldBtnTxt.textContent = 'Ouvrir une app verrouillée';
+    if (shieldGraceSub) shieldGraceSub.textContent = `Accès libre encore ${mins} min, puis le bouclier revient.`;
     if (sideGrace) sideGrace.textContent = `${mins} min restantes (Débloqué)`;
   } else if (window.state.screenTime.isShieldActive) {
     if (shieldStatusTitle) shieldStatusTitle.textContent = 'Actif';
-    if (shieldBtnTxt) shieldBtnTxt.textContent = 'Pause';
-    if (shieldGraceSub) shieldGraceSub.textContent = '12 apps cibles';
+    if (shieldBtnTxt) shieldBtnTxt.textContent = 'Ouvrir une app verrouillée';
+    if (shieldGraceSub) shieldGraceSub.textContent = '3 apps verrouillées après leur limite du jour.';
     if (sideGrace) sideGrace.textContent = '0 min (Verrouillé)';
   } else {
     if (shieldStatusTitle) shieldStatusTitle.textContent = 'En Pause';
@@ -110,8 +114,8 @@ function renderVault(filter = 'all') {
       </div>
       <p class="vault-card-quote">« ${item.punchline} »</p>
       <div class="vault-card-bot">
-        <span class="vault-card-title">🏷️ ${item.title}</span>
-        <button class="btn-vault-share" data-quote="${item.punchline}" data-title="${item.title}">📱 Story</button>
+        <span class="vault-card-title">${item.title}</span>
+        <button class="btn-vault-share" data-quote="${item.punchline}" data-title="${item.title}">Partager</button>
       </div>
     `;
 

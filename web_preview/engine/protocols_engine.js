@@ -42,12 +42,33 @@ function updateCircadianRecommendation() {
 
   const btn = document.getElementById('btn-launch-recommended');
   if (btn) btn.onclick = () => launchProtocol(recProto);
+  const title = document.getElementById('next-pause-title');
+  if (title) title.textContent = `${recProto.title} · ${recProto.durationSeconds} s`;
 }
 
-function renderProtocolList(filter = 'all') {
+const FAMILY_LABELS = {
+  nervousSystem: 'Respirer', postureMobility: 'Bouger', visionBrain: 'Les yeux', hydrationMetabolism: 'Relancer le corps'
+};
+
+function renderProtocolList() {
   const container = document.getElementById('protocol-list-container');
   if (!container || !window.LONGEVITY_CATALOG) return;
   container.innerHTML = '';
+  Object.keys(FAMILY_LABELS).forEach((cat, i) => {
+    const items = window.LONGEVITY_CATALOG.filter(p => p.category === cat);
+    if (!items.length) return;
+    const group = document.createElement('section');
+    group.className = `protocol-family fam-${i + 1}`;
+    group.innerHTML = `<h2 class="protocol-family-title">${FAMILY_LABELS[cat]}</h2>`;
+    items.forEach(p => {
+      const row = document.createElement('button');
+      row.className = 'protocol-row';
+      row.innerHTML = `<span class="protocol-row-title">${p.title}</span><span class="protocol-row-meta">${p.durationSeconds} s</span>`;
+      row.addEventListener('click', () => launchProtocol(p));
+      group.appendChild(row);
+    });
+    container.appendChild(group);
+  });
 }
 
 function launchProtocol(proto) {
@@ -86,7 +107,7 @@ function startBreathingPlayer(proto) {
   const title = document.getElementById('player-breath-title');
   const source = document.getElementById('player-breath-source');
   if (title) title.textContent = proto.title;
-  if (source) source.textContent = `${proto.scientificSource} • ${proto.targetAnatomy}`;
+  if (source) source.textContent = `${FAMILY_LABELS[proto.category] || 'Pause'} · ${proto.durationSeconds} s`;
 
   let stepIdx = 0;
   const steps = proto.steps || [{ phase: "Respiration", duration: proto.durationSeconds, text: "Respirez calmement." }];
@@ -126,7 +147,7 @@ function startMobilityPlayer(proto) {
   const source = document.getElementById('player-mob-source');
   const numEl = document.getElementById('mob-time-num');
   if (title) title.textContent = proto.title;
-  if (source) source.textContent = `${proto.scientificSource} • ${proto.targetAnatomy}`;
+  if (source) source.textContent = `${FAMILY_LABELS[proto.category] || 'Pause'} · ${proto.durationSeconds} s`;
 
   let remaining = proto.durationSeconds;
   if (numEl) numEl.textContent = `00:${String(remaining).padStart(2, '0')}`;

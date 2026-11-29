@@ -22,9 +22,9 @@
 .profile-avatar.transit-station-badge {
   width: 30px;
   height: 30px;
-  border-radius: 4px;
+  border-radius: var(--wob-4);
   background: var(--surface-elevated);
-  border: 1px solid var(--border-subtle);
+  border: 2px solid var(--border-subtle);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -48,8 +48,8 @@
 /* CARTE HERO 1 : PIN STATIQUE VOUS ÊTES ICI */
 .transit-hero-card {
   background: var(--surface-card);
-  border: 1px solid var(--border-subtle);
-  box-shadow: var(--highlight-top);
+  border: 2px solid var(--border-subtle);
+  box-shadow: none;
   border-radius: var(--radius-card);
   padding: 12px;
   margin-bottom: 8px;
@@ -73,7 +73,7 @@
   height: 42px;
   border-radius: 50%;
   background: var(--accent-red);
-  color: #FFFFFF;
+  color: #1F1A17;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -81,7 +81,7 @@
   font-size: 7px;
   font-weight: 900;
   line-height: 1;
-  border: 2px solid #FFFFFF;
+  border: 2px solid #1F1A17;
 }
 
 .pin-txt-top { font-size: 7px; }
@@ -112,9 +112,9 @@
   font-size: 8.5px;
   font-weight: 800;
   background: var(--accent-red);
-  color: #FFFFFF;
+  color: #1F1A17;
   padding: 2px 5px;
-  border-radius: 3px;
+  border-radius: var(--wob-4);
 }
 
 .transit-station-title {
@@ -168,7 +168,7 @@
   background: var(--surface-elevated);
   padding: 4px 8px;
   border-radius: var(--radius-sm);
-  border: 1px solid var(--border-subtle);
+  border: 2px solid var(--border-subtle);
 }
 
 .transit-arrow-icon {
@@ -179,8 +179,8 @@
 /* CARTE 2 : PLAN DE LIGNE CIRCADIENNE (METRO MAP TRACKER) */
 .transit-metro-map-card {
   background: var(--surface-card);
-  border: 1px solid var(--border-subtle);
-  box-shadow: var(--highlight-top);
+  border: 2px solid var(--border-subtle);
+  box-shadow: none;
   border-radius: var(--radius-card);
   padding: 12px;
   margin-bottom: 8px;
@@ -206,8 +206,8 @@
   background: var(--surface-elevated);
   color: var(--text-secondary);
   padding: 2px 6px;
-  border-radius: 4px;
-  border: 1px solid var(--border-subtle);
+  border-radius: var(--wob-4);
+  border: 2px solid var(--border-subtle);
 }
 
 .metro-track-container {
@@ -298,8 +298,8 @@
 /* CARTE 3 : PANNEAU DE QUAI ÉMAILLÉ (RECOMMANDATION) */
 .transit-signboard-card {
   background: var(--surface-card);
-  border: 1px solid var(--border-subtle);
-  box-shadow: var(--highlight-top);
+  border: 2px solid var(--border-subtle);
+  box-shadow: none;
   border-radius: var(--radius-card);
   padding: 12px;
   margin-bottom: 8px;
@@ -335,8 +335,8 @@
   background: var(--surface-elevated);
   color: var(--text-primary);
   padding: 2px 6px;
-  border-radius: 4px;
-  border: 1px solid var(--border-subtle);
+  border-radius: var(--wob-4);
+  border: 2px solid var(--border-subtle);
 }
 
 .signboard-category-tag {
@@ -364,7 +364,7 @@
 .btn-transit-board-action {
   width: 100%;
   background: var(--surface-elevated);
-  border: 1px solid var(--border-subtle);
+  border: 2px solid var(--border-subtle);
   color: var(--text-primary);
   font-size: 11px;
   font-weight: 700;
@@ -382,14 +382,14 @@
 .btn-transit-board-action:hover {
   background: var(--accent-red);
   border-color: var(--accent-red);
-  color: #FFFFFF;
+  color: #1F1A17;
 }
 
 .btn-transit-arrow {
   color: var(--accent-red);
 }
 .btn-transit-board-action:hover .btn-transit-arrow {
-  color: #FFFFFF;
+  color: #1F1A17;
 }
 
 /* CARTE 4 : MINI PANNEAUX BENTO */
@@ -402,8 +402,8 @@
 
 .transit-mini-panel {
   background: var(--surface-card);
-  border: 1px solid var(--border-subtle);
-  box-shadow: var(--highlight-top);
+  border: 2px solid var(--border-subtle);
+  box-shadow: none;
   border-radius: var(--radius-card);
   padding: 10px;
 }
@@ -455,13 +455,13 @@
 
 .s-dot.active {
   background: var(--text-primary);
-  color: #000000;
+  color: #1F1A17;
 }
 
 .btn-mini-action.transit-btn-secondary {
   width: 100%;
   background: var(--surface-elevated);
-  border: 1px solid var(--border-subtle);
+  border: 2px solid var(--border-subtle);
   color: var(--text-secondary);
   font-size: 9.5px;
   font-weight: 700;
@@ -506,7 +506,7 @@
 .cat-pill {
   white-space: nowrap;
   background: var(--surface-card);
-  border: 1px solid var(--border-subtle);
+  border: 2px solid var(--border-subtle);
   color: var(--text-secondary);
   font-size: 10px;
   font-weight: 700;
@@ -519,7 +519,7 @@
 .cat-pill.active {
   background: var(--surface-interactive);
   border-color: var(--border-strong);
-  color: #FFFFFF;
+  color: #1F1A17;
 }
 
 .protocol-list {
@@ -530,7 +530,7 @@
 
 .proto-row {
   background: var(--surface-card);
-  border: 1px solid var(--border-subtle);
+  border: 2px solid var(--border-subtle);
   border-radius: var(--radius-card);
   padding: 9px 10px;
   display: flex;

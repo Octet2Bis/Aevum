@@ -9,7 +9,7 @@
 .living-grid-screen {
   position: relative;
   overflow: hidden;
-  background: #090A0D;
+  background: #FFF4E0;
   padding: 0 !important;
 }
 
@@ -32,7 +32,7 @@
 .ambient-video-veil {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(9, 10, 13, 0.7) 0%, rgba(9, 10, 13, 0.92) 50%, #090A0D 100%);
+  background: linear-gradient(180deg, rgba(255, 244, 224, 0.7) 0%, rgba(255, 244, 224, 0.92) 50%, #FFF4E0 100%);
 }
 
 .living-grid-scrollable {
@@ -51,52 +51,52 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(31, 26, 23, 0.06);
+  border: 2px solid #1F1A17;
   padding: 3px 8px;
-  border-radius: 4px;
+  border-radius: var(--wob-4);
 }
 
 .pulse-red-node {
-  color: #E6392F;
+  color: #1F1A17;
   font-size: 10px;
   animation: pulse-node 1.5s infinite;
 }
 
 .station-code {
-  font-family: 'Space Grotesk', monospace;
+  font-family: var(--font-text);
   font-size: 9px;
   font-weight: 800;
   letter-spacing: 0.08em;
-  color: #F4EFE6;
+  color: #1F1A17;
 }
 
 .station-track-badge {
-  font-family: 'Barlow Condensed', sans-serif;
+  font-family: var(--font-display);
   font-size: 9px;
   font-weight: 800;
-  background: #00A86B;
-  color: #FFFFFF;
+  background: #46C46E;
+  color: #1F1A17;
   padding: 1px 4px;
-  border-radius: 2px;
+  border-radius: var(--wob-4);
 }
 
 .you-are-here-title {
-  font-family: 'Barlow Condensed', sans-serif;
+  font-family: var(--font-display);
   font-size: 44px;
   font-weight: 900;
   line-height: 0.92;
   letter-spacing: -0.04em;
-  color: #F4EFE6;
+  color: #1F1A17;
   margin: 8px 0 4px 0;
   text-transform: uppercase;
 }
 
 .calm-guidance-txt {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-text);
   font-size: 11px;
   font-weight: 600;
-  color: rgba(244, 239, 230, 0.55);
+  color: rgba(31, 26, 23, 0.55);
 }
 
 .living-grid-container {
@@ -106,18 +106,18 @@
 }
 
 .grid-tile {
-  background: rgba(18, 20, 25, 0.88);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.09);
-  border-radius: 16px;
+  background: rgba(255, 244, 224, 0.88);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border: 2px solid #1F1A17;
+  border-radius: var(--wob-3);
   padding: 12px 14px;
   position: relative;
   transition: border-color 0.2s ease, transform 0.2s ease;
 }
 
 .grid-tile:hover {
-  border-color: rgba(255, 255, 255, 0.18);
+  border-color: #1F1A17;
 }
 
 .tile-top-header {
@@ -128,49 +128,49 @@
 }
 
 .tile-tag {
-  font-family: 'Barlow Condensed', sans-serif;
+  font-family: var(--font-display);
   font-size: 10px;
   font-weight: 900;
   letter-spacing: 0.08em;
 }
 
-.red-tag { color: #E6392F; }
-.yellow-tag { color: #F5B800; }
-.green-tag { color: #00A86B; }
+.red-tag { color: #1F1A17; }
+.yellow-tag { color: #1F1A17; }
+.green-tag { color: #1F1A17; }
 
 .tile-badge-time, .tile-badge-streak, .tile-badge-lvl {
-  font-family: 'Space Grotesk', monospace;
+  font-family: var(--font-text);
   font-size: 8.5px;
   font-weight: 800;
-  background: rgba(255, 255, 255, 0.08);
-  color: #F4EFE6;
+  background: rgba(31, 26, 23, 0.08);
+  color: #1F1A17;
   padding: 2px 6px;
-  border-radius: 4px;
+  border-radius: var(--wob-4);
 }
 
 /* Mini-Jeu dans la Grille */
 .tile-chalkboard {
-  background: #111814;
-  border: 1px solid #1E2D24;
-  border-radius: 8px;
+  background: #FFE7BD;
+  border: 2px solid #1F1A17;
+  border-radius: var(--wob-4);
   padding: 10px;
   margin-bottom: 8px;
   position: relative;
 }
 
 .chalk-board-mini {
-  font-family: 'Space Grotesk', monospace;
+  font-family: var(--font-text);
   font-size: 10.5px;
-  color: #E2E8F0;
+  color: #1F1A17;
   line-height: 1.4;
 }
 
 .chalk-board-mini .written {
-  color: #F4EFE6;
+  color: #1F1A17;
 }
 
 .chalk-board-mini .placeholder {
-  color: rgba(244, 239, 230, 0.35);
+  color: rgba(31, 26, 23, 0.35);
   font-style: italic;
 }
 
@@ -179,43 +179,43 @@
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%) rotate(-12deg);
-  border: 2px solid #E6392F;
-  color: #E6392F;
-  font-family: 'Barlow Condensed', sans-serif;
+  border: 2px solid #FF5B3A;
+  color: #1F1A17;
+  font-family: var(--font-display);
   font-size: 16px;
   font-weight: 900;
   letter-spacing: 0.12em;
   padding: 2px 8px;
-  border-radius: 4px;
-  background: rgba(17, 24, 20, 0.9);
+  border-radius: var(--wob-4);
+  background: rgba(255, 244, 224, 0.9);
 }
 
 .btn-tile-tap {
   width: 100%;
-  background: #E6392F;
-  color: #FFFFFF;
+  background: #FF5B3A;
+  color: #1F1A17;
   border: none;
-  font-family: 'Barlow Condensed', sans-serif;
+  font-family: var(--font-display);
   font-size: 12px;
   font-weight: 900;
   letter-spacing: 0.05em;
   padding: 9px;
-  border-radius: 6px;
+  border-radius: var(--wob-4);
   cursor: pointer;
-  box-shadow: 0 3px 0 #991B1B;
+  box-shadow: none;
   transition: all 0.1s ease;
 }
 
 .btn-tile-tap:active {
   transform: translateY(2px);
-  box-shadow: 0 1px 0 #991B1B;
+  box-shadow: none;
 }
 
 /* Fourche Métro SVG */
 .metro-fork-svg-box {
-  background: #101216;
-  border: 1px solid rgba(255, 255, 255, 0.06);
-  border-radius: 10px;
+  background: #FFF4E0;
+  border: 2px solid #1F1A17;
+  border-radius: var(--wob-3);
   padding: 6px;
   margin: 6px 0;
 }
@@ -233,18 +233,18 @@
   display: flex;
   justify-content: space-between;
   font-size: 8.5px;
-  color: rgba(244, 239, 230, 0.6);
+  color: rgba(31, 26, 23, 0.6);
   margin-top: 4px;
 }
 
 .fork-status-row strong {
-  color: #E6392F;
+  color: #1F1A17;
 }
 
 .fork-xp {
-  font-family: 'Space Grotesk', monospace;
+  font-family: var(--font-text);
   font-weight: 800;
-  color: #F5B800;
+  color: #1F1A17;
 }
 
 /* Panneaux d'Aiguillage (Zéro Navbar Fixe) */
@@ -256,9 +256,9 @@
 }
 
 .sign-direction-tile {
-  background: #14161B;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 10px;
+  background: #FFE7BD;
+  border: 2px solid #1F1A17;
+  border-radius: var(--wob-3);
   padding: 10px 12px;
   display: flex;
   align-items: center;
@@ -269,14 +269,14 @@
 }
 
 .sign-direction-tile:hover {
-  background: #1A1D24;
-  border-color: rgba(255, 255, 255, 0.25);
+  background: #FFE7BD;
+  border-color: #1F1A17;
   transform: translateX(2px);
 }
 
 .sign-arrow-icon {
   font-size: 14px;
-  color: #F5B800;
+  color: #1F1A17;
   font-weight: 900;
 }
 
@@ -287,34 +287,34 @@
 }
 
 .sign-tile-title {
-  font-family: 'Barlow Condensed', sans-serif;
+  font-family: var(--font-display);
   font-size: 13px;
   font-weight: 900;
   letter-spacing: 0.04em;
-  color: #F4EFE6;
+  color: #1F1A17;
 }
 
 .sign-tile-sub {
   font-size: 9px;
-  color: rgba(244, 239, 230, 0.45);
+  color: rgba(31, 26, 23, 0.45);
 }
 
 .sign-tile-code {
-  font-family: 'Space Grotesk', monospace;
+  font-family: var(--font-text);
   font-size: 8px;
   font-weight: 800;
-  background: rgba(255, 255, 255, 0.08);
-  color: #F4EFE6;
+  background: rgba(31, 26, 23, 0.08);
+  color: #1F1A17;
   padding: 2px 6px;
-  border-radius: 4px;
+  border-radius: var(--wob-4);
 }
 
 .sign-shield-tile .sign-arrow-icon {
-  color: #E6392F;
+  color: #1F1A17;
 }
 
 .sign-shield-tile .sign-tile-code {
-  background: rgba(230, 57, 47, 0.2);
-  color: #E6392F;
-  border: 1px solid rgba(230, 57, 47, 0.4);
+  background: rgba(255, 91, 58, 0.2);
+  color: #1F1A17;
+  border: 2px solid rgba(255, 91, 58, 0.4);
 }
