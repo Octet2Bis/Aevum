@@ -61,4 +61,4 @@ Documentation/   Research: protocols, Screen Time API, voice of customer
 scripts/         Quality checks run in CI
 ```
 
-Product, design and code by Antoine Lecerf, built with Claude Code.
+Product, design and code by Antoine Lecerf, built with Claude Code. Released under the [MIT licence](LICENSE).
