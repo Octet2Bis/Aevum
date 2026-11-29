@@ -7,9 +7,9 @@
 **An iOS wellness app that turns screen-time overload into a 45-second active break.**
 When a locked app crosses its daily threshold, Aevum does not just block it: it offers a short physical protocol (breathing, eye mobility, spinal decompression) and unlocks a grace window once it is done.
 
-![Web simulator in the browser: toolbar to switch screens, simulate a Screen Time block or test a protocol](docs/screenshots/simulator.png)
+![Web simulator in the browser: the app inside an iPhone frame, with its four tabs (Today, Protocols, Vault, Shield)](docs/screenshots/simulator.png)
 
-![Web simulator: dashboard, a mini-game, the posture captcha, the vault of unlocked rewards](docs/screenshots/overview.png)
+![Web simulator: dashboard, protocol list, a breathing protocol, the Screen Time block asking for a pause](docs/screenshots/overview.png)
 
 > **Try it:** [the web simulator runs in your browser](https://octet2bis.github.io/Aevum/), nothing to install.
 >
@@ -32,7 +32,7 @@ Four gates, each a file in this repo, before any line of UI:
 
 1. [`BRIEF.md`](BRIEF.md): problem, persona, anti-scope (no social feed, no paywall on the diagnostic, no biometric data on a server).
 2. [`PRD.md`](PRD.md): use cases, state machine, data model.
-3. [`DESIGN_CONTRACT.md`](DESIGN_CONTRACT.md): "Swiss transit" visual identity, palette, 8 px grid, radii.
+3. [`DESIGN_CONTRACT.md`](DESIGN_CONTRACT.md): "Swiss transit" visual identity of the iOS app, palette, 8 px grid, radii. The web demo already uses the newer Naïf identity (cream paper, felt-pen outlines, five bright colours).
 4. Build: SwiftUI app + vanilla JS simulator sharing the **same JSON catalogues**. No catalogue is inlined in code.
 
 Research behind the content lives in [`Documentation/`](Documentation/): protocol compendium, Screen Time API notes, and voice of customer from r/nosurf (titles and links only). Notes are in French; [`Documentation/README.md`](Documentation/README.md) is the English index.
@@ -55,7 +55,7 @@ Every claim above is backed by a check you can run.
 node web_preview/server.js        # simulator on http://127.0.0.1:3000
 ```
 
-The toolbar above the phone drives the demo: open a mini-game, simulate a blocked app (Screen Time shield), test a protocol, switch light/dark.
+The simulator is the app itself on an iPhone screen. Four tabs: Today (streak, agave, next pause, mini-game), Protocols, Vault, Shield. On the Shield tab, « Ouvrir une app verrouillée » plays the Screen Time block: take the pause and the app opens for 15 minutes.
 
 iOS, on a Mac with Xcode 15+: `brew install xcodegen && xcodegen generate`, then open `Aevum.xcodeproj`. Signing, Family Controls and TestFlight steps: [`README_XCODE_MAC.md`](README_XCODE_MAC.md).
 

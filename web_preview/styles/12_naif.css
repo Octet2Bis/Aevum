@@ -1,0 +1,190 @@
+/* 12_naif.css — Finitions de la planche 05 « Naïf » (Harness Studio).
+   Chargé en dernier : titres au feutre, cartes cernées, rien n'est tout à fait droit. */
+
+body { background: var(--paper); color: var(--ink); font-family: var(--font-text); }
+
+h1, h2, h3, h4, .screen-title, .dash-greeting, .challenge-title, .hero-num, .signboard-action-title,
+.sim-brand-title, .agave-title, .transit-platform-title {
+  font-family: var(--font-display);
+  letter-spacing: 0;
+}
+
+/* Châssis : un téléphone tracé au feutre */
+.iphone-frame { background: var(--ink); border: 3px solid var(--ink); box-shadow: none; }
+.iphone-screen { background: var(--paper); }
+.dynamic-island, .iphone-notch { background: var(--ink) !important; color: var(--paper) !important; border-color: var(--ink) !important; }
+.dynamic-island * { color: var(--paper) !important; }
+
+/* Toute surface est cernée de noir */
+.bento-card, .daily-shot-card, .sim-panel-card { border: var(--line); border-radius: var(--wob-3); }
+
+/* Agave : chaque pastille prend la couleur de crayon de sa feuille, le mot reste à l'encre */
+.leaf-chip { border: 2px solid var(--ink) !important; padding: 3px 9px; }
+.leaf-chip .chip-name, .leaf-chip .chip-pct { color: var(--ink) !important; }
+.leaf-chip .chip-pct { font-family: var(--font-display); font-size: 14px; }
+.chip-top { background: var(--red); transform: translateX(-50%) rotate(-2deg); }
+.chip-top-left { background: var(--yellow); transform: rotate(2deg); }
+.chip-top-right { background: var(--pink); transform: rotate(-2deg); }
+.chip-bottom-left, .chip-bottom-right { background: var(--green); }
+.chip-bottom-right { transform: rotate(2deg); }
+.agave-eyebrow { color: var(--ink) !important; }
+
+/* Lecteurs de protocole : page crème, commandes au feutre (fini l'aplat pleine page) */
+.hardware-player-screen, .hardware-player-screen.theme-vermilion { background: var(--paper) !important; color: var(--ink) !important; }
+.te-screen-title { font-family: var(--font-display); font-weight: 700; font-size: 25px; letter-spacing: 0; line-height: 1.1; }
+.te-proto-source { font-family: var(--font-hand); font-size: 17px; font-weight: 700; opacity: 1; line-height: 1.15; }
+.te-close-btn { background: var(--paper); border: var(--line); }
+.te-speaker-grill, .te-speaker-grill-slotted { background: var(--yellow); border: var(--line); border-radius: 50% 46% 52% 48% / 48% 52% 46% 50%; }
+.theme-vermilion .te-speaker-grill, .theme-vermilion .te-speaker-grill-slotted { background: var(--red); }
+.grill-dot, .theme-vermilion .grill-dot { background: var(--ink); }
+.grill-dot.active { background: var(--paper) !important; outline: 2px solid var(--ink); }
+.slotted-line { background: var(--ink); }
+.slotted-line.active { background: var(--paper); outline: 2px solid var(--ink); }
+.te-time-countdown { font-family: var(--font-display); font-weight: 800; font-size: 40px; }
+.te-knob-cell, .theme-vermilion .te-knob-cell { background: var(--paper-2); border: var(--line); border-radius: var(--wob-3); }
+.te-knob-cell:nth-child(2) { border-radius: var(--wob-4); }
+.te-hardware-knob { background: var(--yellow); border: var(--line); border-radius: 50% 46% 52% 48% / 48% 52% 46% 50%; }
+.theme-vermilion .te-hardware-knob { background: var(--red); }
+.knob-yellow-indicator { background: var(--ink) !important; }
+.btn-te-pulse-action, .theme-vermilion .btn-te-pulse-action { background: var(--blue) !important; color: var(--paper) !important; border: var(--line) !important;
+  border-radius: var(--wob-3) !important; font-family: var(--font-display); transform: rotate(-1deg); }
+
+/* ==========================================================================
+   LA DÉMO EST UN TÉLÉPHONE : scène, barre d'état, onglets, écrans plein cadre
+   ========================================================================== */
+.sim-stage { flex-direction: column; gap: 14px; padding: 24px 16px; min-height: 100vh; }
+.sim-caption { font-family: var(--font-hand); font-size: 20px; font-weight: 700; color: var(--ink); transform: rotate(-1.5deg); }
+.dynamic-island { background: var(--ink); border: none; width: 96px; height: 26px; top: 10px; }
+
+.ios-status-bar { height: 44px; padding: 0 28px 0 32px; color: var(--ink); font-family: var(--font-text); font-size: 14px; background: var(--paper); }
+.ios-status-bar .sb-icons { display: flex; gap: 6px; align-items: center; }
+.ios-status-bar svg { fill: currentColor; }
+
+.app-screen { overflow-y: auto; scrollbar-width: none; padding: 52px 16px 96px 16px; }
+.app-screen::-webkit-scrollbar { display: none; }
+.iphone-screen.is-immersive .app-screen { padding-bottom: 24px; }
+
+.ios-tab-bar { position: absolute; left: 10px; right: 10px; bottom: 10px; z-index: 70; display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 4px; padding: 6px; background: var(--paper); border: var(--line); border-radius: var(--wob-3); }
+.iphone-screen.is-immersive .ios-tab-bar { display: none; }
+.ios-tab-item { display: flex; flex-direction: column; align-items: center; gap: 1px; padding: 5px 0 4px; background: transparent; border: 2px solid transparent;
+  border-radius: var(--wob-4); color: var(--ink); cursor: pointer; font-family: var(--font-display); }
+.ios-tab-item .tab-ico { font-size: 17px; line-height: 1; }
+.ios-tab-item .tab-label { font-size: 11px; font-weight: 600; }
+.ios-tab-item.active { background: var(--yellow); border-color: var(--ink); }
+
+.tab-header { margin: 4px 2px 14px; }
+.tab-title { font-family: var(--font-display); font-weight: 800; font-size: 34px; line-height: 1; }
+.tab-sub { font-size: 13.5px; margin-top: 6px; line-height: 1.35; }
+
+/* Pause recommandée */
+.next-pause-card { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2px 10px; width: 100%; text-align: left; margin: 2px 0 12px;
+  padding: 12px 14px; background: var(--blue); color: var(--paper); border: var(--line); border-radius: var(--wob-1); cursor: pointer; transform: rotate(-0.6deg); }
+.next-pause-eyebrow { grid-column: 1; font-family: var(--font-hand); font-size: 18px; font-weight: 700; line-height: 1; }
+.next-pause-title { grid-column: 1; font-family: var(--font-display); font-weight: 700; font-size: 16px; line-height: 1.15; }
+.next-pause-go { grid-column: 2; grid-row: 1 / span 2; background: var(--yellow); color: var(--ink); border: 2px solid var(--ink); border-radius: var(--wob-4);
+  padding: 7px 10px 6px; font-family: var(--font-display); font-weight: 700; font-size: 13px; }
+
+/* Onglet Protocoles */
+.protocol-family { margin-bottom: 16px; }
+.protocol-family-title { font-family: var(--font-display); font-size: 20px; font-weight: 700; display: inline-block; padding: 2px 10px 0; margin-bottom: 8px;
+  border: 2px solid var(--ink); border-radius: var(--wob-4); }
+.fam-1 .protocol-family-title { background: var(--green); }
+.fam-2 .protocol-family-title { background: var(--yellow); transform: rotate(-1deg); }
+.fam-3 .protocol-family-title { background: var(--pink); }
+.fam-4 .protocol-family-title { background: var(--red); transform: rotate(1deg); }
+.protocol-row { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 10px; text-align: left; margin-bottom: 6px;
+  padding: 10px 12px; background: var(--paper); border: 2px solid var(--ink); border-radius: var(--wob-3); color: var(--ink); cursor: pointer; }
+.protocol-row:nth-child(odd) { border-radius: var(--wob-4); }
+.protocol-row:active { background: var(--paper-2); }
+.protocol-row-title { font-family: var(--font-text); font-weight: 600; font-size: 13.5px; line-height: 1.25; }
+.protocol-row-meta { flex: none; font-family: var(--font-display); font-weight: 700; font-size: 13px; background: var(--paper-2); border: 2px solid var(--ink);
+  border-radius: var(--wob-4); padding: 3px 7px 2px; }
+
+/* Onglet Bouclier */
+.shield-status-card { display: grid; gap: 2px; padding: 14px; margin-bottom: 12px; background: var(--green); border: var(--line); border-radius: var(--wob-1); }
+.shield-status-lbl { font-family: var(--font-hand); font-size: 18px; font-weight: 700; }
+.shield-status-val { font-family: var(--font-display); font-size: 30px; font-weight: 800; line-height: 1; }
+.shield-status-sub { font-size: 13px; }
+.locked-apps { list-style: none; display: grid; gap: 6px; margin-bottom: 14px; }
+.locked-apps li { display: grid; grid-template-columns: 36px 1fr auto; align-items: center; gap: 10px; padding: 8px 10px; background: var(--paper);
+  border: 2px solid var(--ink); border-radius: var(--wob-3); }
+.app-ico { width: 34px; height: 34px; display: grid; place-items: center; border: 2px solid var(--ink); border-radius: 30% 36% 32% 38%;
+  font-family: var(--font-display); font-weight: 800; }
+.ico-a { background: var(--pink); } .ico-b { background: var(--red); } .ico-c { background: var(--yellow); }
+.app-name { font-weight: 600; font-size: 14px; }
+.app-limit { font-size: 12px; }
+.btn-try-shield { width: 100%; padding: 13px; background: var(--red); color: var(--ink); border: var(--line); border-radius: var(--wob-3);
+  font-family: var(--font-display); font-weight: 700; font-size: 16px; cursor: pointer; transform: rotate(-1deg); }
+.shield-note { font-family: var(--font-hand); font-size: 17px; font-weight: 700; text-align: center; margin-top: 10px; }
+
+/* L'écran de blocage, tel qu'il s'affiche par-dessus l'app verrouillée */
+.shield-native-overlay { background: var(--paper) !important; padding: 0 !important; }
+.shield-giant-arrow-screen { background: var(--red) !important; color: var(--ink) !important; border: var(--line); border-radius: var(--wob-1);
+  margin: 52px 14px 14px; padding: 18px !important; height: auto !important; }
+.giant-bg-arrow-svg { opacity: 0.35; }
+.shield-carrier-txt { font-family: var(--font-hand); font-size: 20px; font-weight: 700; color: var(--ink) !important; }
+.shield-station-token-bullet { background: var(--pink) !important; color: var(--ink) !important; border: 2px solid var(--ink); }
+.shield-huge-title { font-family: var(--font-display) !important; font-weight: 800; font-size: 40px !important; line-height: 1 !important; color: var(--ink) !important; }
+.shield-artist-sub { font-family: var(--font-text) !important; font-size: 14px !important; line-height: 1.4; color: var(--ink) !important; margin: 10px 0 18px; }
+.shield-transport-actions-row { display: grid !important; grid-template-columns: 1fr !important; gap: 8px !important; }
+.btn-transport-pill { width: 100%; justify-content: center; padding: 12px !important; background: var(--paper) !important; color: var(--ink) !important;
+  border: var(--line) !important; border-radius: var(--wob-3) !important; font-family: var(--font-display) !important; font-weight: 700; font-size: 15px !important; }
+.btn-transport-pill.center-primary { background: var(--yellow) !important; transform: rotate(-1deg); }
+.btn-transport-pill.btn-shield-ghost { background: transparent !important; border-color: transparent !important; text-decoration: underline wavy; text-underline-offset: 5px; }
+
+/* Récompense */
+#screen-reward { justify-content: center; }
+.reward-title { font-family: var(--font-display); font-size: 36px; }
+
+/* Écran défilant : les cartes gardent leur hauteur au lieu de s'écraser. */
+.app-screen > * { flex-shrink: 0; }
+
+/* Lecteur : les titres passent sous la barre d'état, pas dessous. */
+.hardware-player-screen { padding-top: 56px !important; }
+
+/* Boutons de lecteur sans fonction dans la démo. */
+.te-knobs-grid,
+.happening-mode-selector { display: none !important; }
+
+/* Modales plein écran : l'en-tête descend sous la barre d'état. */
+.agave-modal .modal-nav-header { padding-top: 48px; }
+.sat-gauge-card, .detail-stats-section, .stat-row-item { border-color: var(--ink); }
+.stat-dot { display: inline-block; width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--ink); background: var(--yellow); }
+.dot-clock, .dot-bars { background: var(--red); }
+.dot-spine, .dot-shoe { background: var(--green); }
+.dot-wind, .dot-heart { background: var(--blue); }
+.dot-moon, .dot-flame { background: var(--pink); }
+.badge-icon-disc { font-family: var(--font-display); font-weight: 700; font-size: 20px; color: var(--ink); }
+
+/* L'heure et l'îlot restent visibles au-dessus des modales et du blocage, comme sur un vrai iPhone.
+   z-index : au-dessus de .agave-modal (900), sous les feuilles plein écran (3000). */
+.iphone-frame .ios-status-bar { z-index: 950; }
+.iphone-frame .dynamic-island { z-index: 960; }
+.vault-card { border-color: var(--ink); }
+
+.agave-modal .modal-nav-header { height: auto; padding: 50px 16px 10px; border-bottom: var(--line); }
+.modal-top-tag { font-family: var(--font-hand); font-size: 20px; text-transform: none; letter-spacing: 0; color: var(--ink); }
+.divider-label { color: var(--ink) !important; font-family: var(--font-hand); font-size: 17px; text-transform: none; letter-spacing: 0; }
+.article-meta-badge { color: var(--ink) !important; }
+.badge-date { display: none; }
+.swiss-clock-canvas { height: 230px !important; }
+
+/* Écran de récompense : centré, une seule action. */
+#screen-reward { justify-content: center; }
+.reward-content { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; padding: 0 8px; }
+.sparkle-circle { width: 84px; height: 84px; border-radius: 50%; background: var(--green); border: var(--line); display: grid; place-items: center; }
+.sparkle-circle span { font-family: var(--font-display); font-size: 42px; color: var(--ink); }
+.reward-sub { font-family: var(--font-hand); font-size: 24px; }
+.reward-bento { width: 100%; background: var(--yellow); border: var(--line); border-radius: var(--wob-3); padding: 16px; }
+.reward-row { display: flex; justify-content: space-around; gap: 12px; }
+.reward-val-main { display: block; font-family: var(--font-display); font-size: 28px; color: var(--ink) !important; }
+.reward-sub-txt { display: block; font-size: 13px; }
+#btn-finish-reward { margin-top: 8px; }
+.modal-scroll-body > * { flex-shrink: 0; }
+.video-auto-notice { color: var(--ink); background: var(--yellow); border: 2px solid var(--ink); }
+.streak-schedule-table { grid-template-columns: 1fr; }
+@media (max-width: 600px) {
+  .agave-modal .modal-nav-header { padding-top: 12px; }
+  .hardware-player-screen { padding-top: max(16px, env(safe-area-inset-top, 16px)) !important; }
+}

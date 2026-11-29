@@ -9,13 +9,13 @@
    ========================================================================== */
 
 :root {
-  --transit-orange: #FF4400;
-  --transit-green: #00C853;
-  --transit-teal: #008080;
-  --transit-amber: #FF8C00;
-  --transit-charcoal: #121216;
-  --transit-card-bg: #1A1A22;
-  --transit-mastic: #E0DFDB;
+  --transit-orange: var(--red);
+  --transit-green: var(--green);
+  --transit-teal: var(--blue);
+  --transit-amber: var(--yellow);
+  --transit-charcoal: var(--ink);
+  --transit-card-bg: var(--paper);
+  --transit-mastic: var(--paper-2);
 }
 
 /* --- SECTION PRINCIPALE DASHBOARD AGAVE (SWISS TRANSIT GRID) --- */
@@ -25,14 +25,14 @@
   flex-direction: column;
   gap: 12px;
   overflow-y: auto;
-  background: #0D0D10;
+  background: #FFF4E0;
 }
 
 /* 1. STREAK CARD DE CONNEXION (STYLE PLATFORM 08) */
 .agave-streak-card.swiss-platform-card {
-  background: #18181D;
-  border: 1.5px solid #1F2022;
-  border-radius: 0px;
+  background: #FFE7BD;
+  border: 2px solid #1F1A17;
+  border-radius: var(--wob-4);
   padding: 0;
   overflow: hidden;
   cursor: pointer;
@@ -41,11 +41,11 @@
 
 .agave-streak-card.swiss-platform-card:hover {
   transform: translateY(-2px);
-  border-color: #FF4400;
+  border-color: #FF5B3A;
 }
 
 .swiss-banner-orange {
-  background: #FF4400;
+  background: #FF5B3A;
   padding: 8px 14px;
   display: flex;
   justify-content: space-between;
@@ -59,28 +59,28 @@
 }
 
 .platform-lbl {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 22px;
   font-weight: 800;
-  color: #FFFFFF;
+  color: #1F1A17;
   letter-spacing: -0.03em;
   line-height: 1;
 }
 
 .platform-sub {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-text);
   font-size: 9px;
   font-weight: 700;
-  color: rgba(255, 255, 255, 0.85);
+  color: rgba(31, 26, 23, 0.85);
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
 .platform-giant-num {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 30px;
   font-weight: 900;
-  color: #FFFFFF;
+  color: #1F1A17;
   line-height: 1;
 }
 
@@ -89,38 +89,38 @@
   grid-template-columns: 1fr 1fr;
   gap: 6px;
   padding: 8px 14px;
-  background: #111115;
-  border-bottom: 1.5px solid rgba(255, 255, 255, 0.06);
+  background: #FFF4E0;
+  border-bottom: 2px solid #1F1A17;
 }
 
 .schedule-entry {
   display: flex;
   align-items: center;
   gap: 6px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 11px;
 }
 
 .sch-time {
   font-weight: 700;
-  color: #E3E4DF;
+  color: #1F1A17;
   font-variant-numeric: tabular-nums;
 }
 
 .sch-city {
   font-weight: 500;
-  color: #FFFFFF;
+  color: #1F1A17;
   flex: 1;
 }
 
 .sch-badge.done {
-  color: #00B75F;
+  color: #1F1A17;
   font-size: 10px;
   font-weight: 800;
 }
 
 .sch-badge.pending {
-  color: #FF8C00;
+  color: #1F1A17;
   font-size: 8px;
   font-weight: 700;
 }
@@ -130,7 +130,7 @@
   grid-template-columns: repeat(7, 1fr);
   gap: 4px;
   padding: 10px 14px;
-  background: #18181D;
+  background: #FFE7BD;
 }
 
 .day-capsule {
@@ -139,19 +139,19 @@
   align-items: center;
   justify-content: center;
   height: 36px;
-  border-radius: 0px;
-  background: rgba(255, 255, 255, 0.03);
-  border: 1.5px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--wob-4);
+  background: rgba(31, 26, 23, 0.03);
+  border: 2px solid #1F1A17;
   color: var(--text-muted);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 11px;
   font-weight: 700;
 }
 
 .day-capsule.checked {
-  background: #00B75F;
-  border-color: #00B75F;
-  color: #1F2022;
+  background: #46C46E;
+  border-color: #46C46E;
+  color: #1F1A17;
 }
 
 .day-capsule.checked .check-mark {
@@ -167,9 +167,9 @@
 
 /* 2. CARTE MAITRESSE : MON AGAVE (HERO GÉOMÉTRIQUE SUISSE) */
 .agave-hero-card.swiss-hero-card {
-  background: #18181D;
-  border: 1.5px solid #1F2022;
-  border-radius: 0px;
+  background: #FFE7BD;
+  border: 2px solid #1F1A17;
+  border-radius: var(--wob-4);
   padding: 16px 14px 18px 14px;
   position: relative;
   cursor: pointer;
@@ -178,7 +178,7 @@
 
 .agave-hero-card.swiss-hero-card:hover {
   transform: translateY(-2px);
-  border-color: #00B75F;
+  border-color: #46C46E;
 }
 
 .agave-card-head {
@@ -189,34 +189,34 @@
 }
 
 .agave-eyebrow {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 9px;
   font-weight: 800;
-  color: #00B75F;
+  color: #1F1A17;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   display: block;
 }
 
 .agave-main-title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 22px;
   font-weight: 800;
-  color: #FFFFFF;
+  color: #1F1A17;
   margin: 2px 0 0 0;
   letter-spacing: -0.03em;
 }
 
 .agave-sub-title {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-text);
   font-size: 11.5px;
   color: var(--text-muted);
 }
 
 .btn-agave-info {
-  background: rgba(255, 255, 255, 0.06);
-  border: 1.5px solid rgba(255, 255, 255, 0.12);
-  color: #FFFFFF;
+  background: rgba(31, 26, 23, 0.06);
+  border: 2px solid #1F1A17;
+  color: #1F1A17;
   width: 26px;
   height: 26px;
   border-radius: 50%;
@@ -246,20 +246,20 @@
 
 .leaf-chip {
   position: absolute;
-  background: #111116;
-  border: 1.5px solid rgba(255, 255, 255, 0.12);
-  border-radius: 0px;
+  background: #FFF4E0;
+  border: 2px solid #1F1A17;
+  border-radius: var(--wob-4);
   padding: 4px 8px;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 1px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  box-shadow: none;
   pointer-events: none;
 }
 
 .leaf-chip .chip-name {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-text);
   font-size: 8.5px;
   font-weight: 800;
   color: var(--text-secondary);
@@ -268,27 +268,27 @@
 }
 
 .leaf-chip .chip-pct {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 13px;
   font-weight: 900;
-  color: #FFFFFF;
+  color: #1F1A17;
   font-variant-numeric: tabular-nums;
 }
 
-.chip-top { top: 2px; left: 50%; transform: translateX(-50%); border-color: #FF4400; }
-.chip-top .chip-pct { color: #FF4400; }
+.chip-top { top: 2px; left: 50%; transform: translateX(-50%); border-color: #FF5B3A; }
+.chip-top .chip-pct { color: #1F1A17; }
 
-.chip-top-right { top: 42px; right: 4px; border-color: #008080; }
-.chip-top-right .chip-pct { color: #00B4D8; }
+.chip-top-right { top: 42px; right: 4px; border-color: #3A5BFF; }
+.chip-top-right .chip-pct { color: #3A5BFF; }
 
-.chip-bottom-right { bottom: 30px; right: 2px; border-color: #00B75F; }
-.chip-bottom-right .chip-pct { color: #00B75F; }
+.chip-bottom-right { bottom: 30px; right: 2px; border-color: #46C46E; }
+.chip-bottom-right .chip-pct { color: #1F1A17; }
 
-.chip-bottom-left { bottom: 30px; left: 2px; border-color: #00B75F; }
-.chip-bottom-left .chip-pct { color: #00B75F; }
+.chip-bottom-left { bottom: 30px; left: 2px; border-color: #46C46E; }
+.chip-bottom-left .chip-pct { color: #1F1A17; }
 
-.chip-top-left { top: 42px; left: 4px; border-color: #FF8C00; }
-.chip-top-left .chip-pct { color: #FF8C00; }
+.chip-top-left { top: 42px; left: 4px; border-color: #FF5B3A; }
+.chip-top-left .chip-pct { color: #1F1A17; }
 
 /* 3. BENTO ACTIONS RAPIDES (STYLE BAGGAGE RECLAIM & GATE A 3) */
 .agave-bento-row.swiss-bento-grid {
@@ -299,9 +299,9 @@
 
 .bento-action-card.swiss-card-baggage,
 .bento-action-card.swiss-card-gate {
-  background: #18181D;
-  border: 1.5px solid #1F2022;
-  border-radius: 0px;
+  background: #FFE7BD;
+  border: 2px solid #1F1A17;
+  border-radius: var(--wob-4);
   padding: 0;
   overflow: hidden;
   display: flex;
@@ -312,17 +312,17 @@
 
 .bento-action-card.swiss-card-baggage:hover {
   transform: translateY(-2px);
-  border-color: #FF4400;
+  border-color: #FF5B3A;
 }
 
 .bento-action-card.swiss-card-gate:hover {
   transform: translateY(-2px);
-  border-color: #00B75F;
+  border-color: #46C46E;
 }
 
 .swiss-bento-header-orange {
-  background: #FF4400;
-  color: #FFFFFF;
+  background: #FF5B3A;
+  color: #1F1A17;
   padding: 6px 10px;
   display: flex;
   justify-content: space-between;
@@ -330,7 +330,7 @@
 }
 
 .swiss-bento-header-orange .header-tag {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 10px;
   font-weight: 800;
   letter-spacing: 0.05em;
@@ -342,33 +342,33 @@
 }
 
 .swiss-bento-header-white {
-  background: #E3E4DF;
-  color: #1F2022;
+  background: #FFD23F;
+  color: #1F1A17;
   padding: 6px 10px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-bottom: 1.5px solid #1F2022;
+  border-bottom: 2px solid #1F1A17;
 }
 
 .swiss-bento-header-white .gate-tag {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 11px;
   font-weight: 900;
   text-transform: uppercase;
 }
 
 .swiss-bento-header-white .gate-sub {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-text);
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.06em;
-  color: #1F2022;
+  color: #1F1A17;
 }
 
 .bento-media-thumb {
   height: 75px;
-  background: #0E0E12;
+  background: #FFF4E0;
   position: relative;
   display: flex;
   align-items: center;
@@ -380,8 +380,8 @@
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  background: #FF4400;
-  color: #FFFFFF;
+  background: #FF5B3A;
+  color: #1F1A17;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -395,17 +395,17 @@
   left: 0;
   right: 0;
   height: 3px;
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(31, 26, 23, 0.1);
 }
 
 .mini-progress-fill {
   height: 100%;
-  background: #FF4400;
+  background: #FF5B3A;
 }
 
 .bento-game-thumb {
   height: 75px;
-  background: #0E0E12;
+  background: #FFF4E0;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -417,17 +417,17 @@
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: #00B75F;
+  background: #46C46E;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
 .gate-giant-num {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 26px;
   font-weight: 900;
-  color: #1F2022;
+  color: #1F1A17;
   line-height: 1;
 }
 
@@ -436,15 +436,15 @@
 }
 
 .bento-card-title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 12.5px;
   font-weight: 800;
-  color: #FFFFFF;
+  color: #1F1A17;
   margin: 0;
 }
 
 .bento-card-sub {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-text);
   font-size: 10px;
   color: var(--text-muted);
   line-height: 1.3;
@@ -454,7 +454,7 @@
 /* HORLOGE FERROVIAIRE SUISSE (MODALE DE DÉCOMPRESSION) */
 .swiss-clock-canvas {
   height: 200px !important;
-  background: #0A0A0D !important;
+  background: #FFF4E0 !important;
   padding: 12px;
 }
 
@@ -467,7 +467,7 @@
 .swiss-analog-clock-svg {
   width: 155px;
   height: 155px;
-  filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.7));
+  filter: none;
 }
 
 /* ==========================================================================
@@ -477,7 +477,7 @@
 .agave-modal {
   position: absolute;
   inset: 0;
-  background: #0C0C10;
+  background: #FFF4E0;
   z-index: 900;
   display: flex;
   flex-direction: column;
@@ -496,14 +496,14 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  background: #111116;
+  border-bottom: 2px solid #1F1A17;
+  background: #FFF4E0;
 }
 
 .btn-modal-close {
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  color: #FFFFFF;
+  background: rgba(31, 26, 23, 0.08);
+  border: 2px solid #1F1A17;
+  color: #1F1A17;
   width: 28px;
   height: 28px;
   border-radius: 50%;
@@ -517,11 +517,11 @@
 
 .btn-modal-close:hover {
   background: var(--transit-orange);
-  color: #FFFFFF;
+  color: #1F1A17;
 }
 
 .modal-top-tag {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 10px;
   font-weight: 800;
   color: var(--text-muted);
@@ -543,15 +543,15 @@
 }
 
 .suivi-title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 24px;
   font-weight: 800;
-  color: #FFFFFF;
+  color: #1F1A17;
   margin: 0;
 }
 
 .suivi-subtitle {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-text);
   font-size: 12px;
   color: var(--text-muted);
   margin-top: 4px;
@@ -565,8 +565,8 @@
 
 .sat-gauge-card {
   background: var(--transit-card-bg);
-  border: 1.5px solid rgba(255, 255, 255, 0.08);
-  border-radius: 14px;
+  border: 2px solid #1F1A17;
+  border-radius: var(--wob-3);
   padding: 12px;
   display: flex;
   flex-direction: column;
@@ -574,21 +574,21 @@
 }
 
 .sat-gauge-title {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-text);
   font-size: 11px;
   font-weight: 700;
-  color: #FFFFFF;
+  color: #1F1A17;
 }
 
 .sat-gauge-val {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 10px;
   color: var(--text-muted);
 }
 
 .sat-progress-track {
   height: 6px;
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(31, 26, 23, 0.08);
   border-radius: 999px;
   overflow: hidden;
 }
@@ -604,30 +604,30 @@
 .card-green .sat-progress-fill { background: var(--transit-green); }
 
 .sat-pct {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 13px;
   font-weight: 800;
-  color: #FFFFFF;
+  color: #1F1A17;
   text-align: right;
 }
 
 .detail-stats-section {
   background: var(--transit-card-bg);
-  border: 1.5px solid rgba(255, 255, 255, 0.08);
-  border-radius: 18px;
+  border: 2px solid #1F1A17;
+  border-radius: var(--wob-3);
   padding: 16px;
 }
 
 .stats-section-title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 15px;
   font-weight: 800;
-  color: #FFFFFF;
+  color: #1F1A17;
   margin: 0;
 }
 
 .stats-section-sub {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-text);
   font-size: 11px;
   color: var(--text-muted);
   margin: 2px 0 12px 0;
@@ -636,14 +636,14 @@
 .stats-list-container {
   display: flex;
   flex-direction: column;
-  divide-y: 1px solid rgba(255, 255, 255, 0.06);
+  divide-y: 1px solid rgba(31, 26, 23, 0.06);
 }
 
 .stat-row-item {
   display: flex;
   align-items: center;
   padding: 10px 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 2px solid #1F1A17;
 }
 
 .stat-icon-box {
@@ -658,14 +658,14 @@
 }
 
 .stat-row-title {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-text);
   font-size: 12px;
   font-weight: 700;
-  color: #FFFFFF;
+  color: #1F1A17;
 }
 
 .stat-row-sub {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-text);
   font-size: 10px;
   color: var(--text-muted);
 }
@@ -677,10 +677,10 @@
 }
 
 .stat-row-value {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 13px;
   font-weight: 800;
-  color: #FFFFFF;
+  color: #1F1A17;
 }
 
 .stat-row-arrow {
@@ -689,7 +689,7 @@
 }
 
 .stats-footer-note {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-text);
   font-size: 10px;
   color: var(--text-muted);
   margin-top: 14px;
@@ -703,7 +703,7 @@
 }
 
 .streak-detail-label {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 12px;
   font-weight: 800;
   color: var(--text-muted);
@@ -719,10 +719,10 @@
 }
 
 .streak-giant-num {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 64px;
   font-weight: 900;
-  color: #FFFFFF;
+  color: #1F1A17;
   line-height: 1;
 }
 
@@ -732,15 +732,15 @@
 }
 
 .streak-detail-sub {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-text);
   font-size: 13px;
   color: var(--text-secondary);
 }
 
 .streak-calendar-box {
   background: var(--transit-card-bg);
-  border: 1.5px solid rgba(255, 255, 255, 0.08);
-  border-radius: 18px;
+  border: 2px solid #1F1A17;
+  border-radius: var(--wob-3);
   padding: 16px;
 }
 
@@ -752,10 +752,10 @@
 }
 
 .cal-month-title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 15px;
   font-weight: 800;
-  color: #FFFFFF;
+  color: #1F1A17;
   margin: 0;
 }
 
@@ -769,7 +769,7 @@
   display: grid;
   grid-template-columns: repeat(7, 1fr);
   text-align: center;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 10px;
   font-weight: 700;
   color: var(--text-muted);
@@ -788,12 +788,12 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 6px;
-  font-family: 'Space Grotesk', sans-serif;
+  border-radius: var(--wob-4);
+  font-family: var(--font-text);
   font-size: 11px;
   font-weight: 700;
-  color: #FFFFFF;
-  background: rgba(255, 255, 255, 0.03);
+  color: #1F1A17;
+  background: rgba(31, 26, 23, 0.03);
   position: relative;
 }
 
@@ -801,7 +801,7 @@
 
 .cal-day.connected {
   background: var(--transit-green);
-  color: #000000;
+  color: #1F1A17;
   font-weight: 900;
 }
 
@@ -810,25 +810,25 @@
   justify-content: center;
   gap: 16px;
   margin-top: 14px;
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-text);
   font-size: 11px;
   color: var(--text-muted);
 }
 
 .leg-item { display: flex; align-items: center; gap: 6px; }
-.leg-dot { width: 10px; height: 10px; border-radius: 3px; }
+.leg-dot { width: 10px; height: 10px; border-radius: var(--wob-4); }
 .leg-dot.filled { background: var(--transit-green); }
-.leg-dot.outline { border: 1.5px solid rgba(255, 255, 255, 0.2); }
+.leg-dot.outline { border: 2px solid #1F1A17; }
 
 .rewards-section {
   background: var(--transit-card-bg);
-  border: 1.5px solid rgba(255, 255, 255, 0.08);
-  border-radius: 18px;
+  border: 2px solid #1F1A17;
+  border-radius: var(--wob-3);
   padding: 16px;
 }
 
 .rewards-title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 13px;
   font-weight: 800;
   color: var(--text-muted);
@@ -847,14 +847,14 @@
   flex-direction: column;
   align-items: center;
   padding: 10px;
-  background: rgba(255, 255, 255, 0.03);
-  border-radius: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(31, 26, 23, 0.03);
+  border-radius: var(--wob-3);
+  border: 2px solid #1F1A17;
   text-align: center;
 }
 
 .badge-item-card.unlocked .badge-icon-disc {
-  background: rgba(255, 68, 0, 0.15);
+  background: rgba(255, 91, 58, 0.15);
   border-color: var(--transit-orange);
 }
 
@@ -864,8 +864,8 @@
   width: 42px;
   height: 42px;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1.5px solid rgba(255, 255, 255, 0.1);
+  background: rgba(31, 26, 23, 0.05);
+  border: 2px solid #1F1A17;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -874,14 +874,14 @@
 }
 
 .badge-label {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 11px;
   font-weight: 800;
-  color: #FFFFFF;
+  color: #1F1A17;
 }
 
 .badge-date {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-text);
   font-size: 9px;
   color: var(--text-muted);
   margin-top: 2px;
@@ -889,15 +889,15 @@
 
 /* MODALE 3 : VIDÉO -> ARTICLE */
 .decompression-video-player {
-  background: #000000;
-  border-radius: 16px;
+  background: #FFF4E0;
+  border-radius: var(--wob-3);
   overflow: hidden;
-  border: 1.5px solid rgba(255, 255, 255, 0.1);
+  border: 2px solid #1F1A17;
 }
 
 .video-canvas-placeholder {
   height: 180px;
-  background: linear-gradient(180deg, #1C1C24 0%, #0D0D12 100%);
+  background: linear-gradient(180deg, #FFE7BD 0%, #FFF4E0 100%);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -910,8 +910,8 @@
   width: 50px;
   height: 50px;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.2);
-  color: #FFFFFF;
+  background: rgba(31, 26, 23, 0.2);
+  color: #1F1A17;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -919,32 +919,32 @@
 }
 
 .video-auto-notice {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 10px;
   font-weight: 700;
   color: var(--transit-orange);
-  background: rgba(255, 68, 0, 0.15);
+  background: rgba(255, 91, 58, 0.15);
   padding: 4px 8px;
-  border-radius: 6px;
+  border-radius: var(--wob-4);
 }
 
 .video-controls-bar {
   padding: 10px 14px;
-  background: #14141A;
+  background: #FFE7BD;
   display: flex;
   align-items: center;
   gap: 10px;
 }
 
 .vid-ctrl-icon {
-  color: #FFFFFF;
+  color: #1F1A17;
   font-size: 12px;
 }
 
 .video-progress-track {
   flex: 1;
   height: 4px;
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(31, 26, 23, 0.1);
   border-radius: 999px;
   overflow: hidden;
 }
@@ -955,25 +955,25 @@
 }
 
 .video-timer-txt {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 11px;
   font-weight: 700;
-  color: #FFFFFF;
+  color: #1F1A17;
 }
 
 .transition-dotted-divider {
-  border-top: 2px dashed rgba(255, 68, 0, 0.5);
+  border-top: 2px dashed rgba(255, 91, 58, 0.5);
   margin: 10px 0;
   text-align: center;
   position: relative;
 }
 
 .divider-label {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 9px;
   font-weight: 800;
   color: var(--transit-orange);
-  background: #0C0C10;
+  background: #FFF4E0;
   padding: 0 8px;
   position: relative;
   top: -9px;
@@ -982,22 +982,22 @@
 
 .decompression-article-body {
   background: var(--transit-card-bg);
-  border: 1.5px solid rgba(255, 255, 255, 0.08);
-  border-radius: 18px;
+  border: 2px solid #1F1A17;
+  border-radius: var(--wob-3);
   padding: 18px;
 }
 
 .article-main-title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 18px;
   font-weight: 800;
-  color: #FFFFFF;
+  color: #1F1A17;
   margin: 0 0 8px 0;
   line-height: 1.3;
 }
 
 .article-meta-badge {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 10px;
   font-weight: 700;
   color: var(--transit-green);
@@ -1005,9 +1005,9 @@
 }
 
 .article-paragraphs p {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-text);
   font-size: 12.5px;
-  color: #D1D1D6;
+  color: #1F1A17;
   line-height: 1.6;
   margin-bottom: 12px;
 }
@@ -1021,14 +1021,14 @@
 
 .mem-stat-card {
   background: var(--transit-card-bg);
-  border: 1.5px solid rgba(255, 255, 255, 0.08);
-  border-radius: 14px;
+  border: 2px solid #1F1A17;
+  border-radius: var(--wob-3);
   padding: 12px;
   text-align: center;
 }
 
 .mem-stat-lbl {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 10px;
   font-weight: 800;
   color: var(--text-muted);
@@ -1037,16 +1037,16 @@
 }
 
 .mem-stat-val {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 24px;
   font-weight: 900;
-  color: #FFFFFF;
+  color: #1F1A17;
 }
 
 .memory-grid-wrapper {
   background: var(--transit-card-bg);
-  border: 1.5px solid rgba(255, 255, 255, 0.08);
-  border-radius: 20px;
+  border: 2px solid #1F1A17;
+  border-radius: var(--wob-3);
   padding: 16px;
 }
 
@@ -1058,14 +1058,14 @@
 
 .memory-cell-btn {
   aspect-ratio: 1;
-  background: #111116;
-  border: 1.5px solid rgba(255, 255, 255, 0.1);
-  border-radius: 12px;
+  background: #FFF4E0;
+  border: 2px solid #1F1A17;
+  border-radius: var(--wob-3);
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 20px;
-  color: #FFFFFF;
+  color: #1F1A17;
   cursor: pointer;
   transition: all 0.15s ease;
 }
@@ -1077,7 +1077,7 @@
 
 .memory-cell-btn.revealed {
   background: var(--transit-green);
-  color: #000000;
+  color: #1F1A17;
   border-color: var(--transit-green);
 }
 
@@ -1089,11 +1089,11 @@
 
 .btn-memory-ctrl {
   background: var(--transit-card-bg);
-  border: 1.5px solid rgba(255, 255, 255, 0.1);
-  border-radius: 12px;
+  border: 2px solid #1F1A17;
+  border-radius: var(--wob-3);
   padding: 12px;
-  color: #FFFFFF;
-  font-family: 'Space Grotesk', sans-serif;
+  color: #1F1A17;
+  font-family: var(--font-text);
   font-size: 11px;
   font-weight: 800;
   display: flex;
@@ -1105,7 +1105,7 @@
 }
 
 .btn-memory-ctrl:hover {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(31, 26, 23, 0.1);
 }
 
 /* ==========================================================================
@@ -1117,9 +1117,9 @@
   left: 0;
   width: 100vw;
   height: 100dvh;
-  background: rgba(0, 0, 0, 0.75);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: rgba(255, 244, 224, 0.75);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   z-index: 3000;
   display: flex;
   justify-content: center;
@@ -1135,15 +1135,15 @@
 
 .system-modal-content {
   background: var(--surface-card);
-  border: 1px solid var(--border-strong);
-  border-radius: 20px;
+  border: 2px solid var(--border-strong);
+  border-radius: var(--wob-3);
   width: 100%;
   max-width: 440px;
   max-height: 85vh;
   overflow-y: auto;
   padding: 20px;
   color: var(--text-primary);
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+  box-shadow: none;
 }
 
 .system-modal-content .sidebar-header {
@@ -1152,7 +1152,7 @@
   align-items: center;
   margin-bottom: 16px;
   padding-bottom: 12px;
-  border-bottom: 1px solid var(--border-subtle);
+  border-bottom: 2px solid var(--border-subtle);
 }
 
 .system-modal-content .sidebar-header h3 {
@@ -1163,8 +1163,8 @@
 
 .system-modal-content .sim-panel-card {
   background: var(--surface-elevated);
-  border: 1px solid var(--border-subtle);
-  border-radius: 12px;
+  border: 2px solid var(--border-subtle);
+  border-radius: var(--wob-3);
   padding: 14px;
   margin-bottom: 12px;
 }

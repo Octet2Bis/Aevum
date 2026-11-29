@@ -72,10 +72,23 @@ async function initApp() {
     openUGCStoryModal(quote, "DAILY SHOT", "STATION MATINALE");
   });
 
-  // Topbar Actions
-  document.getElementById('btn-trigger-happening')?.addEventListener('click', () => launchHappening('chalkboard'));
-  document.getElementById('btn-open-vault')?.addEventListener('click', () => { renderVault('all'); switchScreen('screen-vault'); });
-  document.getElementById('btn-go-dashboard')?.addEventListener('click', () => switchScreen('screen-dashboard'));
+  // Barre d'onglets
+  document.querySelectorAll('.ios-tab-item').forEach(tab => tab.addEventListener('click', () => {
+    const id = tab.getAttribute('data-screen');
+    if (id === 'screen-vault') renderVault(window.state.vaultFilter || 'all');
+    if (id === 'screen-protocols') renderProtocolList();
+    switchScreen(id);
+  }));
+  document.querySelectorAll('.v-pill').forEach(pill => pill.addEventListener('click', () => {
+    document.querySelectorAll('.v-pill').forEach(p => p.classList.toggle('active', p === pill));
+    window.state.vaultFilter = pill.getAttribute('data-filter');
+    renderVault(window.state.vaultFilter);
+  }));
+
+  // Carte « Jeu » : un mini-jeu différent à chaque ouverture
+  const GAME_ROTATION = ['chalkboard', 'finger', 'shrimp', 'captcha'];
+  let gameTurn = 0;
+  document.getElementById('card-bento-game')?.addEventListener('click', () => launchHappening(GAME_ROTATION[gameTurn++ % GAME_ROTATION.length]));
   document.getElementById('btn-close-happening')?.addEventListener('click', () => switchScreen('screen-dashboard'));
   document.getElementById('btn-close-vault')?.addEventListener('click', () => switchScreen('screen-dashboard'));
   document.getElementById('btn-close-breathing')?.addEventListener('click', () => switchScreen('screen-dashboard'));
@@ -90,7 +103,7 @@ async function initApp() {
   document.getElementById('btn-fix-shrimp-posture')?.addEventListener('click', fixShrimpPostureGame);
   document.querySelectorAll('.captcha-cell').forEach(cell => cell.addEventListener('click', () => toggleCaptchaCell(cell)));
   document.getElementById('btn-verify-captcha')?.addEventListener('click', verifyCaptchaGame);
-  document.getElementById('btn-happening-done')?.addEventListener('click', () => { window.state.screenTime.gracePeriodSeconds = 900; startGracePeriodCountdown(); switchScreen('screen-dashboard'); });
+  document.getElementById('btn-happening-done')?.addEventListener('click', () => { window.state.screenTime.gracePeriodSeconds = 900; startGracePeriodCountdown(); renderVault('all'); switchScreen('screen-vault'); });
 
   // Transit Cards Actions (Music OS)
   document.getElementById('card-action-sigh')?.addEventListener('click', () => launchProtocolById('breath-sigh'));
@@ -103,10 +116,6 @@ async function initApp() {
   document.getElementById('btn-trigger-shield')?.addEventListener('click', () => {
     document.getElementById('shield-native-overlay')?.classList.remove('hidden');
     window.audio.playChime(480, 'sine', 0.1);
-  });
-  document.getElementById('select-voc-protocol')?.addEventListener('change', (e) => {
-    const protoId = e.target.value;
-    if (protoId) launchProtocolById(protoId);
   });
 
   // 12-Button Keypad Tokens
@@ -135,71 +144,16 @@ async function initApp() {
   // Shield Native Overlay Actions
   document.getElementById('btn-shield-accept')?.addEventListener('click', () => {
     document.getElementById('shield-native-overlay')?.classList.add('hidden');
-    launchProtocolById('mob-spine');
+    launchProtocolById('MOB-07');
   });
   document.getElementById('btn-shield-dismiss')?.addEventListener('click', () => {
     document.getElementById('shield-native-overlay')?.classList.add('hidden');
-    switchScreen('screen-dashboard');
   });
   document.getElementById('btn-shield-override')?.addEventListener('click', () => {
     document.getElementById('shield-native-overlay')?.classList.add('hidden');
     window.state.screenTime.gracePeriodSeconds = 900;
     startGracePeriodCountdown();
-    switchScreen('screen-dashboard');
-    window.audio.playSuccess();
-  });
-
-  // Topbar Controls (Thème, Mode Cadre, Reset)
-  const btnToggleTheme = document.getElementById('btn-toggle-theme');
-  const themeTxt = document.getElementById('theme-btn-txt');
-  if (btnToggleTheme) {
-    btnToggleTheme.addEventListener('click', () => {
-      const isLight = document.body.getAttribute('data-theme') === 'light';
-      if (isLight) {
-        document.body.removeAttribute('data-theme');
-        if (themeTxt) themeTxt.textContent = 'Mode clair';
-      } else {
-        document.body.setAttribute('data-theme', 'light');
-        if (themeTxt) themeTxt.textContent = 'Mode sombre';
-      }
-      window.audio.playChime(500, 'sine', 0.1);
-    });
-  }
-
-  const btnToggleFrame = document.getElementById('btn-toggle-frame');
-  const iphoneFrame = document.getElementById('iphone-frame');
-  if (btnToggleFrame && iphoneFrame) {
-    btnToggleFrame.addEventListener('click', () => {
-      iphoneFrame.classList.toggle('no-frame');
-      window.audio.playChime(420, 'sine', 0.1);
-    });
-  }
-
-  const btnResetDemo = document.getElementById('btn-reset-demo');
-  if (btnResetDemo) {
-    btnResetDemo.addEventListener('click', () => {
-      window.state.profile.vitalityScore = 78;
-      window.state.profile.totalXp = 145;
-      window.state.screenTime.gracePeriodSeconds = 0;
-      window.state.screenTime.isShieldActive = true;
-      updateUI();
-      switchScreen('screen-dashboard');
-      window.audio.playSuccess();
-    });
-  }
-
-  // Modale d'Architecture & Métriques Système
-  const modalSystem = document.getElementById('modal-system-info');
-  document.getElementById('btn-open-system-info')?.addEventListener('click', () => {
-    modalSystem?.classList.remove('hidden');
-    window.audio.playChime(520, 'sine', 0.08);
-  });
-  document.getElementById('btn-close-system-info')?.addEventListener('click', () => {
-    modalSystem?.classList.add('hidden');
-    window.audio.playChime(380, 'sine', 0.08);
-  });
-  modalSystem?.addEventListener('click', (e) => {
-    if (e.target === modalSystem) modalSystem.classList.add('hidden');
+    updateUI();
   });
 
   // Lancement sur le Système de Grille Vivante (YOU ARE HERE)

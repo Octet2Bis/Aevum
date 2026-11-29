@@ -8,33 +8,33 @@
    ========================================================================== */
 
 /* 1. TOKENS COLORS PALETTE */
-.bg-orange { background: #F97316 !important; color: #FFFFFF !important; }
-.bg-lavender { background: #C4B5FD !important; color: #1E1B4B !important; }
-.bg-coral { background: #FB7185 !important; color: #FFFFFF !important; }
-.bg-sand { background: #D6D3D1 !important; color: #1C1917 !important; }
-.bg-amber { background: #F59E0B !important; color: #FFFFFF !important; }
-.bg-mint { background: #34D399 !important; color: #064E3B !important; }
-.bg-lemon { background: #FEF08A !important; color: #713F12 !important; }
-.bg-rose { background: #FBCFE8 !important; color: #831843 !important; }
-.bg-ochre { background: #D97706 !important; color: #FFFFFF !important; }
-.bg-emerald { background: #00A86B !important; color: #FFFFFF !important; }
-.bg-grey { background: #E5E7EB !important; color: #111827 !important; }
-.bg-khaki { background: #CBD5E1 !important; color: #1E293B !important; }
-.bg-yellow { background: #FACC15 !important; color: #1A1A1A !important; }
-.bg-cyan { background: #22D3EE !important; color: #164E63 !important; }
+.bg-orange { background: #FF5B3A !important; color: #1F1A17 !important; }
+.bg-lavender { background: #3A5BFF !important; color: #3A5BFF !important; }
+.bg-coral { background: #FF5B3A !important; color: #1F1A17 !important; }
+.bg-sand { background: #FFD23F !important; color: #1F1A17 !important; }
+.bg-amber { background: #FF5B3A !important; color: #1F1A17 !important; }
+.bg-mint { background: #46C46E !important; color: #1F1A17 !important; }
+.bg-lemon { background: #FFD23F !important; color: #1F1A17 !important; }
+.bg-rose { background: #FFA8D0 !important; color: #1F1A17 !important; }
+.bg-ochre { background: #FF5B3A !important; color: #1F1A17 !important; }
+.bg-emerald { background: #46C46E !important; color: #1F1A17 !important; }
+.bg-grey { background: #FFD23F !important; color: #1F1A17 !important; }
+.bg-khaki { background: #FFD23F !important; color: #3A5BFF !important; }
+.bg-yellow { background: #FFD23F !important; color: #1F1A17 !important; }
+.bg-cyan { background: #3A5BFF !important; color: #3A5BFF !important; }
 
 /* 2. THE TRANSIT STACK HERO SCREEN */
 .transit-stack-screen {
-  background: #F4F1EA !important;
-  color: #121316 !important;
+  background: #FFD23F !important;
+  color: #1F1A17 !important;
   padding: 38px 16px 20px 16px !important;
   display: flex;
   flex-direction: column;
 }
 
 body:not([data-theme="light"]) .transit-stack-screen {
-  background: #0E1013 !important;
-  color: #F4EFE6 !important;
+  background: #FFF4E0 !important;
+  color: #1F1A17 !important;
 }
 
 .transit-stack-header {
@@ -45,7 +45,7 @@ body:not([data-theme="light"]) .transit-stack-screen {
 }
 
 .stack-main-title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 24px;
   font-weight: 800;
   line-height: 1.1;
@@ -54,22 +54,22 @@ body:not([data-theme="light"]) .transit-stack-screen {
 }
 
 .stack-sub-title {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-text);
   font-size: 13px;
   font-weight: 600;
-  color: rgba(18, 19, 22, 0.45);
+  color: rgba(31, 26, 23, 0.45);
 }
 
 body:not([data-theme="light"]) .stack-sub-title {
-  color: rgba(244, 239, 230, 0.45);
+  color: rgba(31, 26, 23, 0.45);
 }
 
 .btn-station-dropdown {
-  background: rgba(0, 0, 0, 0.06);
-  border: 1px solid rgba(0, 0, 0, 0.1);
+  background: rgba(31, 26, 23, 0.03);
+  border: 2px solid #1F1A17;
   padding: 6px 12px;
-  border-radius: 20px;
-  font-family: 'Space Grotesk', monospace;
+  border-radius: var(--wob-3);
+  font-family: var(--font-text);
   font-size: 11px;
   font-weight: 700;
   cursor: pointer;
@@ -77,8 +77,8 @@ body:not([data-theme="light"]) .stack-sub-title {
 }
 
 body:not([data-theme="light"]) .btn-station-dropdown {
-  background: rgba(255, 255, 255, 0.08);
-  border-color: rgba(255, 255, 255, 0.15);
+  background: rgba(31, 26, 23, 0.08);
+  border-color: #1F1A17;
 }
 
 .transit-cards-stack-scroll {
@@ -91,7 +91,7 @@ body:not([data-theme="light"]) .btn-station-dropdown {
 }
 
 .music-transit-card {
-  border-radius: 24px;
+  border-radius: var(--wob-3);
   padding: 18px 20px;
   display: flex;
   flex-direction: column;
@@ -99,12 +99,12 @@ body:not([data-theme="light"]) .btn-station-dropdown {
   min-height: 140px;
   cursor: pointer;
   transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s ease;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  box-shadow: none;
 }
 
 .music-transit-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  box-shadow: none;
 }
 
 .music-transit-card:active {
@@ -112,30 +112,30 @@ body:not([data-theme="light"]) .btn-station-dropdown {
 }
 
 .card-emerald {
-  background: #00A86B;
-  color: #FFFFFF;
+  background: #46C46E;
+  color: #1F1A17;
 }
 
 .card-sand {
-  background: #D4CEBF;
-  color: #18181B;
+  background: #FFD23F;
+  color: #1F1A17;
 }
 
 .card-vermilion {
-  background: #E6392F;
-  color: #FFFFFF;
+  background: #FF5B3A;
+  color: #1F1A17;
 }
 
 .card-kraft-ticket {
-  background: #FAF8F5;
-  border: 2px dashed rgba(0, 0, 0, 0.15);
-  color: #18181B;
+  background: #FFD23F;
+  border: 2px dashed #1F1A17;
+  color: #1F1A17;
 }
 
 body:not([data-theme="light"]) .card-kraft-ticket {
-  background: #191B20;
-  border-color: rgba(255, 255, 255, 0.15);
-  color: #F4EFE6;
+  background: #FFE7BD;
+  border-color: #1F1A17;
+  color: #1F1A17;
 }
 
 .m-card-header {
@@ -145,7 +145,7 @@ body:not([data-theme="light"]) .card-kraft-ticket {
 }
 
 .m-card-name {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 20px;
   font-weight: 800;
   line-height: 1.1;
@@ -154,7 +154,7 @@ body:not([data-theme="light"]) .card-kraft-ticket {
 }
 
 .m-card-author {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-text);
   font-size: 11px;
   font-weight: 600;
   opacity: 0.8;
@@ -189,10 +189,10 @@ body:not([data-theme="light"]) .card-kraft-ticket {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 13px;
   font-weight: 800;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  box-shadow: none;
 }
 
 .m-card-action-row {
@@ -208,7 +208,7 @@ body:not([data-theme="light"]) .card-kraft-ticket {
 }
 
 .m-giant-num {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 48px;
   font-weight: 900;
   line-height: 0.9;
@@ -225,9 +225,9 @@ body:not([data-theme="light"]) .card-kraft-ticket {
 }
 
 .ruler-tool-icon {
-  background: rgba(0, 0, 0, 0.05);
-  border: 1px solid rgba(0, 0, 0, 0.08);
-  border-radius: 12px;
+  background: rgba(31, 26, 23, 0.025);
+  border: 2px solid #1F1A17;
+  border-radius: var(--wob-3);
   width: 36px;
   height: 36px;
   display: flex;
@@ -238,15 +238,15 @@ body:not([data-theme="light"]) .card-kraft-ticket {
 }
 
 body:not([data-theme="light"]) .ruler-tool-icon {
-  background: rgba(255, 255, 255, 0.08);
-  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(31, 26, 23, 0.08);
+  border-color: #1F1A17;
 }
 
 .ruler-scale-box {
   flex: 1;
   height: 36px;
-  background: rgba(0, 0, 0, 0.03);
-  border-radius: 10px;
+  background: rgba(31, 26, 23, 0.015);
+  border-radius: var(--wob-3);
   position: relative;
   overflow: hidden;
   display: flex;
@@ -255,17 +255,17 @@ body:not([data-theme="light"]) .ruler-tool-icon {
 }
 
 body:not([data-theme="light"]) .ruler-scale-box {
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(31, 26, 23, 0.04);
 }
 
 .ruler-ticks-track {
   position: absolute;
   inset: 0;
-  background-image: repeating-linear-gradient(90deg, rgba(0,0,0,0.18) 0px, rgba(0,0,0,0.18) 1px, transparent 1px, transparent 6px);
+  background-image: repeating-linear-gradient(90deg, rgba(31, 26, 23, 0.09) 0px, rgba(31, 26, 23, 0.09) 1px, transparent 1px, transparent 6px);
 }
 
 body:not([data-theme="light"]) .ruler-ticks-track {
-  background-image: repeating-linear-gradient(90deg, rgba(255,255,255,0.18) 0px, rgba(255,255,255,0.18) 1px, transparent 1px, transparent 6px);
+  background-image: repeating-linear-gradient(90deg, rgba(31, 26, 23, 0.18) 0px, rgba(31, 26, 23, 0.18) 1px, transparent 1px, transparent 6px);
 }
 
 .ruler-needle-center {
@@ -274,25 +274,25 @@ body:not([data-theme="light"]) .ruler-ticks-track {
   bottom: 0;
   left: 50%;
   width: 2px;
-  background: #E6392F;
-  box-shadow: 0 0 6px #E6392F;
+  background: #FF5B3A;
+  box-shadow: none;
 }
 
 .ruler-caption {
   position: relative;
   z-index: 2;
-  font-family: 'Space Grotesk', monospace;
+  font-family: var(--font-text);
   font-size: 9.5px;
   font-weight: 800;
-  background: rgba(255, 255, 255, 0.9);
+  background: rgba(31, 26, 23, 0.9);
   padding: 1px 6px;
-  border-radius: 4px;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  border-radius: var(--wob-4);
+  box-shadow: none;
 }
 
 body:not([data-theme="light"]) .ruler-caption {
-  background: rgba(18, 20, 25, 0.9);
-  color: #FFFFFF;
+  background: rgba(255, 244, 224, 0.9);
+  color: #1F1A17;
 }
 
 /* 4. 12-BUTTONS SUBWAY TOKENS GRID (KEYPAD) */
@@ -311,19 +311,19 @@ body:not([data-theme="light"]) .ruler-caption {
 }
 
 .music-os-brand {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 18px;
   font-weight: 800;
 }
 
 .music-os-mode {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-text);
   font-size: 12px;
   opacity: 0.6;
 }
 
 .btn-music-os-close {
-  background: rgba(0, 0, 0, 0.08);
+  background: rgba(31, 26, 23, 0.04);
   border: none;
   border-radius: 50%;
   width: 28px;
@@ -348,7 +348,7 @@ body:not([data-theme="light"]) .ruler-caption {
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  box-shadow: none;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
@@ -361,7 +361,7 @@ body:not([data-theme="light"]) .ruler-caption {
 }
 
 .token-txt {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 22px;
   font-weight: 900;
   line-height: 1;
@@ -380,15 +380,15 @@ body:not([data-theme="light"]) .ruler-caption {
   width: 58px;
   height: 58px;
   border-radius: 50%;
-  background: #E5E7EB;
-  border: 2px solid rgba(0, 0, 0, 0.12);
+  background: #FFD23F;
+  border: 2px solid #1F1A17;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 24px;
   font-weight: 900;
   cursor: pointer;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  box-shadow: none;
   transition: transform 0.1s ease;
 }
 
@@ -412,7 +412,7 @@ body:not([data-theme="light"]) .ruler-caption {
 }
 
 .jog-status-lbl {
-  font-family: 'Space Grotesk', monospace;
+  font-family: var(--font-text);
   font-size: 9px;
   font-weight: 800;
   letter-spacing: 0.08em;
@@ -421,16 +421,16 @@ body:not([data-theme="light"]) .ruler-caption {
 
 /* 5. TEENAGE ENGINEERING MONOCHROMATIC HARDWARE PLAYER */
 .hardware-player-screen {
-  background: #E5E0D8 !important;
-  color: #121316 !important;
+  background: #FFD23F !important;
+  color: #1F1A17 !important;
   padding: 38px 20px 24px 20px !important;
   display: flex;
   flex-direction: column;
 }
 
 .hardware-player-screen.theme-vermilion {
-  background: #E6392F !important;
-  color: #FFFFFF !important;
+  background: #FF5B3A !important;
+  color: #1F1A17 !important;
 }
 
 .te-top-header {
@@ -441,7 +441,7 @@ body:not([data-theme="light"]) .ruler-caption {
 }
 
 .te-screen-title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 24px;
   font-weight: 900;
   letter-spacing: -0.03em;
@@ -455,7 +455,7 @@ body:not([data-theme="light"]) .ruler-caption {
 }
 
 .te-close-btn {
-  background: rgba(0, 0, 0, 0.1);
+  background: rgba(31, 26, 23, 0.05);
   border: none;
   border-radius: 50%;
   width: 30px;
@@ -477,7 +477,7 @@ body:not([data-theme="light"]) .ruler-caption {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   gap: 8px;
-  background: rgba(0, 0, 0, 0.06);
+  background: rgba(31, 26, 23, 0.03);
   padding: 14px;
   border-radius: 50%;
 }
@@ -486,18 +486,18 @@ body:not([data-theme="light"]) .ruler-caption {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: rgba(0, 0, 0, 0.85);
+  background: rgba(255, 244, 224, 0.85);
   transition: all 0.3s ease;
 }
 
 .theme-vermilion .grill-dot {
-  background: rgba(255, 255, 255, 0.9);
+  background: rgba(31, 26, 23, 0.9);
 }
 
 .grill-dot.active {
   transform: scale(1.4);
-  background: #FACC15 !important;
-  box-shadow: 0 0 6px #FACC15;
+  background: #FFD23F !important;
+  box-shadow: none;
 }
 
 /* Slotted Grill */
@@ -505,7 +505,7 @@ body:not([data-theme="light"]) .ruler-caption {
   width: 90px;
   height: 90px;
   border-radius: 50%;
-  background: rgba(0, 0, 0, 0.2);
+  background: rgba(31, 26, 23, 0.1);
   display: flex;
   flex-direction: column;
   justify-content: space-evenly;
@@ -514,13 +514,13 @@ body:not([data-theme="light"]) .ruler-caption {
 
 .slotted-line {
   height: 6px;
-  border-radius: 3px;
-  background: rgba(255, 255, 255, 0.4);
+  border-radius: var(--wob-4);
+  background: rgba(31, 26, 23, 0.4);
 }
 
 .slotted-line.active {
-  background: #FACC15;
-  box-shadow: 0 0 6px #FACC15;
+  background: #FFD23F;
+  box-shadow: none;
 }
 
 .te-time-readout-row {
@@ -531,14 +531,14 @@ body:not([data-theme="light"]) .ruler-caption {
 }
 
 .te-time-countdown {
-  font-family: 'Space Grotesk', monospace;
+  font-family: var(--font-text);
   font-size: 34px;
   font-weight: 900;
   letter-spacing: -0.02em;
 }
 
 .te-time-total {
-  font-family: 'Space Grotesk', monospace;
+  font-family: var(--font-text);
   font-size: 13px;
   font-weight: 800;
   opacity: 0.7;
@@ -553,8 +553,8 @@ body:not([data-theme="light"]) .ruler-caption {
 }
 
 .te-knob-cell {
-  background: rgba(0, 0, 0, 0.05);
-  border-radius: 18px;
+  background: rgba(31, 26, 23, 0.025);
+  border-radius: var(--wob-3);
   padding: 12px;
   display: flex;
   flex-direction: column;
@@ -563,16 +563,16 @@ body:not([data-theme="light"]) .ruler-caption {
 }
 
 .theme-vermilion .te-knob-cell {
-  background: rgba(0, 0, 0, 0.15);
+  background: rgba(31, 26, 23, 0.075);
 }
 
 .te-hardware-knob {
   width: 52px;
   height: 52px;
   border-radius: 50%;
-  background: #111317;
+  background: #FFF4E0;
   position: relative;
-  box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.15), 0 4px 8px rgba(0, 0, 0, 0.3);
+  box-shadow: none;
   cursor: pointer;
   transition: transform 0.2s ease;
 }
@@ -586,8 +586,8 @@ body:not([data-theme="light"]) .ruler-caption {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #FACC15;
-  box-shadow: 0 0 4px #FACC15;
+  background: #FFD23F;
+  box-shadow: none;
 }
 
 .ind-1 { top: 10px; right: 10px; }
@@ -596,7 +596,7 @@ body:not([data-theme="light"]) .ruler-caption {
 .ind-4 { top: 12px; left: 10px; }
 
 .knob-label {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 11px;
   font-weight: 800;
   opacity: 0.75;
@@ -604,28 +604,28 @@ body:not([data-theme="light"]) .ruler-caption {
 
 .btn-te-pulse-action {
   width: 100%;
-  background: #111317;
-  color: #FFFFFF;
+  background: #FFF4E0;
+  color: #1F1A17;
   border: none;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.04em;
   padding: 12px;
-  border-radius: 12px;
+  border-radius: var(--wob-3);
   cursor: pointer;
-  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.4);
+  box-shadow: none;
 }
 
 .theme-vermilion .btn-te-pulse-action {
-  background: #FFFFFF;
-  color: #E6392F;
+  background: #FFD23F;
+  color: #1F1A17;
 }
 
 /* 6. GIANT ARROW SHIELD SCREEN */
 .shield-giant-arrow-screen {
-  background: #D32F2F;
-  color: #FFFFFF;
+  background: #FF5B3A;
+  color: #1F1A17;
   height: 100%;
   position: relative;
   overflow: hidden;
@@ -652,7 +652,7 @@ body:not([data-theme="light"]) .ruler-caption {
 }
 
 .shield-carrier-txt {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 13px;
   font-weight: 800;
 }
@@ -664,10 +664,10 @@ body:not([data-theme="light"]) .ruler-caption {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 16px;
   font-weight: 900;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+  box-shadow: none;
 }
 
 .shield-red-content {
@@ -679,7 +679,7 @@ body:not([data-theme="light"]) .ruler-caption {
 }
 
 .shield-huge-title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-text);
   font-size: 38px;
   font-weight: 900;
   line-height: 0.95;
@@ -700,15 +700,15 @@ body:not([data-theme="light"]) .ruler-caption {
 
 .slider-crosshair-rail {
   height: 3px;
-  background: rgba(255, 255, 255, 0.35);
+  background: rgba(31, 26, 23, 0.35);
   position: relative;
-  border-radius: 2px;
+  border-radius: var(--wob-4);
 }
 
 .slider-crosshair-fill {
   width: 35%;
   height: 100%;
-  background: #FFFFFF;
+  background: #FFD23F;
 }
 
 .slider-crosshair-thumb {
@@ -718,20 +718,20 @@ body:not([data-theme="light"]) .ruler-caption {
   width: 18px;
   height: 18px;
   border-radius: 50%;
-  background: #FACC15;
-  color: #1A1A1A;
+  background: #FFD23F;
+  color: #1F1A17;
   font-weight: 900;
   font-size: 14px;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  box-shadow: none;
 }
 
 .slider-timestamps {
   display: flex;
   justify-content: space-between;
-  font-family: 'Space Grotesk', monospace;
+  font-family: var(--font-text);
   font-size: 10px;
   font-weight: 700;
   opacity: 0.85;
@@ -745,12 +745,12 @@ body:not([data-theme="light"]) .ruler-caption {
 }
 
 .btn-transport-pill {
-  background: rgba(0, 0, 0, 0.25);
+  background: rgba(31, 26, 23, 0.125);
   border: none;
-  border-radius: 14px;
+  border-radius: var(--wob-3);
   padding: 12px 6px;
-  color: #FFFFFF;
-  font-family: 'Space Grotesk', sans-serif;
+  color: #1F1A17;
+  font-family: var(--font-text);
   font-size: 11px;
   font-weight: 800;
   cursor: pointer;
@@ -758,8 +758,8 @@ body:not([data-theme="light"]) .ruler-caption {
 }
 
 .btn-transport-pill.center-primary {
-  background: #FFFFFF;
-  color: #D32F2F;
+  background: #FFD23F;
+  color: #1F1A17;
 }
 
 .btn-transport-pill:hover {

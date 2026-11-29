@@ -85,7 +85,7 @@ window.agaveEngine = {
     if (badgesEl && this.streakData) {
       badgesEl.innerHTML = this.streakData.badges.map(b => `
         <div class="badge-item-card ${b.unlocked ? 'unlocked' : 'locked'}">
-          <div class="badge-icon-disc">${this.getBadgeIcon(b.icon)}</div>
+          <div class="badge-icon-disc">${b.label.split(' ')[0]}</div>
           <span class="badge-label">${b.label}</span>
           <span class="badge-date">${b.date}</span>
         </div>
@@ -200,8 +200,8 @@ window.agaveEngine = {
   },
 
   getStatIcon(icon) {
-    const map = { clock: '⏱️', bars: '📊', spine: '🦴', wind: '🫁', shoe: '👟', flame: '🔥', moon: '🌙', heart: '❤️' };
-    return map[icon] || '•';
+    // Pastilles de couleur Naïf à la place des émojis.
+    return `<span class="stat-dot dot-${icon}"></span>`;
   },
 
   getBadgeIcon(icon) {
@@ -213,7 +213,7 @@ window.agaveEngine = {
     document.getElementById('card-agave-hero')?.addEventListener('click', () => this.openSuiviAgave());
     document.getElementById('widget-streak-header')?.addEventListener('click', () => this.openStreakDetails());
     document.getElementById('card-bento-video')?.addEventListener('click', () => this.openVideoArticle());
-    document.getElementById('card-bento-game')?.addEventListener('click', () => this.initMemoryGame());
+    // La carte « Jeu » ouvre un mini-jeu différent à chaque fois (voir app.js).
     document.querySelectorAll('.btn-modal-close').forEach(b => b.addEventListener('click', () => this.closeModals()));
     document.getElementById('btn-memory-restart')?.addEventListener('click', () => this.initMemoryGame());
     document.getElementById('btn-memory-pause')?.addEventListener('click', () => this.toggleMemoryPause());

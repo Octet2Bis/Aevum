@@ -33,7 +33,7 @@
     max-height: 100dvh !important;
     border-radius: 0 !important;
     border: none !important;
-    box-shadow: none !important;
+    box-shadow: none;
     padding: 0 !important;
     background: var(--surface-bg) !important;
   }
@@ -51,69 +51,23 @@
     display: none !important;
   }
 
-  /* Barre d'état synchronisée avec la safe-area native Apple */
-  .ios-status-bar {
-    position: relative !important;
-    height: env(safe-area-inset-top, 24px) !important;
-    padding: 0 16px !important;
-    opacity: 0.6;
-  }
+  /* Sur un vrai téléphone : pas de fausse barre d'état, pas de légende */
+  .ios-status-bar { display: none !important; }
+  .sim-caption { display: none !important; }
+  .ios-tab-bar { position: fixed !important; bottom: max(10px, env(safe-area-inset-bottom, 10px)) !important; }
+  .shield-giant-arrow-screen { margin-top: max(16px, env(safe-area-inset-top, 16px)) !important; }
 
   /* Écrans de l'app avec défilement tactile fluide et padding safe-area */
   .app-screen {
-    padding: 12px 14px calc(76px + env(safe-area-inset-bottom, 20px)) 14px !important;
+    padding: max(12px, env(safe-area-inset-top, 12px)) 14px calc(96px + env(safe-area-inset-bottom, 20px)) 14px !important;
     overflow-y: auto !important;
     -webkit-overflow-scrolling: touch !important;
     height: 100% !important;
   }
 
-  /* La barre d'outils desktop devient une barre flottante discrète et ergonomique au bas de l'écran */
-  .sim-topbar {
-    position: fixed !important;
-    bottom: max(12px, env(safe-area-inset-bottom, 12px)) !important;
-    top: auto !important;
-    left: 50% !important;
-    transform: translateX(-50%) !important;
-    width: calc(100% - 24px) !important;
-    max-width: 390px !important;
-    height: auto !important;
-    padding: 6px 8px !important;
-    border-radius: 9999px !important;
-    background: rgba(18, 18, 22, 0.88) !important;
-    backdrop-filter: blur(20px) !important;
-    -webkit-backdrop-filter: blur(20px) !important;
-    border: 1px solid rgba(255, 255, 255, 0.12) !important;
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6) !important;
-    z-index: 1000 !important;
-    display: flex !important;
-    justify-content: space-between !important;
-    align-items: center !important;
-  }
-
-  .sim-brand,
-  .sim-badge,
-  #btn-toggle-frame,
-  #btn-reset-demo {
-    display: none !important;
-  }
-
-  .sim-actions {
-    width: 100% !important;
-    display: flex !important;
-    justify-content: space-around !important;
-    gap: 4px !important;
-  }
-
-  .sim-tool-btn {
-    padding: 6px 8px !important;
-    font-size: 10.5px !important;
-    border-radius: 9999px !important;
-    white-space: nowrap !important;
-  }
-
   /* Modales parfaitement proportionnées à l'iPhone 14 */
   .agave-modal {
-    border-radius: 28px 28px 0 0 !important;
+    border-radius: var(--wob-3);
     bottom: 0 !important;
     top: max(32px, env(safe-area-inset-top, 24px)) !important;
     max-height: calc(100dvh - max(32px, env(safe-area-inset-top, 24px))) !important;

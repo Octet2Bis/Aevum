@@ -6,54 +6,19 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Aevum">
-  <meta name="theme-color" content="#09090B">
-  <title>Aevum • Longevity & Positive Friction Shield (Simulator)</title>
-  <meta name="description" content="Simulateur interactif haute fidélité de l'application iOS Aevum : Micro-habitudes de longévité, Screen Time Shield et design Bento Luxury.">
+  <meta name="theme-color" content="#FFF4E0">
+  <title>Aevum · démo</title>
+  <meta name="description" content="Simulateur web de l'application iOS Aevum : pauses actives, bouclier Screen Time, design naïf.">
   
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&family=Bebas+Neue&family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Gluten:wght@400..800&family=Mali:wght@400;500;600;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="index.css?v=3.1.0">
 </head>
 <body>
-  <!-- Header de Contrôle Supérieur (Barre d'Outils Simulateur) -->
-  <header class="sim-topbar">
-    <div class="sim-brand">
-      <div class="sim-logo-orb"></div>
-      <span class="sim-brand-title">AEVUM</span>
-      <span class="sim-badge">Simulateur web</span>
-    </div>
-    
-    <div class="sim-actions">
-      <button class="sim-tool-btn sim-tool-primary" id="btn-go-dashboard"><span>Accueil</span></button>
-      <button class="sim-tool-btn" id="btn-trigger-happening"><span>Mini-jeu</span></button>
-      <button class="sim-tool-btn" id="btn-open-vault"><span>Le Coffre</span></button>
-      <button class="sim-tool-btn sim-trigger-shield" id="btn-trigger-shield">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-        <span>Simuler un blocage</span>
-      </button>
-      <select class="sim-tool-btn" id="select-voc-protocol">
-        <option value="" disabled selected>Tester un protocole…</option>
-        <option value="MOB-07">MOB-07 · Anti tech-neck (30 s)</option>
-        <option value="VIS-05">VIS-05 · Reset 20-20-20 (30 s)</option>
-        <option value="RESP-06">RESP-06 · Sas pré-sommeil (45 s)</option>
-        <option value="RESP-07">RESP-07 · Sanctuaire du matin (30 s)</option>
-        <option value="RESP-08">RESP-08 · Sas anti-flemme (30 s)</option>
-      </select>
-      <button class="sim-tool-btn" id="btn-toggle-theme"><span id="theme-btn-txt">Mode clair</span></button>
-      <button class="sim-tool-btn" id="btn-toggle-frame">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="4" ry="4"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
-        <span>Cadre iPhone</span>
-      </button>
-      <button class="sim-tool-btn" id="btn-open-system-info"><span>Système</span></button>
-      <button class="sim-tool-btn" id="btn-reset-demo">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>
-        <span>Réinitialiser</span>
-      </button>
-    </div>
-  </header>
+
 
   <!-- Conteneur Central du Simulateur -->
   <main class="sim-stage">
@@ -62,14 +27,19 @@
     <div class="iphone-frame" id="iphone-frame">
       <div class="iphone-notch">
         <div class="dynamic-island" id="dynamic-island">
-          <div class="di-content">
-            <span class="di-dot"></span>
-            <span class="di-text" id="di-text">Aevum Shield Actif</span>
           </div>
-        </div>
       </div>
       
       <div class="iphone-screen" id="iphone-screen">
+
+        <!-- Barre d'état iOS (masquée sur un vrai téléphone, qui a la sienne) -->
+        <div class="ios-status-bar" aria-hidden="true">
+          <span class="sb-time">9:41</span>
+          <span class="sb-icons">
+            <svg width="17" height="11" viewBox="0 0 17 11"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+            <svg width="25" height="12" viewBox="0 0 25 12"><rect x="0.75" y="0.75" width="21" height="10.5" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="3" width="14" height="6" rx="1.5"/><rect x="23" y="4" width="1.8" height="4" rx="0.9"/></svg>
+          </span>
+        </div>
         
         <!-- ÉCRAN 0 : LE CLAVIER 12 STATIONS & LIGNES ARC-EN-CIEL (Music OS Keypad) -->
         <section class="app-screen transit-network-screen hidden" id="screen-transit-network">
@@ -121,18 +91,18 @@
           <div class="agave-streak-card swiss-platform-card" id="widget-streak-header">
             <div class="streak-card-top swiss-banner-orange">
               <div class="platform-left-col">
-                <span class="platform-lbl">Platform</span>
-                <span class="platform-sub">SÉRIE ACTIVE</span>
+                <span class="platform-lbl">Série</span>
+                <span class="platform-sub">jours de suite</span>
               </div>
-              <div class="platform-giant-num">03</div>
+              <div class="platform-giant-num">14</div>
             </div>
             
             <!-- Tableau des Horaires / Micro-étapes d'Ancrage -->
             <div class="streak-schedule-table">
-              <div class="schedule-entry"><span class="sch-time">18:05</span><span class="sch-city">Helsinki</span><span class="sch-badge done">✓ OK</span></div>
-              <div class="schedule-entry"><span class="sch-time">18:15</span><span class="sch-city">Oslo</span><span class="sch-badge done">✓ OK</span></div>
-              <div class="schedule-entry"><span class="sch-time">18:20</span><span class="sch-city">London</span><span class="sch-badge done">✓ OK</span></div>
-              <div class="schedule-entry"><span class="sch-time">18:25</span><span class="sch-city">Berlin</span><span class="sch-badge pending">● EN COURS</span></div>
+              <div class="schedule-entry"><span class="sch-time">08:10</span><span class="sch-city">Réveil sans écran</span><span class="sch-badge done">✓ fait</span></div>
+              <div class="schedule-entry"><span class="sch-time">12:40</span><span class="sch-city">Nuque</span><span class="sch-badge done">✓ fait</span></div>
+              <div class="schedule-entry"><span class="sch-time">15:20</span><span class="sch-city">Yeux 20-20-20</span><span class="sch-badge done">✓ fait</span></div>
+              <div class="schedule-entry"><span class="sch-time">18:25</span><span class="sch-city">Sas du soir</span><span class="sch-badge pending">● à faire</span></div>
             </div>
 
             <!-- 7 Pastilles de Jours (L M M J V S D) -->
@@ -151,7 +121,7 @@
           <div class="agave-hero-card swiss-hero-card" id="card-agave-hero">
             <div class="agave-card-head">
               <div class="agave-head-titles">
-                <span class="agave-eyebrow">SUPERIOR HEALTHSPAN</span>
+                <span class="agave-eyebrow">Ta vitalité</span>
                 <h2 class="agave-main-title">Mon agave</h2>
                 <span class="agave-sub-title">Ton équilibre, chaque jour</span>
               </div>
@@ -194,27 +164,34 @@
               <!-- SVG DE L'AGAVE VECTORIELLE SUISSE -->
               <svg class="agave-svg-art" viewBox="0 0 280 240" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <!-- Lignes de repères pointillés -->
-                <line x1="140" y1="210" x2="140" y2="30" stroke="#1F2022" stroke-dasharray="3 3" stroke-width="1.5"/>
-                <line x1="140" y1="210" x2="230" y2="80" stroke="#1F2022" stroke-dasharray="3 3" stroke-width="1.5"/>
-                <line x1="140" y1="210" x2="250" y2="160" stroke="#1F2022" stroke-dasharray="3 3" stroke-width="1.5"/>
-                <line x1="140" y1="210" x2="30" y2="160" stroke="#1F2022" stroke-dasharray="3 3" stroke-width="1.5"/>
-                <line x1="140" y1="210" x2="50" y2="80" stroke="#1F2022" stroke-dasharray="3 3" stroke-width="1.5"/>
+                <line x1="140" y1="210" x2="140" y2="30" stroke="#1F1A17" stroke-dasharray="3 3" stroke-width="1.5"/>
+                <line x1="140" y1="210" x2="230" y2="80" stroke="#1F1A17" stroke-dasharray="3 3" stroke-width="1.5"/>
+                <line x1="140" y1="210" x2="250" y2="160" stroke="#1F1A17" stroke-dasharray="3 3" stroke-width="1.5"/>
+                <line x1="140" y1="210" x2="30" y2="160" stroke="#1F1A17" stroke-dasharray="3 3" stroke-width="1.5"/>
+                <line x1="140" y1="210" x2="50" y2="80" stroke="#1F1A17" stroke-dasharray="3 3" stroke-width="1.5"/>
 
                 <!-- Ligne de sol -->
                 <line x1="80" y1="215" x2="200" y2="215" stroke="var(--text-muted)" stroke-dasharray="2 2" stroke-width="1.5"/>
 
                 <!-- Feuilles de l'Agave (Tracé Précis Style Signalétique) -->
-                <path d="M140 210 C100 200, 60 180, 35 155 C70 160, 110 185, 140 210 Z" fill="rgba(0, 183, 95, 0.2)" stroke="#00B75F" stroke-width="2"/>
-                <path d="M140 210 C110 160, 75 110, 55 75 C85 105, 120 165, 140 210 Z" fill="rgba(255, 140, 0, 0.2)" stroke="#FF8C00" stroke-width="2"/>
-                <path d="M140 210 C130 140, 125 70, 140 25 C155 70, 150 140, 140 210 Z" fill="rgba(255, 68, 0, 0.25)" stroke="#FF4400" stroke-width="2.5"/>
-                <path d="M140 210 C160 165, 195 105, 225 75 C205 110, 170 160, 140 210 Z" fill="rgba(0, 128, 128, 0.25)" stroke="#008080" stroke-width="2"/>
-                <path d="M140 210 C170 185, 210 160, 245 155 C220 180, 180 200, 140 210 Z" fill="rgba(0, 183, 95, 0.2)" stroke="#00B75F" stroke-width="2"/>
+                <path d="M140 210 C100 200, 60 180, 35 155 C70 160, 110 185, 140 210 Z" fill="#46C46E" stroke="#1F1A17" stroke-width="2"/>
+                <path d="M140 210 C110 160, 75 110, 55 75 C85 105, 120 165, 140 210 Z" fill="#FFD23F" stroke="#1F1A17" stroke-width="2"/>
+                <path d="M140 210 C130 140, 125 70, 140 25 C155 70, 150 140, 140 210 Z" fill="#FF5B3A" stroke="#1F1A17" stroke-width="2.5"/>
+                <path d="M140 210 C160 165, 195 105, 225 75 C205 110, 170 160, 140 210 Z" fill="#FFA8D0" stroke="#1F1A17" stroke-width="2"/>
+                <path d="M140 210 C170 185, 210 160, 245 155 C220 180, 180 200, 140 210 Z" fill="#46C46E" stroke="#1F1A17" stroke-width="2"/>
 
                 <!-- Anneaux de croissance centraux -->
-                <path d="M140 210 C132 170, 134 130, 140 100 C146 130, 148 170, 140 210 Z" fill="none" stroke="#FFFFFF" stroke-width="1.2"/>
+                <path d="M140 210 C132 170, 134 130, 140 100 C146 130, 148 170, 140 210 Z" fill="none" stroke="#1F1A17" stroke-width="1.2"/>
               </svg>
             </div>
           </div>
+
+          <!-- PAUSE RECOMMANDÉE MAINTENANT (choisie selon l'heure) -->
+          <button class="next-pause-card" id="btn-launch-recommended">
+            <span class="next-pause-eyebrow">Ta pause maintenant</span>
+            <span class="next-pause-title" id="next-pause-title">Une pause de 30 secondes</span>
+            <span class="next-pause-go">Commencer</span>
+          </button>
 
           <!-- BENTO ACTIONS RAPIDES (STYLE BAGGAGE RECLAIM ↘ & GATE A 3) -->
           <div class="agave-bento-row swiss-bento-grid">
@@ -222,7 +199,7 @@
             <!-- Bento Gauche : Baggage Reclaim ↘ & Sas de Décompression -->
             <div class="bento-action-card bento-video swiss-card-baggage" id="card-bento-video">
               <div class="swiss-bento-header-orange">
-                <span class="header-tag">SAS 01</span>
+                <span class="header-tag">Sas</span>
                 <span class="header-arrow">↘</span>
               </div>
               <div class="bento-media-thumb">
@@ -240,14 +217,14 @@
             <!-- Bento droite : Gate A, mini-jeu -->
             <div class="bento-action-card bento-game swiss-card-gate" id="card-bento-game">
               <div class="swiss-bento-header-white">
-                <span class="gate-tag">Gate A</span>
-                <span class="gate-sub">FOCUS</span>
+                <span class="gate-tag">Jeu</span>
+                <span class="gate-sub">45 s</span>
               </div>
               <div class="bento-game-thumb">
                 <div class="gate-green-disc">
                   <span class="gate-giant-num">3</span>
                 </div>
-                <span class="game-action-badge">45 SEC</span>
+                
               </div>
               <div class="bento-card-info">
                 <h4 class="bento-card-title">Mini-jeu</h4>
@@ -267,53 +244,53 @@
         <div class="agave-modal hidden" id="modal-suivi-agave">
           <div class="modal-nav-header">
             <button class="btn-modal-close">✕</button>
-            <span class="modal-top-tag">SIGNALÉTIQUE VITALITÉ</span>
+            <span class="modal-top-tag">Ta journée</span>
           </div>
 
           <div class="modal-scroll-body">
             <div class="suivi-agave-head">
-              <h2 class="suivi-title">Suivi Agave</h2>
-              <p class="suivi-subtitle">Votre bien-être, feuille après feuille.</p>
+              <h2 class="suivi-title">Mon agave</h2>
+              <p class="suivi-subtitle">Ton équilibre, feuille après feuille.</p>
             </div>
 
             <!-- Jauges Satellites 4 Quadrants -->
             <div class="agave-satellites-grid">
               <div class="sat-gauge-card card-orange">
-                <span class="sat-gauge-title">📱 Temps d'écran</span>
-                <span class="sat-gauge-val">3h 45m / 6h</span>
-                <div class="sat-progress-track"><div class="sat-progress-fill" style="width: 62%;"></div></div>
-                <span class="sat-pct">62%</span>
-              </div>
-              <div class="sat-gauge-card card-teal">
-                <span class="sat-gauge-title">🦴 Posture</span>
-                <span class="sat-gauge-val">72 / 100</span>
+                <span class="sat-gauge-title">Temps d'écran</span>
+                <span class="sat-gauge-val">4h 20m / 6h</span>
                 <div class="sat-progress-track"><div class="sat-progress-fill" style="width: 72%;"></div></div>
                 <span class="sat-pct">72%</span>
               </div>
+              <div class="sat-gauge-card card-teal">
+                <span class="sat-gauge-title">Posture</span>
+                <span class="sat-gauge-val">58 / 100</span>
+                <div class="sat-progress-track"><div class="sat-progress-fill" style="width: 58%;"></div></div>
+                <span class="sat-pct">58%</span>
+              </div>
               <div class="sat-gauge-card card-green">
-                <span class="sat-gauge-title">🫁 Respiration</span>
-                <span class="sat-gauge-val">6,2 / 10 min</span>
-                <div class="sat-progress-track"><div class="sat-progress-fill" style="width: 62%;"></div></div>
-                <span class="sat-pct">62%</span>
+                <span class="sat-gauge-title">Respiration</span>
+                <span class="sat-gauge-val">8 / 10 min</span>
+                <div class="sat-progress-track"><div class="sat-progress-fill" style="width: 80%;"></div></div>
+                <span class="sat-pct">80%</span>
               </div>
               <div class="sat-gauge-card card-emerald">
-                <span class="sat-gauge-title">👟 Activité physique</span>
-                <span class="sat-gauge-val">4 200 / 8 000 pas</span>
-                <div class="sat-progress-track"><div class="sat-progress-fill" style="width: 53%;"></div></div>
-                <span class="sat-pct">53%</span>
+                <span class="sat-gauge-title">Activité</span>
+                <span class="sat-gauge-val">3 200 / 8 000 pas</span>
+                <div class="sat-progress-track"><div class="sat-progress-fill" style="width: 40%;"></div></div>
+                <span class="sat-pct">40%</span>
               </div>
             </div>
 
             <!-- Liste des 8 Statistiques Détaillées -->
             <div class="detail-stats-section">
               <h3 class="stats-section-title">Détail des statistiques</h3>
-              <p class="stats-section-sub">Vue d'ensemble de votre journée</p>
+              <p class="stats-section-sub">Tout ce que l'app a compté aujourd'hui</p>
               
               <div class="stats-list-container" id="agave-stats-list">
                 <!-- Rempli dynamiquement par agave_dashboard_engine.js -->
               </div>
               <div class="stats-footer-note">
-                ⓘ Les données sont mises à jour en continu tout au long de la journée.
+                Données fictives, pour la démo.
               </div>
             </div>
           </div>
@@ -323,24 +300,24 @@
         <div class="agave-modal hidden" id="modal-streak-rewards">
           <div class="modal-nav-header">
             <button class="btn-modal-close">✕</button>
-            <span class="modal-top-tag">REGISTRE DE FIDÉLITÉ</span>
+            <span class="modal-top-tag">Ta série</span>
           </div>
 
           <div class="modal-scroll-body">
             <div class="streak-detail-hero">
-              <span class="streak-detail-label">STREAK ACTUEL</span>
+              <span class="streak-detail-label">Série en cours</span>
               <div class="streak-giant-row">
                 <span class="streak-giant-num">14</span>
-                <span class="streak-giant-bolt">⚡</span>
+                
               </div>
-              <span class="streak-detail-sub">jours consécutifs</span>
+              <span class="streak-detail-sub">jours de suite</span>
             </div>
 
             <!-- Calendrier Mai 2024 avec Chaine Connectée -->
             <div class="streak-calendar-box">
               <div class="cal-header-row">
                 <span class="cal-nav-btn">‹</span>
-                <h4 class="cal-month-title">Mai 2024</h4>
+                <h4 class="cal-month-title">Ce mois-ci</h4>
                 <span class="cal-nav-btn">›</span>
               </div>
               <div class="cal-days-header">
@@ -365,7 +342,7 @@
 
             <!-- Vitrine des Badges -->
             <div class="rewards-section">
-              <h3 class="rewards-title">VOS RÉCOMPENSES</h3>
+              <h3 class="rewards-title">Tes paliers</h3>
               <div class="badges-carousel" id="streak-badges-row">
                 <!-- Badges générés dynamiquement -->
               </div>
@@ -377,7 +354,7 @@
         <div class="agave-modal hidden" id="modal-video-article">
           <div class="modal-nav-header">
             <button class="btn-modal-close">✕</button>
-            <span class="modal-top-tag">SAS DE DÉCOMPRESSION</span>
+            <span class="modal-top-tag">Sas</span>
           </div>
 
           <div class="modal-scroll-body">
@@ -388,24 +365,24 @@
                 <div class="swiss-clock-wrapper">
                   <svg class="swiss-analog-clock-svg" viewBox="0 0 200 200">
                     <!-- Cadran Blanc -->
-                    <circle cx="100" cy="100" r="94" fill="#FFFFFF" stroke="#1F2022" stroke-width="2"/>
+                    <circle cx="100" cy="100" r="94" fill="#FFF4E0" stroke="#1F1A17" stroke-width="2"/>
                     <!-- 60 crans minutes et 12 crans heures -->
-                    <circle cx="100" cy="100" r="90" fill="none" stroke="#1F2022" stroke-width="1.5" stroke-dasharray="1.5 7.85"/>
-                    <circle cx="100" cy="100" r="88" fill="none" stroke="#1F2022" stroke-width="3" stroke-dasharray="3 44.1"/>
+                    <circle cx="100" cy="100" r="90" fill="none" stroke="#1F1A17" stroke-width="1.5" stroke-dasharray="1.5 7.85"/>
+                    <circle cx="100" cy="100" r="88" fill="none" stroke="#1F1A17" stroke-width="3" stroke-dasharray="3 44.1"/>
                     <!-- Chiffres Cardinaux 12, 3, 6, 9 -->
-                    <text x="100" y="34" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" fill="#1F2022">12</text>
-                    <text x="174" y="106" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" fill="#1F2022">3</text>
-                    <text x="100" y="178" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" fill="#1F2022">6</text>
-                    <text x="26" y="106" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="700" fill="#1F2022">9</text>
+                    <text x="100" y="34" text-anchor="middle" font-family="'Gluten', cursive" font-size="18" font-weight="700" fill="#1F1A17">12</text>
+                    <text x="174" y="106" text-anchor="middle" font-family="'Gluten', cursive" font-size="18" font-weight="700" fill="#1F1A17">3</text>
+                    <text x="100" y="178" text-anchor="middle" font-family="'Gluten', cursive" font-size="18" font-weight="700" fill="#1F1A17">6</text>
+                    <text x="26" y="106" text-anchor="middle" font-family="'Gluten', cursive" font-size="18" font-weight="700" fill="#1F1A17">9</text>
                     <!-- Disque Central Vert Transit -->
-                    <circle cx="100" cy="100" r="28" fill="#00B75F"/>
+                    <circle cx="100" cy="100" r="28" fill="#46C46E"/>
                     <!-- Aiguille Heures (Barre noire bout arrondi) -->
-                    <line x1="100" y1="100" x2="65" y2="60" stroke="#1F2022" stroke-width="8" stroke-linecap="round"/>
+                    <line x1="100" y1="100" x2="65" y2="60" stroke="#1F1A17" stroke-width="8" stroke-linecap="round"/>
                     <!-- Aiguille Minutes (Barre noire bout arrondi) -->
-                    <line x1="100" y1="100" x2="135" y2="65" stroke="#1F2022" stroke-width="7" stroke-linecap="round"/>
+                    <line x1="100" y1="100" x2="135" y2="65" stroke="#1F1A17" stroke-width="7" stroke-linecap="round"/>
                     <!-- Trotteuse Orange Filaire avec Moyeu Noir -->
-                    <line id="clock-second-hand" x1="100" y1="100" x2="45" y2="140" stroke="#FF4400" stroke-width="2" stroke-linecap="round"/>
-                    <circle cx="100" cy="100" r="6" fill="#1F2022"/>
+                    <line id="clock-second-hand" x1="100" y1="100" x2="45" y2="140" stroke="#1F1A17" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="100" cy="100" r="6" fill="#1F1A17"/>
                   </svg>
                 </div>
                 <div class="video-auto-notice">Arrêt automatique programmé • 45s</div>
@@ -421,13 +398,13 @@
 
             <!-- Ligne de Transition Pointillée -->
             <div class="transition-dotted-divider">
-              <span class="divider-label">Transition : passage de la vidéo au contenu à lire</span>
+              <span class="divider-label">La vidéo s’arrête, la lecture prend le relais</span>
             </div>
 
             <!-- Contenu de l'Article à Lire -->
             <div class="decompression-article-body" id="decompression-article-content">
               <h2 class="article-main-title">Pourquoi le scroll continu épuise votre cortex préfrontal</h2>
-              <div class="article-meta-badge">⏱️ 5 min de lecture</div>
+              <div class="article-meta-badge">5 min de lecture</div>
 
               <div class="article-paragraphs">
                 <p>Le défilement continu sur les plateformes vidéo exploite le mécanisme de récompense variable. Chaque balayage est un tirage de machine à sous neurologique qui sature vos récepteurs de dopamine sans jamais apporter de satiété cognitive.</p>
@@ -615,25 +592,25 @@
               </div>
             </div>
 
-            <div class="tag-pill emerald">MICRO-DÉFI VALIDÉ</div>
-            <h2 class="reward-title">Corps Régénéré</h2>
+            <div class="tag-pill emerald">Pause faite</div>
+            <h2 class="reward-title">Bien joué !</h2>
             <p class="reward-sub" id="reward-proto-name">Le Soupir Physiologique</p>
 
             <div class="bento-card reward-bento">
               <div class="reward-row">
                 <div>
                   <span class="reward-val-main">+15 XP</span>
-                  <span class="reward-sub-txt">Vitalité Gagnée</span>
+                  <span class="reward-sub-txt">pour ton agave</span>
                 </div>
                 <div class="text-right">
                   <span class="reward-val-main cyan-txt">15 MIN</span>
-                  <span class="reward-sub-txt">Fenêtre de Grâce</span>
+                  <span class="reward-sub-txt">d'accès libre</span>
                 </div>
               </div>
             </div>
 
             <button class="btn-primary glow-emerald" id="btn-finish-reward">
-              <span>Continuer vers l'Accueil</span>
+              <span>Retour à l'accueil</span>
             </button>
           </div>
         </section>
@@ -648,7 +625,7 @@
 
           <div class="player-body happening-body">
             <!-- Sélecteur de démo de mini-jeux -->
-            <div class="happening-mode-selector">
+            <div class="happening-mode-selector" hidden>
               <button class="h-mode-btn active" data-mode="chalkboard">1. Tableau Noir</button>
               <button class="h-mode-btn" data-mode="finger">2. Doigts / Phalanges</button>
               <button class="h-mode-btn" data-mode="shrimp">3. Miroir Crevette</button>
@@ -766,22 +743,21 @@
         </section>
 
         <!-- ÉCRAN 6 : LE COFFRE AUX PÉPITES (VAULT D'ARCHIVES) -->
-        <section class="app-screen hidden" id="screen-vault">
-          <div class="player-topbar">
-            <button class="btn-close-player" id="btn-close-vault">✕</button>
-            <span class="player-proto-title">LE COFFRE AUX PÉPITES</span>
-            <span class="player-space"></span>
-          </div>
+        <section class="app-screen tab-screen hidden" id="screen-vault">
+          <header class="tab-header">
+            <h1 class="tab-title">Coffre</h1>
+            <p class="tab-sub">Chaque mini-jeu réussi laisse une phrase à garder.</p>
+          </header>
 
           <div class="vault-body">
             <div class="vault-stats-strip">
               <div>
                 <span class="v-stat-num" id="vault-count-badge">8 / 50</span>
-                <span class="v-stat-lbl">Pépites Débloquées</span>
+                <span class="v-stat-lbl">Phrases gagnées</span>
               </div>
               <div>
-                <span class="v-stat-num cyan-txt">100%</span>
-                <span class="v-stat-lbl">Justifié Scientifiquement</span>
+                <span class="v-stat-num cyan-txt">12</span>
+                <span class="v-stat-lbl">Pauses cette semaine</span>
               </div>
             </div>
 
@@ -840,55 +816,69 @@
         </div>
 
         <!-- OVERLAY NATIVE SHIELD (MUSIC OS GIANT ARROW & RED SCREEN IMMERSION) -->
+        <!-- ONGLET PROTOCOLES : la liste des pauses, par famille -->
+        <section class="app-screen tab-screen hidden" id="screen-protocols">
+          <header class="tab-header">
+            <h1 class="tab-title">Protocoles</h1>
+            <p class="tab-sub">Des pauses de 20 à 45 secondes, sans matériel.</p>
+          </header>
+          <div class="protocol-list" id="protocol-list-container"></div>
+        </section>
+
+        <!-- ONGLET BOUCLIER : ce que fait Screen Time, et un essai -->
+        <section class="app-screen tab-screen hidden" id="screen-shield">
+          <header class="tab-header">
+            <h1 class="tab-title">Bouclier</h1>
+            <p class="tab-sub">Au-delà de ta limite, une app verrouillée demande une pause avant de s'ouvrir.</p>
+          </header>
+          <div class="shield-status-card">
+            <span class="shield-status-lbl">État</span>
+            <strong class="shield-status-val" id="shield-status-title">Actif</strong>
+            <span class="shield-status-sub" id="shield-grace-sub">Limite atteinte : 2 h aujourd'hui</span>
+          </div>
+          <ul class="locked-apps">
+            <li><span class="app-ico ico-a">R</span><span class="app-name">Réseau social</span><span class="app-limit">1 h / jour</span></li>
+            <li><span class="app-ico ico-b">V</span><span class="app-name">Vidéos courtes</span><span class="app-limit">45 min / jour</span></li>
+            <li><span class="app-ico ico-c">A</span><span class="app-name">Actus</span><span class="app-limit">30 min / jour</span></li>
+          </ul>
+          <button class="btn-try-shield" id="btn-trigger-shield"><span id="shield-btn-txt">Ouvrir une app verrouillée</span></button>
+          <p class="shield-note">Essai : rien n'est bloqué sur ton téléphone.</p>
+        </section>
+
+        <!-- Barre d'onglets -->
+        <nav class="ios-tab-bar" id="ios-tab-bar">
+          <button class="ios-tab-item active" data-screen="screen-dashboard"><span class="tab-ico">✿</span><span class="tab-label">Aujourd'hui</span></button>
+          <button class="ios-tab-item" data-screen="screen-protocols"><span class="tab-ico">◎</span><span class="tab-label">Protocoles</span></button>
+          <button class="ios-tab-item" data-screen="screen-vault"><span class="tab-ico">✦</span><span class="tab-label">Coffre</span></button>
+          <button class="ios-tab-item" data-screen="screen-shield"><span class="tab-ico">◆</span><span class="tab-label">Bouclier</span></button>
+        </nav>
+
         <div class="shield-native-overlay hidden" id="shield-native-overlay">
           <div class="shield-giant-arrow-screen">
             
             <!-- Giant Watermark Diagonal Arrow -->
             <div class="giant-bg-arrow-svg">
               <svg viewBox="0 0 200 200" width="100%" height="100%">
-                <path d="M40,40 L160,40 L160,160 L120,160 L120,95 L65,150 L35,120 L90,65 L40,65 Z" fill="rgba(0,0,0,0.18)" />
+                <path d="M40,40 L160,40 L160,160 L120,160 L120,95 L65,150 L35,120 L90,65 L40,65 Z" fill="rgba(31,26,23,0.18)" />
               </svg>
             </div>
 
             <!-- Top Header & Station Token -->
             <div class="shield-red-topbar">
-              <div class="shield-carrier-txt">9:41</div>
-              <div class="shield-station-token-bullet bg-yellow">T</div>
+              <div class="shield-carrier-txt">Réseau social</div>
+              <div class="shield-station-token-bullet bg-yellow">R</div>
             </div>
 
             <!-- Main Content & Huge Typography -->
             <div class="shield-red-content">
-              <h2 class="shield-huge-title">Stop Screen Time.</h2>
-              <p class="shield-artist-sub">Aevum Friction Shield • App bloquée</p>
+              <h2 class="shield-huge-title">Une pause d'abord.</h2>
+              <p class="shield-artist-sub">Ta limite de 1 h est atteinte. 30 secondes pour la nuque, et l'app s'ouvre 15 minutes.</p>
 
-              <!-- Progress Bar with Crosshair Slider -->
-              <div class="shield-crosshair-slider">
-                <div class="slider-crosshair-rail">
-                  <div class="slider-crosshair-fill"></div>
-                  <div class="slider-crosshair-thumb">+</div>
-                </div>
-                <div class="slider-timestamps">
-                  <span>00:08</span>
-                  <span>🎧 Airpods Active</span>
-                  <span>15:00</span>
-                </div>
-              </div>
-
-              <!-- 3 Hardware Transport Action Buttons -->
               <div class="shield-transport-actions-row">
-                <button class="btn-transport-pill" id="btn-shield-dismiss" title="Ignorer">
-                  <span>◀◀ Quitter</span>
-                </button>
-                
-                <button class="btn-transport-pill center-primary" id="btn-shield-accept" title="Accéder au Quai">
-                  <span>❚❚ Valider l'Arrêt (30s)</span>
-                </button>
-
-                <button class="btn-transport-pill" id="btn-shield-override" title="Forcer">
-                  <span>▶▶ Forcer</span>
-                </button>
+                <button class="btn-transport-pill center-primary" id="btn-shield-accept"><span>Faire la pause (30 s)</span></button>
+                <button class="btn-transport-pill" id="btn-shield-dismiss"><span>Plus tard</span></button>
+                <button class="btn-transport-pill btn-shield-ghost" id="btn-shield-override"><span>Ouvrir quand même</span></button>
               </div>
-
             </div>
           </div>
         </div>
@@ -898,43 +888,7 @@
       </div>
     </div>
 
-    <!-- Modale d'Architecture & État Système (Accessible via bouton 📊 Système) -->
-    <div class="system-modal-overlay hidden" id="modal-system-info">
-      <div class="system-modal-content">
-        <div class="sidebar-header">
-          <h3>Architecture & État Système</h3>
-          <button class="btn-close-modal" id="btn-close-system-info">✕</button>
-        </div>
-
-        <div class="sim-panel-card">
-          <h4>Données Utilisateur (State)</h4>
-          <div class="state-table">
-            <div class="state-row"><span>Âge Chronologique :</span> <strong>30 ans</strong></div>
-            <div class="state-row"><span>Âge Biologique :</span> <strong class="cyan-txt" id="side-bio-age">33.5 ans</strong></div>
-            <div class="state-row"><span>Score Vitalité :</span> <strong class="emerald-txt" id="side-vitality">78 / 100</strong></div>
-            <div class="state-row"><span>Défis Validés :</span> <strong id="side-count">6</strong></div>
-            <div class="state-row"><span>Streak :</span> <strong class="amber-txt" id="side-streak">3 jours</strong></div>
-            <div class="state-row"><span>Fenêtre Déblocage :</span> <strong id="side-grace">0 min (Verrouillé)</strong></div>
-          </div>
-        </div>
-
-        <div class="sim-panel-card">
-          <h4>Vérification des 3 couches</h4>
-          <ul class="layer-check-list">
-            <li><span class="chk">✅</span> <strong>Couche 1 :</strong> Routage étanche (app, moteur, données)</li>
-            <li><span class="chk">✅</span> <strong>Couche 2 :</strong> Séparation MVVM (UI / Engine / ScreenTime)</li>
-            <li><span class="chk">✅</span> <strong>Couche 3 :</strong> Privacy Manifest & Zéro Secret en dur</li>
-            <li><span class="chk">✅</span> <strong>Design :</strong> Music OS & Teenage Engineering Hardware</li>
-          </ul>
-        </div>
-
-        <div class="sim-panel-card">
-          <h4>Moteur Audio & Haptique</h4>
-          <p class="small-txt">Synthesizer Web Audio API avec retours haptiques d'horlogerie et cliquetis de potentiomètres.</p>
-        </div>
-      </div>
-    </div>
-
+    <p class="sim-caption">Aevum · prototype interactif · données fictives</p>
   </main>
 
   <!-- Moteurs & Logique Métier Modulaire -->
