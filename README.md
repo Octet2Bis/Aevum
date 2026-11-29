@@ -7,7 +7,7 @@ When a locked app crosses its daily threshold, Aevum does not just block it: it 
 
 ![Web simulator: dashboard, a mini-game, the posture captcha, the vault of unlocked rewards](docs/screenshots/overview.png)
 
-> **Status: prototype.** The web simulator runs and is tested. The Swift app is built and unit-tested in CI on a macOS runner; it has not been run on a physical iPhone yet.
+> **Prototype.** The web simulator runs and is tested. The Swift app is built and unit-tested in CI on a macOS runner; it has not been run on a physical iPhone yet.
 
 ## What it does
 
