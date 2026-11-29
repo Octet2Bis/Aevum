@@ -1,7 +1,7 @@
 [
   {
     "id": "HAP-01",
-    "title": "Le Tableau Noir de Bart Simpson",
+    "title": "Le Tableau Noir",
     "category": "mantras",
     "type": "rapidTapping",
     "duration": 6,
@@ -121,15 +121,15 @@
   },
   {
     "id": "HAP-11",
-    "title": "Le Sculpteur de Phalanges (Doigt d'Honneur)",
+    "title": "Le Sculpteur de Phalanges",
     "category": "fingers",
     "type": "fingerSculptor",
     "duration": 5,
     "anatomy": "Extenseur Commun des Doigts",
     "benefit": "Décharge du canal carpien",
-    "instruction": "Abaissez 4 doigts pour dresser le majeur seul.",
-    "punchline": "Geste de défi officiellement adressé à ta procrastination.",
-    "badge": "Doigt d'Honneur Noble"
+    "instruction": "Touchez les 5 doigts dans l'ordre affiché.",
+    "punchline": "Cinq phalanges dégourdies : ta main n'est plus une pince à smartphone.",
+    "badge": "Phalanges Agiles"
   },
   {
     "id": "HAP-12",

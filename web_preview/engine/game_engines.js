@@ -1,205 +1,165 @@
 /**
- * AEVUM SIMULATOR — WARIO-WARE MINI GAMES ENGINE
- * Module étanche (< 150 lignes)
+ * AEVUM SIMULATOR — MINI-JEUX (pauses de 5 à 15 secondes)
+ * Quatre mécaniques : tableau noir, phalanges, posture, captcha.
+ * Chaque écran ne montre qu'un jeu à la fois ; réussir débloque la fenêtre de grâce.
  */
 
-function launchHappening(happeningOrMode = 'chalkboard') {
-  let happening = null;
-  const catalog = window.HAPPENINGS_CATALOG || [];
+const HAPPENING_MODES = {
+  chalkboard: { index: 0, type: 'rapidTapping' },
+  finger: { index: 10, type: 'fingerSculptor' },
+  shrimp: { index: 20, type: 'arCamera' },
+  captcha: { index: 30, type: 'captcha' }
+};
+const FINGER_ORDER = [1, 4, 2, 5, 3];
+const CHALK_LINES = 5;
 
+const byId = (id) => document.getElementById(id);
+const audioSafe = (fn, ...args) => { try { window.audio?.[fn]?.(...args); } catch { /* son facultatif */ } };
+
+function modeForHappening(h) {
+  const hit = Object.entries(HAPPENING_MODES).find(([, m]) => m.type === h?.type);
+  return hit ? hit[0] : 'chalkboard';
+}
+
+function launchHappening(happeningOrMode = 'chalkboard') {
+  const catalog = window.HAPPENINGS_CATALOG || [];
+  let happening;
   if (typeof happeningOrMode === 'string') {
-    if (happeningOrMode === 'chalkboard') happening = catalog[0];
-    else if (happeningOrMode === 'finger') happening = catalog[10] || catalog[0];
-    else if (happeningOrMode === 'shrimp') happening = catalog[20] || catalog[0];
-    else if (happeningOrMode === 'captcha') happening = catalog[30] || catalog[0];
-    else happening = catalog.find(h => h.id === happeningOrMode) || catalog[0];
+    const mode = HAPPENING_MODES[happeningOrMode];
+    happening = mode ? (catalog[mode.index] || catalog[0]) : (catalog.find(h => h.id === happeningOrMode) || catalog[0]);
   } else {
     happening = happeningOrMode;
   }
+  happening = happening || { id: 'HAP-01', title: 'Le Tableau Noir', type: 'rapidTapping', duration: 6, anatomy: 'Cortex & Motricité', benefit: "Rupture de l'hypnose passive", punchline: "Pardonné. Tu as prouvé que tes doigts savent encore faire autre chose que scroller." };
 
-  if (!happening) {
-    happening = {
-      id: "HAP-01",
-      title: "Le Tableau Noir de Bart Simpson",
-      category: "mantras",
-      type: "rapidTapping",
-      durationSeconds: 5,
-      anatomy: "Cortex & Motricité fine",
-      benefit: "Rupture de transe dopaminergique",
-      punchline: "Pardonné. Tu as prouvé que tes doigts savent encore faire autre chose que scroller.",
-      promptInstruction: "Tapez 5 fois rapidement pour écrire la punition à la craie."
-    };
-  }
-
+  const mode = typeof happeningOrMode === 'string' && HAPPENING_MODES[happeningOrMode] ? happeningOrMode : modeForHappening(happening);
   window.state.activeHappening = happening;
-  window.state.activeHappeningMode = happening.type === 'rapidTapping' ? 'chalkboard' :
-                                    happening.type === 'fingerSculptor' ? 'finger' :
-                                    happening.type === 'arCamera' ? 'shrimp' :
-                                    happening.type === 'captcha' ? 'captcha' : 'chalkboard';
+  window.state.activeHappeningMode = mode;
 
-  const titleEl = document.getElementById('happening-top-title');
-  const timerBadge = document.getElementById('happening-timer-badge');
-  const targetEl = document.getElementById('happening-anatomy-target');
-  const benefitEl = document.getElementById('happening-benefit-target');
-  const rewardCard = document.getElementById('happening-reward-card');
-  const rewardText = document.getElementById('happening-reward-text');
+  if (byId('happening-top-title')) byId('happening-top-title').textContent = happening.title || 'Mini-jeu';
+  if (byId('happening-timer-badge')) byId('happening-timer-badge').textContent = `${happening.duration || 5}s`;
+  if (byId('happening-target')) byId('happening-target').textContent = [happening.anatomy, happening.benefit].filter(Boolean).join(' · ');
 
-  if (titleEl) titleEl.textContent = happening.title;
-  if (timerBadge) timerBadge.textContent = `${happening.durationSeconds}s`;
-  if (targetEl) targetEl.textContent = `🎯 ${happening.anatomy}`;
-  if (benefitEl) benefitEl.textContent = `🔬 ${happening.benefit}`;
-  if (rewardCard) rewardCard.classList.add('hidden');
-  if (rewardText) rewardText.textContent = `« ${happening.punchline} »`;
-
-  document.querySelectorAll('.h-mode-btn').forEach(btn => {
-    btn.classList.toggle('active', btn.getAttribute('data-mode') === window.state.activeHappeningMode);
-  });
-
-  document.querySelectorAll('.game-view').forEach(v => v.classList.add('hidden'));
-  const activeView = document.getElementById(`game-${window.state.activeHappeningMode}-view`);
-  if (activeView) activeView.classList.remove('hidden');
+  document.querySelectorAll('.h-mode-btn').forEach(btn => btn.classList.toggle('active', btn.getAttribute('data-mode') === mode));
+  document.querySelectorAll('.happening-game-stage').forEach(st => st.classList.toggle('hidden', st.id !== `game-${mode}-stage`));
 
   resetHappeningGameState();
   switchScreen('screen-happening-player');
-  window.audio.playChime(500, 'sine', 0.2);
+  audioSafe('playChime', 500, 'sine', 0.2);
 }
 
 function resetHappeningGameState() {
-  window.state.chalkCount = 2;
-  const chalkStamp = document.getElementById('chalk-stamp-cleared');
-  const chalkCountEl = document.getElementById('chalk-count');
-  if (chalkStamp) chalkStamp.classList.add('hidden');
-  if (chalkCountEl) chalkCountEl.textContent = window.state.chalkCount;
+  window.state.chalkCount = 1;
+  window.state.fingerStep = 0;
+  window.state.isShrimpFixed = false;
+  window.state.happeningDone = false;
+  byId('chalk-stamp')?.classList.add('hidden');
+  byId('happening-finish-banner')?.classList.add('hidden');
+  byId('captcha-feedback')?.classList.add('hidden');
   renderChalkboardLines();
 
-  window.state.fingersDown.clear();
-  document.querySelectorAll('.finger-group').forEach(fg => fg.classList.remove('folded'));
-  updateFingerCountUI();
+  document.querySelectorAll('.finger-group').forEach(fg => fg.classList.remove('folded', 'wrong'));
+  updateFingerProgress();
 
-  window.state.isShrimpFixed = false;
-  const shrimpCircle = document.getElementById('shrimp-ar-circle');
-  const shrimpEmoji = document.getElementById('shrimp-emoji');
-  const shrimpLevel = document.getElementById('shrimp-level-txt');
-  if (shrimpCircle) shrimpCircle.classList.remove('fixed');
-  if (shrimpEmoji) shrimpEmoji.textContent = '🦞';
-  if (shrimpLevel) {
-    shrimpLevel.textContent = 'NIVEAU DE CREVETTE : 94%';
-    shrimpLevel.style.color = 'var(--accent-red)';
-  }
+  const spine = byId('shrimp-spine-graphic');
+  if (spine) spine.classList.remove('fixed');
+  if (byId('shrimp-emoji')) byId('shrimp-emoji').textContent = '🦐';
+  if (byId('shrimp-status-txt')) byId('shrimp-status-txt').textContent = 'POSTURE CREVETTE DÉTECTÉE';
+  if (byId('shrimp-angle-val')) byId('shrimp-angle-val').innerHTML = 'Angle tête/épaules : <strong>-42°</strong> (Pression : +22kg sur C7)';
 
-  window.state.selectedCaptchaCells.clear();
   document.querySelectorAll('.captcha-cell').forEach(c => c.classList.remove('selected'));
 }
 
 function stepChalkboardGame() {
-  window.audio.playChalkScreech();
-  window.state.chalkCount = Math.min(5, window.state.chalkCount + 1);
-  const chalkCountEl = document.getElementById('chalk-count');
-  if (chalkCountEl) chalkCountEl.textContent = window.state.chalkCount;
+  if (window.state.happeningDone) return;
+  audioSafe('playChalkScreech');
+  window.state.chalkCount = Math.min(CHALK_LINES, window.state.chalkCount + 1);
   renderChalkboardLines();
-
-  if (window.state.chalkCount >= 5) {
-    const chalkStamp = document.getElementById('chalk-stamp-cleared');
-    if (chalkStamp) chalkStamp.classList.remove('hidden');
-    window.audio.playVintageStamp();
+  if (window.state.chalkCount >= CHALK_LINES) {
+    byId('chalk-stamp')?.classList.remove('hidden');
     setTimeout(completeHappeningSuccess, 400);
   }
 }
 
 function renderChalkboardLines() {
-  const container = document.getElementById('chalkboard-lines-container');
+  const container = byId('chalk-lines-list');
   if (!container) return;
   container.innerHTML = '';
   for (let i = 1; i <= window.state.chalkCount; i++) {
     const p = document.createElement('p');
     p.className = 'chalk-line written';
-    p.textContent = `${i}. Je suis génial et je m'aime.`;
+    p.textContent = `${i}. Je ne vais plus m'affaler comme un mollusque.`;
     container.appendChild(p);
   }
-  if (window.state.chalkCount < 5) {
-    const p = document.createElement('p');
-    p.className = 'chalk-line placeholder';
-    p.textContent = `${window.state.chalkCount + 1}. [Tapez pour écrire la ligne suivante à la craie...]`;
-    container.appendChild(p);
-  }
+  if (byId('chalk-tap-count')) byId('chalk-tap-count').textContent = window.state.chalkCount;
 }
 
 function toggleFingerGame(fingerIndex) {
-  const fingerGroup = document.getElementById(`svg-finger-${fingerIndex}`);
-  if (window.state.fingersDown.has(fingerIndex)) {
-    window.state.fingersDown.delete(fingerIndex);
-    if (fingerGroup) fingerGroup.classList.remove('folded');
-    window.audio.playChime(300 + fingerIndex * 50, 'sine', 0.1);
+  if (window.state.happeningDone) return;
+  const group = document.querySelector(`.finger-group[data-finger="${fingerIndex}"]`);
+  if (fingerIndex === FINGER_ORDER[window.state.fingerStep]) {
+    group?.classList.add('folded');
+    window.state.fingerStep += 1;
+    audioSafe('playChime', 200 + fingerIndex * 40, 'triangle', 0.1);
   } else {
-    window.state.fingersDown.add(fingerIndex);
-    if (fingerGroup) fingerGroup.classList.add('folded');
-    window.audio.playChime(200 + fingerIndex * 40, 'triangle', 0.1);
+    // Mauvais doigt : la séquence repart de zéro.
+    window.state.fingerStep = 0;
+    document.querySelectorAll('.finger-group').forEach(fg => fg.classList.remove('folded'));
+    group?.classList.add('wrong');
+    setTimeout(() => group?.classList.remove('wrong'), 300);
+    audioSafe('playChime', 150, 'sawtooth', 0.15);
   }
-  updateFingerCountUI();
-
-  if (!window.state.fingersDown.has(2) && window.state.fingersDown.size === 4) {
-    window.audio.playCartoonHorn();
-    setTimeout(completeHappeningSuccess, 500);
-  }
+  updateFingerProgress();
+  if (window.state.fingerStep === FINGER_ORDER.length) setTimeout(completeHappeningSuccess, 400);
 }
 
-function updateFingerCountUI() {
-  const countEl = document.getElementById('fingers-down-count');
-  if (countEl) countEl.textContent = window.state.fingersDown.size;
+function updateFingerProgress() {
+  if (byId('finger-progress')) byId('finger-progress').textContent = window.state.fingerStep || 0;
 }
 
 function fixShrimpPostureGame() {
+  if (window.state.happeningDone) return;
   window.state.isShrimpFixed = true;
-  window.audio.playGlassShatter();
-  const shrimpCircle = document.getElementById('shrimp-ar-circle');
-  const shrimpEmoji = document.getElementById('shrimp-emoji');
-  const shrimpLevel = document.getElementById('shrimp-level-txt');
-  if (shrimpCircle) shrimpCircle.classList.add('fixed');
-  if (shrimpEmoji) shrimpEmoji.textContent = '👑';
-  if (shrimpLevel) {
-    shrimpLevel.textContent = 'POSTURE ROYALE RÉTABLIE (0 kg)';
-    shrimpLevel.style.color = 'var(--emerald-accent)';
-  }
+  byId('shrimp-spine-graphic')?.classList.add('fixed');
+  if (byId('shrimp-emoji')) byId('shrimp-emoji').textContent = '🧍';
+  if (byId('shrimp-status-txt')) byId('shrimp-status-txt').textContent = 'POSTURE RÉTABLIE';
+  if (byId('shrimp-angle-val')) byId('shrimp-angle-val').innerHTML = 'Angle tête/épaules : <strong>0°</strong> (charge cervicale normale)';
   setTimeout(completeHappeningSuccess, 600);
 }
 
 function toggleCaptchaCell(cellElement) {
   cellElement.classList.toggle('selected');
-  window.audio.playChime(450, 'sine', 0.1);
+  byId('captcha-feedback')?.classList.add('hidden');
+  audioSafe('playChime', 450, 'sine', 0.1);
 }
 
 function verifyCaptchaGame() {
-  const selected = document.querySelectorAll('.captcha-cell.selected');
-  let isAllGrass = selected.length === 3;
-  selected.forEach(cell => {
-    if (cell.getAttribute('data-is-grass') !== 'true') isAllGrass = false;
-  });
-
-  if (isAllGrass) {
-    window.audio.playVintageStamp();
+  const cells = [...document.querySelectorAll('.captcha-cell')];
+  const ok = cells.length > 0 && cells.every(c => c.classList.contains('selected') === (c.getAttribute('data-correct') === 'true'));
+  if (ok) {
     completeHappeningSuccess();
   } else {
-    window.audio.playChime(150, 'sawtooth', 0.2);
-    alert("Sélection incorrecte ! Cliquez uniquement sur les 3 cases contenant de l'herbe réelle.");
+    byId('captcha-feedback')?.classList.remove('hidden');
+    audioSafe('playChime', 150, 'sawtooth', 0.2);
   }
 }
 
 function completeHappeningSuccess() {
-  window.audio.playSuccess();
-  const rewardCard = document.getElementById('happening-reward-card');
-  if (rewardCard) rewardCard.classList.remove('hidden');
+  if (window.state.happeningDone) return;
+  window.state.happeningDone = true;
+  audioSafe('playSuccess');
+  const h = window.state.activeHappening;
+  if (byId('happening-finish-txt')) byId('happening-finish-txt').textContent = h?.punchline ? `« ${h.punchline} »` : 'Pause réussie';
+  byId('happening-finish-banner')?.classList.remove('hidden');
 
-  if (window.state.activeHappening) {
-    const existing = window.state.vault.find(v => v.happeningId === window.state.activeHappening.id);
-    if (!existing) {
-      window.state.vault.unshift({
-        id: `v_${Date.now()}`,
-        happeningId: window.state.activeHappening.id,
-        title: window.state.activeHappening.title,
-        category: window.state.activeHappening.category,
-        punchline: window.state.activeHappening.punchline,
-        date: "Aujourd'hui"
-      });
-    }
+  if (h && !window.state.vault.find(v => v.happeningId === h.id)) {
+    window.state.vault.unshift({
+      id: `v_${Date.now()}`,
+      happeningId: h.id,
+      title: h.title,
+      category: h.category,
+      punchline: h.punchline,
+      date: "Aujourd'hui"
+    });
   }
 }

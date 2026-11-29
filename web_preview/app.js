@@ -22,13 +22,13 @@ window.state = {
   activeHappening: null,
   activeHappeningMode: 'chalkboard',
   chalkCount: 2,
-  fingersDown: new Set(),
+  fingerStep: 0,
   isShrimpFixed: false,
-  selectedCaptchaCells: new Set(),
+  happeningDone: false,
   dailyShotIndex: 0,
   vault: [
-    { id: "v1", happeningId: "HAP-01", title: "Le Tableau Noir de Bart Simpson", category: "mantras", punchline: "Pardonné. Tu as prouvé que tes doigts savent encore faire autre chose que scroller.", date: "Aujourd'hui" },
-    { id: "v2", happeningId: "HAP-11", title: "Le Doigt d'Honneur Anti-Flemme", category: "fingers", punchline: "Geste de défi officiellement adressé à ta procrastination.", date: "Aujourd'hui" },
+    { id: "v1", happeningId: "HAP-01", title: "Le Tableau Noir", category: "mantras", punchline: "Pardonné. Tu as prouvé que tes doigts savent encore faire autre chose que scroller.", date: "Aujourd'hui" },
+    { id: "v2", happeningId: "HAP-11", title: "Le Sculpteur de Phalanges", category: "fingers", punchline: "Cinq phalanges dégourdies : ta main n'est plus une pince à smartphone.", date: "Aujourd'hui" },
     { id: "v3", happeningId: "HAP-21", title: "Le Détecteur de Crevette AR", category: "posture", punchline: "Carapace brisée ! Ton squelette est redevenu celui d'un bipède noble.", date: "Hier" },
     { id: "v4", happeningId: "HAP-31", title: "Le Captcha « Touchez de l'Herbe »", category: "neuro", punchline: "Félicitations, tu te souviens encore que l'herbe est verte et pousse dehors.", date: "Hier" }
   ],
@@ -83,7 +83,7 @@ async function initApp() {
   document.getElementById('btn-finish-reward')?.addEventListener('click', () => switchScreen('screen-dashboard'));
   document.getElementById('btn-close-ugc')?.addEventListener('click', () => document.getElementById('ugc-modal-overlay')?.classList.add('hidden'));
 
-  // Mini-jeux WarioWare
+  // Mini-jeux
   document.querySelectorAll('.h-mode-btn').forEach(btn => btn.addEventListener('click', () => launchHappening(btn.getAttribute('data-mode'))));
   document.getElementById('btn-chalk-tap')?.addEventListener('click', stepChalkboardGame);
   document.querySelectorAll('.finger-group').forEach(fg => fg.addEventListener('click', () => toggleFingerGame(parseInt(fg.getAttribute('data-finger'), 10))));
@@ -151,19 +151,16 @@ async function initApp() {
 
   // Topbar Controls (Thème, Mode Cadre, Reset)
   const btnToggleTheme = document.getElementById('btn-toggle-theme');
-  const themeIcon = document.getElementById('theme-btn-icon');
   const themeTxt = document.getElementById('theme-btn-txt');
   if (btnToggleTheme) {
     btnToggleTheme.addEventListener('click', () => {
       const isLight = document.body.getAttribute('data-theme') === 'light';
       if (isLight) {
         document.body.removeAttribute('data-theme');
-        if (themeIcon) themeIcon.textContent = '☀️';
-        if (themeTxt) themeTxt.textContent = 'Mode Lumineux';
+        if (themeTxt) themeTxt.textContent = 'Mode clair';
       } else {
         document.body.setAttribute('data-theme', 'light');
-        if (themeIcon) themeIcon.textContent = '🌙';
-        if (themeTxt) themeTxt.textContent = 'Mode Nuit';
+        if (themeTxt) themeTxt.textContent = 'Mode sombre';
       }
       window.audio.playChime(500, 'sine', 0.1);
     });
