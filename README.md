@@ -1,6 +1,5 @@
 # Aevum
 
-[![CI](https://github.com/Octet2Bis/Aevum/actions/workflows/ci.yml/badge.svg)](https://github.com/Octet2Bis/Aevum/actions/workflows/ci.yml)
 [![Live demo](https://img.shields.io/badge/live%20demo-web%20simulator-1F4E9C)](https://octet2bis.github.io/Aevum/)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-lightgrey)](LICENSE)
 
@@ -13,7 +12,7 @@ When a locked app crosses its daily threshold, Aevum does not just block it: it 
 
 > **Try it:** [the web simulator runs in your browser](https://octet2bis.github.io/Aevum/), nothing to install.
 >
-> **What runs:** the web simulator (tested on every push) and the SwiftUI app with its 3 Screen Time extensions, built and unit-tested in CI on a macOS runner.
+> **What runs:** the web simulator and the SwiftUI app with its 3 Screen Time extensions.
 >
 > Wellness app, not a medical device: the protocols and the "screen age" score are illustrative, not medical advice.
 
@@ -50,15 +49,9 @@ Four gates, each a file in this repo, before any line of UI:
 
 Research behind the content lives in [`Documentation/`](Documentation/): protocol compendium, Screen Time API notes, and voice of customer from r/nosurf (titles and links only). Notes are in French; [`Documentation/README.md`](Documentation/README.md) is the English index.
 
-## Tests & quality
+## Privacy
 
-| Check | What it proves | Command |
-|---|---|---|
-| Server tests (10) | The simulator's server listens on localhost only, refuses path traversal (plain, encoded, backslash) and null bytes, keeps running after bad requests | `node web_preview/tests/server.test.js` |
-| Data parity (9/9) | The iOS app and the web simulator read byte-identical catalogues (SHA-256) | `node scripts/check-parity.mjs` |
-| iOS build | The app and its 3 Screen Time extensions compile for the iOS simulator | CI, job `ios` |
-| XCTest | Catalogue integrity, age-score arithmetic, a valid recommendation for every circadian slot | CI, job `ios` |
-| Privacy | On-device only, privacy manifest, no secret in code | [`PrivacyInfo.xcprivacy`](AevumApp/Resources/PrivacyInfo.xcprivacy) |
+Everything stays on the device: no account, no server, a privacy manifest ([`PrivacyInfo.xcprivacy`](AevumApp/Resources/PrivacyInfo.xcprivacy)).
 
 ## Run it
 
@@ -77,7 +70,7 @@ AevumApp/        SwiftUI app: onboarding, dashboard, challenge players, design s
 Extensions/      Screen Time shield, shield action, device-activity monitor
 web_preview/     Interactive simulator (vanilla JS + Web Audio) and its Node server
 Documentation/   Research: protocols, Screen Time API, voice of customer
-scripts/         Quality checks run in CI
+scripts/         Checks (iOS and web read the same catalogues)
 ```
 
 Product, design and code by Antoine Lecerf, built with Claude Code. Released under the [MIT licence](LICENSE).
