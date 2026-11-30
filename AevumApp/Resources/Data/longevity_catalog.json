@@ -2,7 +2,7 @@
   {
     "id": "RESP-01",
     "title": "Le Soupir Physiologique",
-    "subtitle": "Baisse immédiate du rythme cardiaque & régulation vagale",
+    "subtitle": "Calme le cœur en quelques souffles",
     "category": "nervousSystem",
     "categoryLabel": "🌬️ SYSTÈME NERVEUX",
     "slot": [
@@ -54,7 +54,7 @@
   {
     "id": "RESP-02",
     "title": "Expiration Prolongeante 1:2",
-    "subtitle": "Frein vagal & baisse de la pression artérielle",
+    "subtitle": "Expirer deux fois plus longtemps pour ralentir",
     "category": "nervousSystem",
     "categoryLabel": "🌬️ SYSTÈME NERVEUX",
     "slot": [
@@ -99,8 +99,8 @@
   },
   {
     "id": "RESP-03",
-    "title": "Box Breathing Focus (4-4-4-4)",
-    "subtitle": "Régulation du cortex préfrontal & clarté mentale",
+    "title": "Respiration au carré 4-4-4-4",
+    "subtitle": "Un rythme carré pour se recentrer",
     "category": "nervousSystem",
     "categoryLabel": "🌬️ SYSTÈME NERVEUX",
     "slot": [
@@ -160,8 +160,8 @@
   },
   {
     "id": "RESP-04",
-    "title": "Respiration Résonnante à 5.5s",
-    "subtitle": "Cohérence cardiaque maximale & synchronisation",
+    "title": "Respiration lente à 5,5 s",
+    "subtitle": "Six souffles par minute, régulier",
     "category": "nervousSystem",
     "categoryLabel": "🌬️ SYSTÈME NERVEUX",
     "slot": [
@@ -221,8 +221,8 @@
   },
   {
     "id": "RESP-05",
-    "title": "Décharge Dopaminergique",
-    "subtitle": "Restauration de la sensibilité dopaminergique",
+    "title": "Pause anti-scroll",
+    "subtitle": "Couper l'envie de scroller",
     "category": "nervousSystem",
     "categoryLabel": "🌬️ SYSTÈME NERVEUX",
     "slot": [
@@ -252,8 +252,8 @@
   },
   {
     "id": "MOB-01",
-    "title": "Décompression Cervicale Text-Neck",
-    "subtitle": "Annulation de 27 kg de pression sur les vertèbres C5-C7",
+    "title": "Nuque : redresser la tête",
+    "subtitle": "Remettre la tête au-dessus des épaules",
     "category": "postureMobility",
     "categoryLabel": "🧘 MOBILITÉ & RACHIS",
     "slot": [
@@ -283,8 +283,8 @@
   },
   {
     "id": "MOB-02",
-    "title": "Décompression du Nerf Sciatique",
-    "subtitle": "Mobilisation neurale (Flossing) du nerf sciatique",
+    "title": "Étirement du bas du dos",
+    "subtitle": "Détendre l'arrière des jambes et le bas du dos",
     "category": "postureMobility",
     "categoryLabel": "🧘 MOBILITÉ & RACHIS",
     "slot": [
@@ -314,7 +314,7 @@
   {
     "id": "MOB-03",
     "title": "Sphinx Cervico-Thoracique",
-    "subtitle": "Inversion de la cyphose dorsale & ouverture",
+    "subtitle": "Ouvrir la poitrine, redresser le dos",
     "category": "postureMobility",
     "categoryLabel": "🧘 MOBILITÉ & RACHIS",
     "slot": [
@@ -344,8 +344,8 @@
   },
   {
     "id": "MOB-04",
-    "title": "Traction Mandibulaire (Anti-Bruxisme)",
-    "subtitle": "Détente de l'ATM & décharge du muscle masséter",
+    "title": "Détendre la mâchoire",
+    "subtitle": "Relâcher la mâchoire serrée devant l'écran",
     "category": "postureMobility",
     "categoryLabel": "🧘 MOBILITÉ & RACHIS",
     "slot": [
@@ -377,7 +377,7 @@
   {
     "id": "MOB-05",
     "title": "Auto-Massage Sub-Occipital",
-    "subtitle": "Levée de la compression du nerf d'Arnold",
+    "subtitle": "Masser la base du crâne",
     "category": "postureMobility",
     "categoryLabel": "🧘 MOBILITÉ & RACHIS",
     "slot": [
@@ -407,8 +407,8 @@
   },
   {
     "id": "MOB-06",
-    "title": "Déverrouillage Myofascial Matinal",
-    "subtitle": "Réhydratation tissulaire après la stase nocturne",
+    "title": "Réveil des épaules",
+    "subtitle": "Réveiller le corps après la nuit",
     "category": "postureMobility",
     "categoryLabel": "🧘 MOBILITÉ & RACHIS",
     "slot": [
@@ -438,7 +438,7 @@
   {
     "id": "VIS-01",
     "title": "Règle 20-20-20 & Regard Panoramique",
-    "subtitle": "Relâchement de l'accommodation oculaire & fatigue d'écran",
+    "subtitle": "Regarder loin pour reposer les yeux",
     "category": "visionBrain",
     "categoryLabel": "👁️ VISION & MENTAL",
     "slot": [
@@ -463,8 +463,8 @@
   },
   {
     "id": "VIS-02",
-    "title": "Palming Nocturne Rétinien",
-    "subtitle": "Détente thermique & relance de la mélatonine",
+    "title": "Paumes sur les yeux",
+    "subtitle": "Reposer les yeux dans le noir avant de dormir",
     "category": "visionBrain",
     "categoryLabel": "👁️ VISION & MENTAL",
     "slot": [
@@ -494,7 +494,7 @@
   {
     "id": "VIS-03",
     "title": "Clignement Conscient Forcé",
-    "subtitle": "Réhydratation cornéenne par larmes lipidiques",
+    "subtitle": "Cligner pour hydrater les yeux",
     "category": "visionBrain",
     "categoryLabel": "👁️ VISION & MENTAL",
     "slot": [
@@ -525,7 +525,7 @@
   {
     "id": "VIS-04",
     "title": "Poursuite Oculaire en Huit",
-    "subtitle": "Restauration de la motricité oculaire lisse",
+    "subtitle": "Suivre un huit des yeux, lentement",
     "category": "visionBrain",
     "categoryLabel": "👁️ VISION & MENTAL",
     "slot": [
@@ -555,8 +555,8 @@
   },
   {
     "id": "HYD-01",
-    "title": "Pompes Soléaires Métaboliques",
-    "subtitle": "Captation du glucose sanguin sans insuline & boost d'énergie",
+    "title": "Pompes des mollets",
+    "subtitle": "Bouger les mollets assis pour relancer l'énergie",
     "category": "hydrationMetabolism",
     "categoryLabel": "💧 MÉTABOLISME & ÉNERGIE",
     "slot": [
@@ -587,7 +587,7 @@
   {
     "id": "HYD-02",
     "title": "Torsion Gastrique Assise",
-    "subtitle": "Relance mécanique du péristaltisme digestif",
+    "subtitle": "Une torsion douce après le repas",
     "category": "hydrationMetabolism",
     "categoryLabel": "💧 MÉTABOLISME & ÉNERGIE",
     "slot": [
@@ -616,8 +616,8 @@
   },
   {
     "id": "HYD-03",
-    "title": "Élévation Lymphatique des Membres",
-    "subtitle": "Relance du retour veineux & anti-stase",
+    "title": "Jambes en l'air",
+    "subtitle": "Lever les jambes pour la circulation",
     "category": "hydrationMetabolism",
     "categoryLabel": "💧 MÉTABOLISME & ÉNERGIE",
     "slot": [
@@ -648,7 +648,7 @@
   {
     "id": "HYD-04",
     "title": "Grand Bâillement Délibéré",
-    "subtitle": "Évacuation du CO2 résiduel & refroidissement cérébral",
+    "subtitle": "Un vrai bâillement pour faire le vide",
     "category": "hydrationMetabolism",
     "categoryLabel": "💧 MÉTABOLISME & ÉNERGIE",
     "slot": [
@@ -679,7 +679,7 @@
   {
     "id": "VIS-05",
     "title": "Le Reset Clignement & Défocalisation 20-20-20",
-    "subtitle": "Relâchement du muscle ciliaire & réhydratation cornéenne",
+    "subtitle": "Cligner, puis regarder au loin",
     "category": "visionBrain",
     "categoryLabel": "👁️ VISION & MENTAL",
     "slot": [
@@ -714,8 +714,8 @@
   },
   {
     "id": "RESP-06",
-    "title": "Le Sas Circadien Pré-Sommeil (Anti-Cortisol)",
-    "subtitle": "Inhibition du système sympathique & induction de mélatonine",
+    "title": "Le sas avant de dormir",
+    "subtitle": "Ralentir avant de dormir",
     "category": "nervousSystem",
     "categoryLabel": "🌬️ SYSTÈME NERVEUX",
     "slot": [
@@ -749,8 +749,8 @@
   },
   {
     "id": "MOB-07",
-    "title": "La Décompression Cervicale Anti Tech-Neck",
-    "subtitle": "Rétraction axiale & décharge des 27 kg de contrainte sur C5-C7",
+    "title": "La nuque après l'écran",
+    "subtitle": "Rentrer le menton, soulager la nuque",
     "category": "postureMobility",
     "categoryLabel": "🧘 MOBILITÉ & RACHIS",
     "slot": [
@@ -785,8 +785,8 @@
   },
   {
     "id": "RESP-07",
-    "title": "Le Sanctuaire Matinal (Morning Awakening)",
-    "subtitle": "Ancrage circadien sans écran & pic de cortisol naturel",
+    "title": "Le réveil sans écran",
+    "subtitle": "Commencer la journée sans téléphone",
     "category": "nervousSystem",
     "categoryLabel": "🌬️ SYSTÈME NERVEUX",
     "slot": [
@@ -820,8 +820,8 @@
   },
   {
     "id": "RESP-08",
-    "title": "L'Amorçage de Transition (Sas Anti-Procrastination)",
-    "subtitle": "Rupture de la dopamine réflexe avant une tâche exigeante",
+    "title": "Le sas pour s'y mettre",
+    "subtitle": "Une minute pour se lancer dans une tâche",
     "category": "nervousSystem",
     "categoryLabel": "🌬️ SYSTÈME NERVEUX",
     "slot": [

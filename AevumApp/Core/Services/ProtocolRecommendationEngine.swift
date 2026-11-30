@@ -35,7 +35,7 @@ public final class ProtocolRecommendationEngine {
                 return protocolOrFallback("HYD-01", fallbackIndex: 4)
             }
         case .evening:
-            // Soir : Palming Oculaire 4-7-8 ou Décharge Dopaminergique
+            // Soir : Palming Oculaire 4-7-8 ou Pause anti-scroll
             return protocolOrFallback("VIS-02", fallbackIndex: 3)
         }
     }

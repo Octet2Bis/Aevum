@@ -13,18 +13,31 @@ When a locked app crosses its daily threshold, Aevum does not just block it: it 
 
 > **Try it:** [the web simulator runs in your browser](https://octet2bis.github.io/Aevum/), nothing to install.
 >
-> **Prototype.** The web simulator runs and is tested. The Swift app is built and unit-tested in CI on a macOS runner; it has not been run on a physical iPhone yet.
+> **What runs:** the web simulator (tested on every push) and the SwiftUI app with its 3 Screen Time extensions, built and unit-tested in CI on a macOS runner.
 >
-> **Not a medical device.** Aevum is a wellness prototype. The protocols and the "biological age" estimate are illustrative and are not medical advice.
+> Wellness app, not a medical device: the protocols and the "screen age" score are illustrative, not medical advice.
 
 ## What it does
 
 | Screen | What happens |
 |---|---|
-| Diagnostic | A 3-step questionnaire estimates a "biological age" gap from screen hours, unconscious unlocks, joint stiffness and afternoon brain fog, then recommends a first protocol. |
+| Diagnostic | A 3-step questionnaire turns screen hours, unconscious unlocks, stiffness and afternoon fatigue into a playful "screen age" score, then recommends a first pause. |
 | Dashboard | A living agave grows with each micro-action; vitality score, streak calendar, daily challenge. |
 | Interception | Screen Time shield → 45-second decompression → grace window. |
-| Protocols | 12 longevity protocols with guided players (breathing orb, mobility, cognitive micro-games). |
+| Protocols | 24 short pauses (20 to 45 s, no equipment) in four families: breathe, move, eyes, restart the body; plus 50 mini-games. |
+
+## Growth thinking
+
+The product decisions come from users, not from a feature list:
+
+| Step | In this repo |
+|---|---|
+| Voice of customer | 13 r/nosurf threads sorted into 3 pain themes (the void left by a blocker, overstimulation and FOMO, the morning scroll), each mapped to a pause ([`Documentation/AEVUM_VERIFIED_VOC_REDDIT.md`](Documentation/AEVUM_VERIFIED_VOC_REDDIT.md)) |
+| Positioning | Blocking alone leaves a void; Aevum fills it with a 30-second physical action, then gives the app back. "Positive friction" instead of a wall |
+| Activation | The diagnostic ends on a first pause, so the first session delivers the value |
+| Retention | Daily streak, milestones at 3, 7, 14, 30 days, an agave that grows with each pause, a vault of phrases earned in mini-games |
+| Referral | Every earned phrase can be shared as a story card |
+| Store | App Store listing written for ASO: title and subtitle at 30 characters, keyword field, promotional text, screenshot captions ([`APP_STORE_METADATA.md`](APP_STORE_METADATA.md)) |
 
 ## How it was built
 
@@ -46,7 +59,7 @@ Every claim above is backed by a check you can run.
 | Server tests (10) | The simulator's server listens on localhost only, refuses path traversal (plain, encoded, backslash) and null bytes, keeps running after bad requests | `node web_preview/tests/server.test.js` |
 | Data parity (9/9) | The iOS app and the web simulator read byte-identical catalogues (SHA-256) | `node scripts/check-parity.mjs` |
 | iOS build | The app and its 3 Screen Time extensions compile for the iOS simulator | CI, job `ios` |
-| XCTest | Catalogue integrity, biological-age arithmetic, a valid recommendation for every circadian slot (guards a fixed out-of-range bug) | CI, job `ios` |
+| XCTest | Catalogue integrity, age-score arithmetic, a valid recommendation for every circadian slot (guards a fixed out-of-range bug) | CI, job `ios` |
 | Privacy | On-device only, privacy manifest, no secret in code | [`PrivacyInfo.xcprivacy`](AevumApp/Resources/PrivacyInfo.xcprivacy) |
 
 ## Run it
