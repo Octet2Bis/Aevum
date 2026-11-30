@@ -52,8 +52,6 @@ Research behind the content lives in [`Documentation/`](Documentation/): protoco
 
 ## Tests & quality
 
-Every claim above is backed by a check you can run.
-
 | Check | What it proves | Command |
 |---|---|---|
 | Server tests (10) | The simulator's server listens on localhost only, refuses path traversal (plain, encoded, backslash) and null bytes, keeps running after bad requests | `node web_preview/tests/server.test.js` |
