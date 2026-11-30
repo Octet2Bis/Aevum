@@ -45,7 +45,7 @@ Four gates, each a file in this repo, before any line of UI:
 
 1. [`BRIEF.md`](BRIEF.md): problem, persona, anti-scope (no social feed, no paywall on the diagnostic, no biometric data on a server).
 2. [`PRD.md`](PRD.md): use cases, state machine, data model.
-3. [`DESIGN_CONTRACT.md`](DESIGN_CONTRACT.md): "Swiss transit" visual identity of the iOS app, palette, 8 px grid, radii. The web demo already uses the newer Naïf identity (cream paper, felt-pen outlines, five bright colours).
+3. [`DESIGN_CONTRACT.md`](DESIGN_CONTRACT.md): visual identity of the iOS app: palette, 8 px grid, radii. The web demo uses the Naïf identity from the design planches (cream paper, felt-pen outlines, five bright colours).
 4. Build: SwiftUI app + vanilla JS simulator sharing the **same JSON catalogues**. No catalogue is inlined in code.
 
 Research behind the content lives in [`Documentation/`](Documentation/): protocol compendium, Screen Time API notes, and voice of customer from r/nosurf (titles and links only). Notes are in French; [`Documentation/README.md`](Documentation/README.md) is the English index.
@@ -59,7 +59,7 @@ Every claim above is backed by a check you can run.
 | Server tests (10) | The simulator's server listens on localhost only, refuses path traversal (plain, encoded, backslash) and null bytes, keeps running after bad requests | `node web_preview/tests/server.test.js` |
 | Data parity (9/9) | The iOS app and the web simulator read byte-identical catalogues (SHA-256) | `node scripts/check-parity.mjs` |
 | iOS build | The app and its 3 Screen Time extensions compile for the iOS simulator | CI, job `ios` |
-| XCTest | Catalogue integrity, age-score arithmetic, a valid recommendation for every circadian slot (guards a fixed out-of-range bug) | CI, job `ios` |
+| XCTest | Catalogue integrity, age-score arithmetic, a valid recommendation for every circadian slot | CI, job `ios` |
 | Privacy | On-device only, privacy manifest, no secret in code | [`PrivacyInfo.xcprivacy`](AevumApp/Resources/PrivacyInfo.xcprivacy) |
 
 ## Run it
