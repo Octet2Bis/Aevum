@@ -21,14 +21,9 @@ Ce document fournit l'ensemble des métadonnées prêtes à être copiées-coll�
 > **Règle Apple :** Séparés par des virgules SANS ESPACES. Zéro répétition des mots déjà dans le titre ou sous-titre.
 
 ```text
-blocage,respiration,focus,detox,habitudes,sommeil,productivite,meditation,huberman,posture,yeux,coherence
+blocage,respiration,focus,detox,habitudes,sommeil,productivite,posture,yeux,techneck,coherence
 ```
-*(Longueur exacte : 105 caractères $\rightarrow$ Ajusté à 98 caractères ci-dessous)* :
-
-```text
-blocage,respiration,focus,detox,habitudes,sommeil,productivite,posture,yeux,techneck,huberman
-```
-*(Longueur : **91 / 100 caractères**)*
+*(Longueur : **94 / 100 caractères**)*
 
 ---
 
@@ -73,5 +68,5 @@ Rejoignez la nouvelle génération d'utilisateurs qui optimisent leur Healthspan
 * **Capture 1 (Hero / Shield) :** *« Reprenez le contrôle sans punition. »*
 * **Capture 2 (Micro-Défi Respiratoire) :** *« 30 secondes de respiration pour 15 min d'écran. »*
 * **Capture 3 (Dashboard Bento) :** *« Suivez votre Vitalité et votre Âge Biologique. »*
-* **Capture 4 (Moteur Circadien) :** *« 12 protocoles adaptés à votre rythme biologique. »*
+* **Capture 4 (Moteur Circadien) :** *« 24 pauses adaptées à votre rythme biologique. »*
 * **Capture 5 (Progression & Niveaux) :** *« Développez une autodiscipline inébranlable. »*
