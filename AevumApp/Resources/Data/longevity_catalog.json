@@ -11,12 +11,12 @@
       "evening"
     ],
     "durationSeconds": 26,
-    "scientificSource": "Stanford Medicine / Dr. Huberman & Dr. Spiegel",
-    "clinicalCitation": "Cell Reports Medicine (2023) • Essai contrôlé randomisé sur la régulation autonome rapide",
-    "triggerBehavior": "Déverrouillage compulsif réflexe (< 5 min)",
-    "biologicalMechanism": "Apnée de l'écran & hyper-activation de l'amygdale",
-    "targetAnatomy": "Nerf Vague & Alvéoles pulmonaires",
-    "immediateBenefit": "Chute du rythme cardiaque et baisse du cortisol en 30s",
+    "scientificSource": "Balban et al. · Cell Reports Medicine · 2023",
+    "clinicalCitation": "Brief structured respiration practices enhance mood and reduce physiological arousal (essai randomisé) · pubmed.ncbi.nlm.nih.gov/36630953",
+    "triggerBehavior": "Déverrouillage réflexe du téléphone (moins de 5 min après le précédent)",
+    "biologicalMechanism": "Deux inspirations puis une longue expiration, répétées : la respiration ralentit",
+    "targetAnatomy": "Respiration",
+    "immediateBenefit": "Un moment de calme ; pratiqué 5 minutes par jour pendant un mois, il a amélioré l'humeur dans l'étude citée",
     "xpReward": 15,
     "steps": [
       {
@@ -62,12 +62,12 @@
       "evening"
     ],
     "durationSeconds": 30,
-    "scientificSource": "Frontiers in Human Neuroscience (2018)",
-    "clinicalCitation": "Frontiers in Human Neuroscience • Vagal stimulation via prolonged exhalation ratio",
-    "triggerBehavior": "Tachycardie ou stress perçu après message d'urgence",
-    "biologicalMechanism": "Inhibition parasympathique et hausse abrupte de noradrénaline",
-    "targetAnatomy": "Barorécepteurs Aortiques & Nœud Sinusal",
-    "immediateBenefit": "Ralentissement mécanique de 8 à 12 bpm en 30 secondes",
+    "scientificSource": "Zaccaro et al. · Frontiers in Human Neuroscience · 2018",
+    "clinicalCitation": "How breath-control can change your life: a systematic review on psycho-physiological correlates of slow breathing · pubmed.ncbi.nlm.nih.gov/30245619",
+    "triggerBehavior": "Stress ressenti après un message urgent",
+    "biologicalMechanism": "Une expiration deux fois plus longue que l'inspiration ralentit le rythme du souffle",
+    "targetAnatomy": "Respiration",
+    "immediateBenefit": "Le souffle ralentit, l'attention revient au corps",
     "xpReward": 15,
     "steps": [
       {
@@ -108,12 +108,12 @@
       "afternoon"
     ],
     "durationSeconds": 32,
-    "scientificSource": "Navy SEALs & Dr. Mark Divine",
-    "clinicalCitation": "Applied Psychophysiology & Biofeedback (2019) • Heart rate variability box breathing",
-    "triggerBehavior": "Confusion cognitive ou dispersion mentale multitâche",
-    "biologicalMechanism": "Sur-activation du réseau du mode par défaut (DMN)",
-    "targetAnatomy": "Cortex Préfrontal & Système Nerveux Autonome",
-    "immediateBenefit": "Restauration du focus exécutif et baisse de l'anxiété",
+    "scientificSource": "",
+    "clinicalCitation": "",
+    "triggerBehavior": "Dispersion entre plusieurs tâches",
+    "biologicalMechanism": "Un rythme fixe de 4 temps occupe l'attention",
+    "targetAnatomy": "Respiration",
+    "immediateBenefit": "Un point d'appui simple pour se recentrer",
     "xpReward": 20,
     "steps": [
       {
@@ -169,12 +169,12 @@
       "afternoon"
     ],
     "durationSeconds": 45,
-    "scientificSource": "Int. Journal of Psychophysiology (2014)",
-    "clinicalCitation": "0.1 Hz breathing resonant frequency and autonomic balance",
-    "triggerBehavior": "Sensation de dispersion ou de précipitation",
-    "biologicalMechanism": "Arythmie respiratoire et perte de variabilité cardiaque",
-    "targetAnatomy": "Système Nerveux Sympathique & Parasympathique",
-    "immediateBenefit": "Pic de synchronisation cardio-respiratoire et calme stable",
+    "scientificSource": "Lin et al. · International Journal of Psychophysiology · 2014",
+    "clinicalCitation": "Breathing at a rate of 5.5 breaths per minute with equal inhalation-to-exhalation ratio increases heart rate variability · pubmed.ncbi.nlm.nih.gov/24380741",
+    "triggerBehavior": "Sensation de précipitation",
+    "biologicalMechanism": "Environ six souffles par minute, inspiration et expiration égales",
+    "targetAnatomy": "Respiration et rythme cardiaque",
+    "immediateBenefit": "Un rythme régulier ; dans l'étude citée, il augmente la variabilité cardiaque pendant l'exercice",
     "xpReward": 20,
     "steps": [
       {
@@ -230,12 +230,12 @@
       "evening"
     ],
     "durationSeconds": 30,
-    "scientificSource": "Dr. Anna Lembke / Stanford Addiction Medicine",
-    "clinicalCitation": "Dopamine Nation (2021) • Restauration de l'homéostasie dopaminergique",
-    "triggerBehavior": "Zapping compulsif entre applications sociales",
-    "biologicalMechanism": "Saturation des récepteurs D2 et déficit de tolérance au calme",
-    "targetAnatomy": "Cortex Préfrontal Dorsolatéral & Circuit de la Récompense",
-    "immediateBenefit": "Restauration du contrôle inhibiteur et de la clarté exécutive",
+    "scientificSource": "",
+    "clinicalCitation": "",
+    "triggerBehavior": "Passage d'une app sociale à l'autre",
+    "biologicalMechanism": "Une pause courte remplace le geste automatique d'ouvrir une app",
+    "targetAnatomy": "Attention",
+    "immediateBenefit": "Le temps de choisir au lieu de scroller par réflexe",
     "xpReward": 25,
     "steps": [
       {
@@ -261,12 +261,12 @@
       "afternoon"
     ],
     "durationSeconds": 30,
-    "scientificSource": "Dr. Kenneth K. Hansraj, MD / Chief of Spine Surgery",
-    "clinicalCitation": "Surgical Technology International (2014) • Biomécanique de la colonne cervicale",
-    "triggerBehavior": "Posture smartphone tête fléchie à 45-60° (Text-Neck)",
-    "biologicalMechanism": "Écrasement discal C5-C7 et cisaillement des racines nerveuses",
-    "targetAnatomy": "Rachis Cervical & Trapèze Supérieur",
-    "immediateBenefit": "Décompression articulaire immédiate et ouverture posturale",
+    "scientificSource": "Revue systématique · South African Journal of Physiotherapy · 2017",
+    "clinicalCitation": "Effectiveness of exercise in office workers with neck pain: a systematic review and meta-analysis · ncbi.nlm.nih.gov/pmc/articles/PMC6093121",
+    "triggerBehavior": "Téléphone tenu tête penchée",
+    "biologicalMechanism": "Tête penchée longtemps : la nuque travaille plus",
+    "targetAnatomy": "Nuque et haut du dos",
+    "immediateBenefit": "Une nuque moins tendue ; dans la revue citée, le renforcement réduit la douleur de nuque des employés de bureau",
     "xpReward": 15,
     "steps": [
       {
@@ -291,12 +291,12 @@
       "afternoon"
     ],
     "durationSeconds": 30,
-    "scientificSource": "Journal of Orthopaedic & Sports Physical Therapy (2017)",
-    "clinicalCitation": "Neural mobilization and sciatic nerve gliding in sedentary workers",
-    "triggerBehavior": "Jambes croisées ou affaissement dans le siège > 45 min",
-    "biologicalMechanism": "Pincement du nerf sciatique sous le muscle piriforme hypertonique",
-    "targetAnatomy": "Nerf Sciatique & Muscle Piriforme",
-    "immediateBenefit": "Libération des compressions nerveuses et fin des engourdissements",
+    "scientificSource": "",
+    "clinicalCitation": "",
+    "triggerBehavior": "Jambes croisées ou affaissé dans le siège depuis plus de 45 min",
+    "biologicalMechanism": "Longtemps assis, l'arrière des jambes et le bas du dos se raidissent",
+    "targetAnatomy": "Bas du dos et arrière des jambes",
+    "immediateBenefit": "Les jambes et le bas du dos se détendent",
     "xpReward": 20,
     "steps": [
       {
@@ -322,12 +322,12 @@
       "afternoon"
     ],
     "durationSeconds": 25,
-    "scientificSource": "European Spine Journal (2018)",
-    "clinicalCitation": "Thoracic extension and vital lung capacity restoration in sitting postures",
-    "triggerBehavior": "Épaules enroulées vers l'avant et dos courbé sur clavier",
-    "biologicalMechanism": "Cyphose dorsale adaptative et fermeture de la cage thoracique",
-    "targetAnatomy": "Rachis Dorsal (T1-T12) & Petit Pectoral",
-    "immediateBenefit": "Gain instantané de 15% de capacité respiratoire et redressement",
+    "scientificSource": "",
+    "clinicalCitation": "",
+    "triggerBehavior": "Épaules enroulées vers l'avant",
+    "biologicalMechanism": "Penché sur le clavier, le dos s'arrondit et la poitrine se ferme",
+    "targetAnatomy": "Haut du dos et poitrine",
+    "immediateBenefit": "Le dos se redresse, la poitrine s'ouvre",
     "xpReward": 15,
     "steps": [
       {
@@ -354,12 +354,12 @@
       "evening"
     ],
     "durationSeconds": 20,
-    "scientificSource": "Journal of Oral Rehabilitation (2019)",
-    "clinicalCitation": "Screen stress and involuntary masseter clenching reduction",
-    "triggerBehavior": "Mâchoires serrées inconsciemment lors de la lecture d'emails",
-    "biologicalMechanism": "Hyper-contraction du muscle masséter liée au réflexe de combat",
-    "targetAnatomy": "Articulation Temporo-Mandibulaire (ATM) & Masséter",
-    "immediateBenefit": "Décharge de la pression crânienne et prévention des céphalées",
+    "scientificSource": "",
+    "clinicalCitation": "",
+    "triggerBehavior": "Mâchoire serrée en lisant ses e-mails",
+    "biologicalMechanism": "Devant un écran, on serre parfois la mâchoire sans s'en rendre compte",
+    "targetAnatomy": "Mâchoire",
+    "immediateBenefit": "La mâchoire se relâche",
     "xpReward": 10,
     "steps": [
       {
@@ -385,12 +385,12 @@
       "evening"
     ],
     "durationSeconds": 30,
-    "scientificSource": "Cephalalgia / Int. Headache Society (2019)",
-    "clinicalCitation": "Suboccipital trigger points and cervicogenic headache relief",
-    "triggerBehavior": "Douleur partant de la nuque irradiant vers le front",
-    "biologicalMechanism": "Compression du nerf d'Arnold par les muscles sous-occipitaux contractés",
-    "targetAnatomy": "Nerf d'Arnold (C2) & Muscles Sous-Occipitaux",
-    "immediateBenefit": "Levée immédiate de la névralgie et décompression de la base crânienne",
+    "scientificSource": "",
+    "clinicalCitation": "",
+    "triggerBehavior": "Tension qui part de la nuque",
+    "biologicalMechanism": "Les muscles à la base du crâne se tendent quand la tête avance",
+    "targetAnatomy": "Base du crâne et nuque",
+    "immediateBenefit": "Une nuque plus détendue",
     "xpReward": 20,
     "steps": [
       {
@@ -415,12 +415,12 @@
       "morning"
     ],
     "durationSeconds": 35,
-    "scientificSource": "Dr. Robert Schleip / Ulm University Fascia Project",
-    "clinicalCitation": "Journal of Bodywork & Movement Therapies (2012) • Dynamique des fascias",
-    "triggerBehavior": "Prise en main du smartphone au lit dès le réveil",
-    "biologicalMechanism": "Stase liquidienne nocturne et court-circuit du cortisol d'éveil",
-    "targetAnatomy": "Fascia Thoraco-Lombaire & Propriocepteurs",
-    "immediateBenefit": "Activation proprioceptive globale et réveil corporel dynamique",
+    "scientificSource": "",
+    "clinicalCitation": "",
+    "triggerBehavior": "Téléphone pris en main au lit dès le réveil",
+    "biologicalMechanism": "Après la nuit, le corps est raide",
+    "targetAnatomy": "Épaules et dos",
+    "immediateBenefit": "Un réveil en douceur, avant l'écran",
     "xpReward": 20,
     "steps": [
       {
@@ -446,12 +446,12 @@
       "afternoon"
     ],
     "durationSeconds": 20,
-    "scientificSource": "American Academy of Ophthalmology (AAO)",
-    "clinicalCitation": "Optometry & Vision Science (2018) • Prévention du Computer Vision Syndrome",
-    "triggerBehavior": "Scroll continu prolongé (> 45 min sans cligner)",
-    "biologicalMechanism": "Spasme d'accommodation du muscle ciliaire & tension occipitale",
-    "targetAnatomy": "Muscles Ciliaires Oculaires & Cortex Visuel",
-    "immediateBenefit": "Relaxation de l'accommodation oculaire et apaisement cérébral",
+    "scientificSource": "Talens-Estarelles et al. · Contact Lens & Anterior Eye · 2023",
+    "clinicalCitation": "The effects of breaks on digital eye strain, dry eye and binocular vision: testing the 20-20-20 rule · pubmed.ncbi.nlm.nih.gov/35963776",
+    "triggerBehavior": "Lecture sur écran prolongée (plus de 45 min)",
+    "biologicalMechanism": "De près, les yeux font la mise au point en continu",
+    "targetAnatomy": "Yeux",
+    "immediateBenefit": "Les yeux se reposent de la mise au point de près",
     "xpReward": 10,
     "steps": [
       {
@@ -471,12 +471,12 @@
       "evening"
     ],
     "durationSeconds": 35,
-    "scientificSource": "Dr. Steven Lockley / Harvard Medical School",
-    "clinicalCitation": "J. Clin. Endocrinol. Metab. (2003) • Désensibilisation mélanopsine",
-    "triggerBehavior": "Utilisation nocturne d'écran (> 22h30)",
-    "biologicalMechanism": "Suppression de la sécrétion de mélatonine par la lumière bleue",
-    "targetAnatomy": "Cellules Ganglionnaires Rétiniennes & Épiphyse",
-    "immediateBenefit": "Transition vers les ondes Alpha/Thêta et préparation au sommeil",
+    "scientificSource": "",
+    "clinicalCitation": "",
+    "triggerBehavior": "Écran utilisé tard le soir",
+    "biologicalMechanism": "Le noir repose les yeux avant de dormir",
+    "targetAnatomy": "Yeux",
+    "immediateBenefit": "Un moment de calme avant le coucher",
     "xpReward": 20,
     "steps": [
       {
@@ -502,12 +502,12 @@
       "afternoon"
     ],
     "durationSeconds": 20,
-    "scientificSource": "Investigative Ophthalmology & Visual Science (2018)",
-    "clinicalCitation": "Blink rate reduction during digital display use and dry eye prevention",
-    "triggerBehavior": "Yeux secs ou picotements après lecture prolongée",
-    "biologicalMechanism": "Chute de 66% du taux de clignement spontané face à un écran",
-    "targetAnatomy": "Glandes de Meibomius & Film Lacrymal",
-    "immediateBenefit": "Réhydratation immédiate de la cornée et netteté visuelle restaurée",
+    "scientificSource": "Nosch et al. · Optometry and Vision Science · 2015",
+    "clinicalCitation": "Blink animation software to improve blinking and dry eye symptoms · pubmed.ncbi.nlm.nih.gov/26164310",
+    "triggerBehavior": "Yeux secs ou qui piquent après une longue lecture",
+    "biologicalMechanism": "Face à un écran, on cligne moins souvent",
+    "targetAnatomy": "Yeux et paupières",
+    "immediateBenefit": "Des yeux moins secs",
     "xpReward": 10,
     "steps": [
       {
@@ -533,12 +533,12 @@
       "afternoon"
     ],
     "durationSeconds": 25,
-    "scientificSource": "British Journal of Ophthalmology (2019)",
-    "clinicalCitation": "Smooth pursuit vs saccadic fatigue in digital device interaction",
-    "triggerBehavior": "Micro-saccades frénétiques lors du balayage de flux sociaux",
-    "biologicalMechanism": "Fatigue des muscles droits et obliques oculaires par micro-saccades",
-    "targetAnatomy": "Muscles Oculomoteurs Extrinsèques",
-    "immediateBenefit": "Rétablissement de la coordination motrice visuelle et détente des tempes",
+    "scientificSource": "",
+    "clinicalCitation": "",
+    "triggerBehavior": "Balayage rapide d'un flux social",
+    "biologicalMechanism": "Sur un flux, les yeux sautent d'un point à l'autre",
+    "targetAnatomy": "Yeux",
+    "immediateBenefit": "Un mouvement lent et régulier pour les yeux",
     "xpReward": 15,
     "steps": [
       {
@@ -564,12 +564,12 @@
       "afternoon"
     ],
     "durationSeconds": 30,
-    "scientificSource": "Dr. Marc Hamilton / University of Houston",
-    "clinicalCitation": "iScience (Cell Press, 2022) • Un métabolisme oxydatif puissant via le soléaire",
-    "triggerBehavior": "Position assise statique prolongée (> 60 min)",
-    "biologicalMechanism": "Effondrement de la clairance du glucose et de la LPL par immobilité",
-    "targetAnatomy": "Muscle Soléaire (Mollet profond)",
-    "immediateBenefit": "Augmentation de la dépense énergétique oxydative sans fatigue",
+    "scientificSource": "Hamilton et al. · iScience · 2022",
+    "clinicalCitation": "A potent physiological method to magnify and sustain soleus oxidative metabolism improves glucose and lipid regulation · ncbi.nlm.nih.gov/pmc/articles/PMC9404652",
+    "triggerBehavior": "Assis sans bouger depuis plus d'une heure",
+    "biologicalMechanism": "Le muscle profond du mollet travaille même assis",
+    "targetAnatomy": "Mollets",
+    "immediateBenefit": "Un peu de mouvement sans se lever ; l'étude citée mesure un meilleur contrôle du glucose",
     "xpReward": 15,
     "steps": [
       {
@@ -594,12 +594,12 @@
       "afternoon"
     ],
     "durationSeconds": 25,
-    "scientificSource": "World Journal of Gastroenterology (2019)",
-    "clinicalCitation": "Axial rotation and visceral motility in postprandial sedentary workers",
-    "triggerBehavior": "Somnolence post-déjeuner ou lourdeur abdominale",
-    "biologicalMechanism": "Ralentissement du péristaltisme induit par la compression viscérale",
-    "targetAnatomy": "Côlon & Nerf Vague Digestif",
-    "immediateBenefit": "Stimulation mécanique du transit et dissipation de la somnolence",
+    "scientificSource": "",
+    "clinicalCitation": "",
+    "triggerBehavior": "Somnolence après le déjeuner",
+    "biologicalMechanism": "Après un repas, assis, on reste immobile",
+    "targetAnatomy": "Taille et dos",
+    "immediateBenefit": "Une pause de mouvement doux après le repas",
     "xpReward": 15,
     "steps": [
       {
@@ -625,12 +625,12 @@
       "evening"
     ],
     "durationSeconds": 30,
-    "scientificSource": "The Lancet / Vascular Health (2017)",
-    "clinicalCitation": "Sedentary venous stasis mitigation via active ankle dorsiflexion",
-    "triggerBehavior": "Sensation de jambes lourdes après 3h de bureau",
-    "biologicalMechanism": "Stase veineuse et accumulation de liquide interstitiel par gravité",
-    "targetAnatomy": "Valvules Veineuses Fémorales & Ganglions Inguinaux",
-    "immediateBenefit": "Relance du retour lymphatique et décongestion vasculaire",
+    "scientificSource": "",
+    "clinicalCitation": "",
+    "triggerBehavior": "Jambes lourdes après une longue journée de bureau",
+    "biologicalMechanism": "Assis toute la journée, les jambes bougent peu",
+    "targetAnatomy": "Jambes et chevilles",
+    "immediateBenefit": "Les jambes bougent, la sensation de lourdeur s'allège",
     "xpReward": 15,
     "steps": [
       {
@@ -656,12 +656,12 @@
       "afternoon"
     ],
     "durationSeconds": 20,
-    "scientificSource": "Neuroscience & Biobehavioral Reviews (2014)",
-    "clinicalCitation": "Brain cooling hypothesis of yawning and respiratory resets",
-    "triggerBehavior": "Sensation d'oppression thoracique ou micro-apnées de travail",
-    "biologicalMechanism": "Accumulation de dioxyde de carbone dans les bases pulmonaires",
-    "targetAnatomy": "Trompes d'Eustache, Diaphragme & Tronc Cérébral",
-    "immediateBenefit": "Égalisation des pressions, oxygénation brutale et réveil cérébral",
+    "scientificSource": "",
+    "clinicalCitation": "",
+    "triggerBehavior": "Sensation d'oppression en fin de tâche",
+    "biologicalMechanism": "Un vrai bâillement étire la mâchoire et la poitrine",
+    "targetAnatomy": "Mâchoire et poitrine",
+    "immediateBenefit": "Une courte pause qui détend",
     "xpReward": 10,
     "steps": [
       {
@@ -687,12 +687,12 @@
       "afternoon"
     ],
     "durationSeconds": 30,
-    "scientificSource": "American Academy of Ophthalmology / Essais cliniques CVS",
-    "clinicalCitation": "Optometry and Vision Science (2022) • Blink re-education impact on tear film integrity",
-    "triggerBehavior": "Yeux qui piquent, vision trouble de loin après 90 min d'écran",
-    "biologicalMechanism": "Spasme accommodatif du muscle ciliaire & chute du taux de clignement de 65%",
-    "targetAnatomy": "Muscle Ciliaire & Glandes de Meibomius",
-    "immediateBenefit": "Rétablissement instantané de la netteté visuelle et soulagement de la brûlure oculaire",
+    "scientificSource": "Talens-Estarelles et al. · Contact Lens & Anterior Eye · 2023",
+    "clinicalCitation": "The effects of breaks on digital eye strain, dry eye and binocular vision: testing the 20-20-20 rule · pubmed.ncbi.nlm.nih.gov/35963776",
+    "triggerBehavior": "Yeux qui piquent après 90 min d'écran",
+    "biologicalMechanism": "De près, les yeux font la mise au point en continu et clignent moins",
+    "targetAnatomy": "Yeux et paupières",
+    "immediateBenefit": "Les yeux se reposent et clignent de nouveau",
     "xpReward": 20,
     "steps": [
       {
@@ -722,12 +722,12 @@
       "evening"
     ],
     "durationSeconds": 45,
-    "scientificSource": "Harvard Medical School / Division of Sleep Medicine",
-    "clinicalCitation": "Journal of Pineal Research (2023) • Micro-respiratory pauses impact on nighttime melatonin curve",
-    "triggerBehavior": "Doomscrolling au lit, incapacité à éteindre le téléphone à 23h",
-    "biologicalMechanism": "Lumière bleue rétinienne inhibant la mélatonine & sur-stimulation dopaminergique pré-frontale",
-    "targetAnatomy": "Glande Pinéale & Système Nerveux Parasympathique",
-    "immediateBenefit": "Baisse de la vigilance cérébrale et bascule vers les ondes alpha apaisantes",
+    "scientificSource": "",
+    "clinicalCitation": "",
+    "triggerBehavior": "Scroll au lit, difficile de poser le téléphone",
+    "biologicalMechanism": "Une respiration lente aide à décrocher de l'écran avant de dormir",
+    "targetAnatomy": "Respiration",
+    "immediateBenefit": "Un sas calme entre l'écran et le sommeil",
     "xpReward": 25,
     "steps": [
       {
@@ -758,12 +758,12 @@
       "afternoon"
     ],
     "durationSeconds": 30,
-    "scientificSource": "Surgical Technology International / Dr. Kenneth Hansraj",
-    "clinicalCitation": "Hansraj KK (2014) • Assessment of Stresses in the Cervical Spine Caused by Head Posture",
-    "triggerBehavior": "Tête penchée en avant depuis plus de 45 minutes sur l'écran",
-    "biologicalMechanism": "Bras de levier de 60° multipliant le poids effectif de la tête de 5 kg à 27 kg sur le rachis cervical",
-    "targetAnatomy": "Rachis Cervical (C5-C7), Trapèzes & Scalènes",
-    "immediateBenefit": "Décompression immédiate des disques cervicaux et réouverture de la cage thoracique",
+    "scientificSource": "Hansraj · Surgical Technology International · 2014",
+    "clinicalCitation": "Assessment of stresses in the cervical spine caused by posture and position of the head (modèle des charges) · pubmed.ncbi.nlm.nih.gov/25393825",
+    "triggerBehavior": "Tête penchée vers l'écran depuis plus de 45 minutes",
+    "biologicalMechanism": "Plus la tête avance, plus la nuque porte de charge : l'étude citée l'estime selon l'angle de la tête",
+    "targetAnatomy": "Nuque et épaules",
+    "immediateBenefit": "La tête revient au-dessus des épaules, la nuque se détend",
     "xpReward": 20,
     "steps": [
       {
@@ -793,12 +793,12 @@
       "morning"
     ],
     "durationSeconds": 30,
-    "scientificSource": "Salk Institute for Biological Studies / Chronobiology Lab",
-    "clinicalCitation": "Cell (2021) • Circadian rhythm entrainment via early photonic input",
-    "triggerBehavior": "Premier réflexe au réveil : attraper le téléphone dans son lit",
-    "biologicalMechanism": "Perturbation du pic naturel de cortisol et submersion sensorielle avant l'éveil cortical",
-    "targetAnatomy": "Noyaux Suprachiasmatiques (NSC) & Corticosurrénale",
-    "immediateBenefit": "Activation saine de l'énergie matinale sans sensation de brouillard mental",
+    "scientificSource": "",
+    "clinicalCitation": "",
+    "triggerBehavior": "Premier réflexe au réveil : attraper le téléphone",
+    "biologicalMechanism": "Commencer la journée par la lumière du jour plutôt que par l'écran",
+    "targetAnatomy": "Respiration et attention",
+    "immediateBenefit": "Un début de journée sans notifications",
     "xpReward": 20,
     "steps": [
       {
@@ -829,12 +829,12 @@
       "afternoon"
     ],
     "durationSeconds": 30,
-    "scientificSource": "Stanford Behavioral Design Lab / Dr. BJ Fogg",
-    "clinicalCitation": "Behaviour & Information Technology (2024) • Somatic micro-interventions against digital procrastination",
-    "triggerBehavior": "Attraper son téléphone pour éviter d'ouvrir un dossier complexe",
-    "biologicalMechanism": "Évitement anxieux de l'effort cognitif compensé par la dopamine facile des flux",
-    "targetAnatomy": "Cortex Préfrontal & Système Limbique",
-    "immediateBenefit": "Clarté décisionnelle retrouvée pour démarrer sans friction la tâche clé",
+    "scientificSource": "",
+    "clinicalCitation": "",
+    "triggerBehavior": "Prendre son téléphone pour éviter d'ouvrir un dossier difficile",
+    "biologicalMechanism": "Une minute d'action physique avant de s'attaquer à une tâche",
+    "targetAnatomy": "Attention",
+    "immediateBenefit": "Plus facile de commencer la tâche",
     "xpReward": 15,
     "steps": [
       {

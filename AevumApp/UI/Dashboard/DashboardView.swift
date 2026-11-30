@@ -162,7 +162,7 @@ public struct DashboardView: View {
                         Text(proto.title)
                             .font(.system(size: 14, weight: .bold, design: .rounded))
                             .foregroundColor(.white)
-                        Text("\(proto.durationSeconds)s • \(proto.scientificSource)")
+                        Text(proto.scientificSource.isEmpty ? "\(proto.durationSeconds)s" : "\(proto.durationSeconds)s • \(proto.scientificSource)")
                             .font(.system(size: 11, weight: .regular, design: .rounded))
                             .foregroundColor(AevumTheme.textMuted)
                     }

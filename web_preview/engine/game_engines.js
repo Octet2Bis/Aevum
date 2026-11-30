@@ -30,7 +30,7 @@ function launchHappening(happeningOrMode = 'chalkboard') {
   } else {
     happening = happeningOrMode;
   }
-  happening = happening || { id: 'HAP-01', title: 'Le Tableau Noir', type: 'rapidTapping', duration: 6, anatomy: 'Cortex & Motricité', benefit: "Rupture de l'hypnose passive", punchline: "Pardonné. Tu as prouvé que tes doigts savent encore faire autre chose que scroller." };
+  happening = happening || { id: 'HAP-01', title: 'Le Tableau Noir', type: 'rapidTapping', duration: 6, anatomy: 'Mains et attention', benefit: "Sortir du scroll en pilote automatique", punchline: "Pardonné. Tu as prouvé que tes doigts savent encore faire autre chose que scroller." };
 
   const mode = typeof happeningOrMode === 'string' && HAPPENING_MODES[happeningOrMode] ? happeningOrMode : modeForHappening(happening);
   window.state.activeHappening = happening;

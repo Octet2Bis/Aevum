@@ -1,12 +1,11 @@
 # Documentation
 
-Research notes behind Aevum's content, written in French while the product was designed.
+Research notes behind Aevum's content, in French.
 
 | File | What it holds |
 |---|---|
-| [`longevity_protocols_compendium.md`](longevity_protocols_compendium.md) | The longevity protocols behind the challenges: duration and intended effect |
-| [`aevum_50_mini_happenings_compendium.md`](aevum_50_mini_happenings_compendium.md) | The 50 mini-games and the everyday strain each one targets |
+| [`SOURCES.md`](SOURCES.md) | The peer-reviewed studies the pauses cite, what each one measured, and its PubMed link |
 | [`apple_screentime_api_spec.md`](apple_screentime_api_spec.md) | How the app uses the Screen Time API (FamilyControls, shields, device activity) |
 | [`AEVUM_VERIFIED_VOC_REDDIT.md`](AEVUM_VERIFIED_VOC_REDDIT.md) | Voice of customer: public r/nosurf posts grouped by theme (titles and links only) |
 
-These are design notes, not medical advice: each effect is described as intended.
+Aevum cites only peer-reviewed studies, each with its link; a pause without one cites none. Not medical advice.

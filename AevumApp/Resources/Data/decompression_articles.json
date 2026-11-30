@@ -2,9 +2,9 @@
   "version": "1.0.0",
   "name": "Aevum Decompression Articles",
   "video": {
-    "title": "La boucle de dopamine et la fatigue attentionnelle",
+    "title": "Le scroll continu et la fatigue de l'attention",
     "durationSeconds": 45,
-    "source": "Stanford Neuroscience Lab",
+    "source": "Aevum",
     "prompt": "Cette vidéo touche à sa fin. Découvre l'article pour aller plus loin."
   },
   "article": {
@@ -13,15 +13,15 @@
     "sections": [
       {
         "heading": "Le piège de la récompense intermittente",
-        "body": "Le défilement continu sur les plateformes vidéo exploite le mécanisme de récompense variable. Chaque balayage est un tirage de machine à sous neurologique qui sature vos récepteurs de dopamine sans jamais apporter de satiété cognitive."
+        "body": "Le défilement continu fonctionne comme une récompense variable : on ne sait jamais si la vidéo suivante sera la bonne, alors on continue. Le flux ne s'arrête pas de lui-même."
       },
       {
         "heading": "Rupture de transe et lecture lente",
-        "body": "Pour désamorcer cette hypnose, l'interruption mécanique de la vidéo et la transition vers un texte statique forcent le cerveau à ralentir. En passant de 120 images par minute à une lecture linéaire, le tonus vagal remonte et l'agitation mentale s'estompe."
+        "body": "Couper la vidéo et passer à un texte fixe change de rythme : on lit à sa vitesse, on peut s'arrêter, on reprend la main."
       },
       {
         "heading": "Le protocole de reconquête",
-        "body": "Conservez cette lecture pendant au moins 3 minutes avant de poser votre écran. Ce sas neutre protège votre architecture circadienne et rétablit votre capacité de concentration pour le reste de la journée."
+        "body": "Prenez trois minutes de lecture avant de poser l'écran : un sas calme entre le flux et la suite de la journée."
       }
     ]
   }

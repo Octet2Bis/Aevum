@@ -71,6 +71,12 @@ function renderProtocolList() {
   });
 }
 
+/** Famille et durée ; l'étude publiée qui appuie la pause, quand elle existe. */
+function protocolMeta(proto) {
+  const base = `${FAMILY_LABELS[proto.category] || 'Pause'} · ${proto.durationSeconds} s`;
+  return proto.scientificSource ? `${base} · Étude : ${proto.scientificSource}` : base;
+}
+
 function launchProtocol(proto) {
   window.state.activeProtocol = proto;
   if (proto.category === 'nervousSystem') startBreathingPlayer(proto);
@@ -85,13 +91,13 @@ function launchProtocolById(id) {
       id: id,
       category: isBreath ? 'nervousSystem' : 'postureMobility',
       title: isBreath ? 'Soupir Physiologique' : 'Décompression C1-C7 (Text Neck)',
-      scientificSource: isBreath ? 'Stanford Medicine' : 'Dr. Hansraj (2014)',
-      targetAnatomy: isBreath ? 'Nerf Vague' : 'Rachis Cervical',
+      scientificSource: isBreath ? 'Balban et al. · Cell Reports Medicine · 2023' : 'Hansraj · Surgical Technology International · 2014',
+      targetAnatomy: isBreath ? 'Respiration' : 'Nuque',
       durationSeconds: isBreath ? 26 : 45,
       steps: isBreath ? [
         { phase: 'Double Inspiration', duration: 4, text: 'Inspirez à fond par le nez, puis reprenez de l’air.' },
         { phase: 'Expiration Lente', duration: 8, text: 'Expirez lentement par la bouche.' },
-        { phase: 'Récupération', duration: 14, text: 'Apaisement parasympathique immédiat.' }
+        { phase: 'Récupération', duration: 14, text: 'Respirez normalement, sans forcer.' }
       ] : [
         { phase: 'Traction Axiale', duration: 15, text: 'Grandissez-vous vers le ciel.' },
         { phase: 'Ouverture Scapulaire', duration: 15, text: 'Resserrez les omoplates.' },
@@ -107,7 +113,7 @@ function startBreathingPlayer(proto) {
   const title = document.getElementById('player-breath-title');
   const source = document.getElementById('player-breath-source');
   if (title) title.textContent = proto.title;
-  if (source) source.textContent = `${FAMILY_LABELS[proto.category] || 'Pause'} · ${proto.durationSeconds} s`;
+  if (source) source.textContent = protocolMeta(proto);
 
   let stepIdx = 0;
   const steps = proto.steps || [{ phase: "Respiration", duration: proto.durationSeconds, text: "Respirez calmement." }];
@@ -147,7 +153,7 @@ function startMobilityPlayer(proto) {
   const source = document.getElementById('player-mob-source');
   const numEl = document.getElementById('mob-time-num');
   if (title) title.textContent = proto.title;
-  if (source) source.textContent = `${FAMILY_LABELS[proto.category] || 'Pause'} · ${proto.durationSeconds} s`;
+  if (source) source.textContent = protocolMeta(proto);
 
   let remaining = proto.durationSeconds;
   if (numEl) numEl.textContent = `00:${String(remaining).padStart(2, '0')}`;

@@ -1,7 +1,7 @@
 # PRD (Porte 1) : Aevum iOS
 
 ## 1. Cas d'Usage Principaux
-1. **Diagnostic Initial d'Âge Biologique :** Questionnaire anamnestique en 3 étapes calculant l'écart d'âge biologique et recommandant un protocole prioritaire.
+1. **Diagnostic initial :** questionnaire en 3 étapes qui donne un « âge d'écran » ludique (pas une mesure médicale) et recommande une première pause.
 2. **Dashboard Circadien & Agave Vivante :** Visualisation de la vitalité quotidienne matérialisée par l'Agave Aevum, nourrie par les micro-actions.
 3. **Sas de Décompression & Interception :** Déclenchement automatique d'une pause active de 45 secondes lors du dépassement de seuil d'application verrouillée.
 4. **Catalogue des 24 pauses actives :** Respiration carrée, motricité oculaire 20-20-20, décompression spinale, micro-défis cognitifs.

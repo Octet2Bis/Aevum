@@ -14,7 +14,9 @@ When a locked app crosses its daily threshold, Aevum does not just block it: it 
 >
 > **What runs:** the web simulator and the SwiftUI app with its 3 Screen Time extensions.
 >
-> Wellness app, not a medical device: the protocols and the "screen age" score are illustrative, not medical advice.
+> **Sources you can open:** when a pause cites a study, it is a peer-reviewed one with its PubMed link ([`Documentation/SOURCES.md`](Documentation/SOURCES.md)); a pause without one cites none.
+>
+> Wellness app, not a medical device: the "screen age" score is playful, not medical advice.
 
 ## What it does
 
@@ -31,7 +33,7 @@ The product decisions come from users, not from a feature list:
 
 | Step | In this repo |
 |---|---|
-| Voice of customer | 13 r/nosurf threads sorted into 3 pain themes (the void left by a blocker, overstimulation and FOMO, the morning scroll), each mapped to a pause ([`Documentation/AEVUM_VERIFIED_VOC_REDDIT.md`](Documentation/AEVUM_VERIFIED_VOC_REDDIT.md)) |
+| Voice of customer | 11 r/nosurf threads sorted into 3 pain themes (the void left by a blocker, overstimulation and FOMO, the morning scroll), each mapped to a pause ([`Documentation/AEVUM_VERIFIED_VOC_REDDIT.md`](Documentation/AEVUM_VERIFIED_VOC_REDDIT.md)) |
 | Positioning | Blocking alone leaves a void; Aevum fills it with a 30-second physical action, then gives the app back. "Positive friction" instead of a wall |
 | Activation | The diagnostic ends on a first pause, so the first session delivers the value |
 | Retention | Daily streak, milestones at 3, 7, 14, 30 days, an agave that grows with each pause, a vault of phrases earned in mini-games |
@@ -47,7 +49,7 @@ Four gates, each a file in this repo, before any line of UI:
 3. [`DESIGN_CONTRACT.md`](DESIGN_CONTRACT.md): visual identity of the iOS app: palette, 8 px grid, radii. The web demo uses the Naïf identity from the design planches (cream paper, felt-pen outlines, five bright colours).
 4. Build: SwiftUI app + vanilla JS simulator sharing the **same JSON catalogues**. No catalogue is inlined in code.
 
-Research behind the content lives in [`Documentation/`](Documentation/): protocol compendium, Screen Time API notes, and voice of customer from r/nosurf (titles and links only). Notes are in French; [`Documentation/README.md`](Documentation/README.md) is the English index.
+Research behind the content lives in [`Documentation/`](Documentation/): the studies the pauses cite ([`SOURCES.md`](Documentation/SOURCES.md)), Screen Time API notes, and voice of customer from r/nosurf (titles and links only). Notes are in French; [`Documentation/README.md`](Documentation/README.md) is the English index.
 
 ## Privacy
 

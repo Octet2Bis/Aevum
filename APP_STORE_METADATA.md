@@ -8,7 +8,7 @@ Ce document fournit l'ensemble des métadonnées prêtes à être copiées-coll�
 
 | Champ | Contrainte Apple | Contenu Optimisé ASO | Nombre de Caractères |
 | :--- | :--- | :--- | :---: |
-| **Nom de l'App (Title)** | Max 30 caractères | `Aevum: Screen Time & Longevity` | **30 / 30** |
+| **Nom de l'App (Title)** | Max 30 caractères | `Aevum: Pauses & Screen Time` | **27 / 30** |
 | **Sous-titre (Subtitle)** | Max 30 caractères | `Friction Positive & Vitalité` | **29 / 30** |
 | **Catégorie Principale** | Standard Apple | **Santé & Forme (Health & Fitness)** | - |
 | **Catégorie Secondaire** | Standard Apple | **Productivité (Productivity)** | - |
@@ -32,33 +32,32 @@ blocage,respiration,focus,detox,habitudes,sommeil,productivite,posture,yeux,tech
 > Modifiable à tout moment dans App Store Connect sans nouvelle soumission de binaire.
 
 ```text
-Transformez chaque impulsion d'écran en 30 secondes de régénération somatique. Respirez, réalignez votre posture, débloquez vos apps sans culpabilité.
+Transformez chaque envie de scroller en 30 secondes de pause active. Respirez, redressez-vous, puis retrouvez vos apps sans culpabilité.
 ```
-*(Longueur : **154 / 170 caractères**)*
+*(Longueur : **136 / 170 caractères**)*
 
 ---
 
 ## 4. Description Complète de l'App (App Description)
 
 ```text
-Il y a 100 ans, l'alcool et le tabac étaient consommés sans connaître leurs ravages. Aujourd'hui, l'hypnose des écrans et la sédentarité créent les poisons invisibles du XXIe siècle : apnée respiratoire de l'écran, affaissement cervical (Tech-Neck) et spasmes ciliaires.
-
-Aevum réinvente votre relation aux écrans grâce à la Friction Positive : un filtre de longévité qui transforme chaque impulsion numérique en 30 secondes de régénération corporelle.
+Bloquer une app laisse un vide, que l'on comble aussitôt avec une autre. Aevum remplace ce réflexe par une pause active de 30 secondes : respirer, redresser la nuque, reposer les yeux. Ensuite, l'app s'ouvre.
 
 CE QU'AEVUM CHANGE :
-• La Friction Positive : Pas de privation punitive, mais un sas somatique instantané pour mériter son temps d'écran (« Earn your screen time »).
-• 24 Micro-Défis : inspirés de recommandations publiques sur la respiration, la règle 20-20-20 pour les yeux et la posture cervicale.
-• Moteur Circadien Intelligent : Des recommandations adaptées en temps réel à votre biologie (Matin = Ancrage sans écran & Éveil ; Après-midi = Décompression Tech-Neck & Reset 20-20-20 ; Soir = Parasympathique 4-7-8 & Sommeil).
-• Score de Vitalité & Âge Biologique : Mesurez l'impact tangible de vos micro-habitudes sur votre variabilité cardiaque (VRC) et votre santé globale.
-• 100% Respectueux de la Vie Privée : Zéro tracking tiers, zéro analyse sur serveur externe. Fonctionnement 100% On-Device sous iOS avec SwiftUI, ShieldConfiguration et retours haptiques immersifs.
+• La Friction Positive : pas de mur ni de punition, une courte pause avant d'ouvrir l'app (« Earn your screen time »).
+• 24 pauses de 20 à 45 secondes, sans matériel : respiration, nuque et dos, yeux, mouvement.
+• Des sources vérifiables : quand une pause cite une étude, c'est une étude publiée dans une revue à comité de lecture, avec son lien PubMed (respiration cyclique, règle 20-20-20, clignement, mollets). Une pause sans étude n'en cite aucune.
+• Le bon moment de la journée : matin sans écran, pause nuque et yeux l'après-midi, respiration lente le soir.
+• Score de vitalité et « âge d'écran » : un score ludique pour suivre vos habitudes, pas une mesure médicale.
+• 100 % sur l'appareil : aucun compte, aucun serveur, aucun tracking tiers.
 
 COMMENT ÇA FONCTIONNE :
 1. Choisissez les applications à protéger (réseaux sociaux, vidéos, messageries).
-2. Lorsque vous ouvrez une application protégée, le bouclier Aevum s'active doucement.
-3. Complétez votre micro-défi guidé (20 à 45 secondes de respiration, décompression ou clignement).
-4. Profitez d'une fenêtre de grâce de 15 minutes en toute sérénité et pleine conscience.
+2. Quand vous ouvrez une application protégée, le bouclier Aevum s'affiche.
+3. Faites la pause guidée (20 à 45 secondes).
+4. L'app s'ouvre pour 15 minutes.
 
-Rejoignez la nouvelle génération d'utilisateurs qui optimisent leur Healthspan au quotidien.
+Aevum est une app de bien-être, pas un dispositif médical.
 ```
 
 ---
@@ -67,6 +66,6 @@ Rejoignez la nouvelle génération d'utilisateurs qui optimisent leur Healthspan
 
 * **Capture 1 (Hero / Shield) :** *« Reprenez le contrôle sans punition. »*
 * **Capture 2 (Micro-Défi Respiratoire) :** *« 30 secondes de respiration pour 15 min d'écran. »*
-* **Capture 3 (Dashboard Bento) :** *« Suivez votre Vitalité et votre Âge Biologique. »*
-* **Capture 4 (Moteur Circadien) :** *« 24 pauses adaptées à votre rythme biologique. »*
-* **Capture 5 (Progression & Niveaux) :** *« Développez une autodiscipline inébranlable. »*
+* **Capture 3 (Dashboard Bento) :** *« Suivez vos pauses et votre série. »*
+* **Capture 4 (Moteur Circadien) :** *« 24 pauses selon le moment de la journée. »*
+* **Capture 5 (Progression & Niveaux) :** *« Une habitude, une pause à la fois. »*
